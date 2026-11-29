@@ -1,5 +1,7 @@
 # Current status
 
+**November 29.** Tangent internal helper regressions pass across four builds; 644 exact pow reference cases pass four-mode MPFR cross-checks. No new native pow qualification or public tan reachability claim. [Weekly report](weekly/2026-11-29/REPORT.md) · [Next work](ROADMAP.md)
+
 **November 22.** Updated tangent passes its full Clang corpus in four modes. All 160 supplied hypot families pass an independent replay, with completeness explicitly open. Clang v3 asin fast/off objects are identical; no new range proof. [Weekly review](weekly/2026-11-22/REPORT.md) · [Next proposals](ROADMAP.md)
 
 **November 15.** The contracted GCC v3 asin graph satisfies both range premises. All 6,912 sampled hypot generator pairs matched at equal serial budgets. The next bivariate task is the recovered compact table. [Weekly review](weekly/2026-11-15/REPORT.md) · [Next proposals](ROADMAP.md)

@@ -2,6 +2,8 @@
 
 | Candidate | Type | State |
 |---|---|---|
+| [Tangent internal regression](tan-set-dd-regression/README.md) | Tested helper harness | Two minimal internal fixtures and 9,637 pairs; public reachability open. |
+| [Exact pow(x,3/2) references](pow-three-halves/README.md) | Reference certificates | 644 finite inputs; native implementation not run. |
 | [Compact hypot table verifier](hypot-compact-table/README.md) | Reusable reference/checking artifact | 160 supplied rows independently checked; completeness and native exhaustive replay remain open. Not an upstream patch. |
 | [asin signed-index comments](../weekly/2026-11-09-asin/asin-signed-index.patch) | Two comment corrections | Documented upstream with revised wording and named constants. [Upstream change](https://gitlab.inria.fr/core-math/core-math/-/commit/7f0987882e2412620af1da1f9dc9b909fdc88aed) · [November 9 certificate](../weekly/2026-11-09-asin/REPORT.md). |
 | [sine preprocessor space](sin-preprocessor-space/README.md) | One-character build fix | Adopted upstream; [November 8 byte comparison and Clang corpus](../weekly/2026-11-08/REPORT.md). |

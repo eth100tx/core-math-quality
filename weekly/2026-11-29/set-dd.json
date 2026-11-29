@@ -1,0 +1,130 @@
+{
+  "source_pin": "b464d7d0280f4c5091b8d2fff80b6cb03ab1d37f",
+  "source_sha256": "c70880173e79777b781672b880d50e7664dd4363f312aae7ecff79510158e763",
+  "helper_sha256": "945b2189fb481b5d90b69f1def511b845620775e3c6703b5e6a21811f0ad3a27",
+  "cross_configuration_outputs_identical": true,
+  "scope": "finite internal helper tuples; public tan reachability and flags/errno not established",
+  "mode_order": [
+    "RN",
+    "RD",
+    "RU",
+    "RZ"
+  ],
+  "results": [
+    {
+      "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+      "flags": [
+        "-std=c11",
+        "-O0",
+        "-march=x86-64",
+        "-frounding-math",
+        "-ffp-contract=off",
+        "-fsanitize=undefined",
+        "-fno-sanitize-recover=undefined"
+      ],
+      "pairs": 9637,
+      "mode_observations": 38548,
+      "max_error_units_2neg128": 4194303,
+      "stdout_sha256": "1a62feb8b1bdfa780ca3aeff394367954b471a9549133991541b8a4e9a6684bb",
+      "observed_exception_masks": [
+        0
+      ],
+      "observed_errno": [
+        123
+      ],
+      "errno_initial": 123,
+      "shift_by_64_control": "UBSan rejected",
+      "low_exponent_control": "exact reconstruction rejected"
+    },
+    {
+      "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+      "flags": [
+        "-std=c11",
+        "-O2",
+        "-march=x86-64",
+        "-frounding-math",
+        "-ffp-contract=off",
+        "-fsanitize=undefined",
+        "-fno-sanitize-recover=undefined"
+      ],
+      "pairs": 9637,
+      "mode_observations": 38548,
+      "max_error_units_2neg128": 4194303,
+      "stdout_sha256": "1a62feb8b1bdfa780ca3aeff394367954b471a9549133991541b8a4e9a6684bb",
+      "observed_exception_masks": [
+        0
+      ],
+      "observed_errno": [
+        123
+      ],
+      "errno_initial": 123,
+      "shift_by_64_control": "UBSan rejected",
+      "low_exponent_control": "exact reconstruction rejected"
+    },
+    {
+      "compiler": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+      "flags": [
+        "-std=c11",
+        "-O0",
+        "-march=x86-64",
+        "-frounding-math",
+        "-ffp-contract=off",
+        "-fsanitize=undefined",
+        "-fno-sanitize-recover=undefined"
+      ],
+      "pairs": 9637,
+      "mode_observations": 38548,
+      "max_error_units_2neg128": 4194303,
+      "stdout_sha256": "1a62feb8b1bdfa780ca3aeff394367954b471a9549133991541b8a4e9a6684bb",
+      "observed_exception_masks": [
+        0
+      ],
+      "observed_errno": [
+        123
+      ],
+      "errno_initial": 123,
+      "shift_by_64_control": "UBSan rejected",
+      "low_exponent_control": "exact reconstruction rejected"
+    },
+    {
+      "compiler": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+      "flags": [
+        "-std=c11",
+        "-O2",
+        "-march=x86-64",
+        "-frounding-math",
+        "-ffp-contract=off",
+        "-fsanitize=undefined",
+        "-fno-sanitize-recover=undefined"
+      ],
+      "pairs": 9637,
+      "mode_observations": 38548,
+      "max_error_units_2neg128": 4194303,
+      "stdout_sha256": "1a62feb8b1bdfa780ca3aeff394367954b471a9549133991541b8a4e9a6684bb",
+      "observed_exception_masks": [
+        0
+      ],
+      "observed_errno": [
+        123
+      ],
+      "errno_initial": 123,
+      "shift_by_64_control": "UBSan rejected",
+      "low_exponent_control": "exact reconstruction rejected"
+    }
+  ],
+  "fixtures_kind": "oracle-implied expected values, checked by reconstruction for these sampled tuples",
+  "fixtures": {
+    "shift_guard": {
+      "c1": "0",
+      "c0": "1",
+      "h": "0x1p-128",
+      "l": "0x0p+0"
+    },
+    "low_exponent": {
+      "c1": "0",
+      "c0": "8000000000000001",
+      "h": "0x1p-65",
+      "l": "0x1p-128"
+    }
+  }
+}

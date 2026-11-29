@@ -1,0 +1,30 @@
+{
+  "scope": "Finite internal tangent helper regressions and exact pow fixed-exponent reference slice",
+  "implementation_pin": "b464d7d0280f4c5091b8d2fff80b6cb03ab1d37f",
+  "proof_pin": "caab04f50e5f248f3777b0e8ef79a02b0302ccd1",
+  "workbench_start": "9a0266a92a38e38d6d50bb4deb3927d1b7f5d984",
+  "files_sha256": {
+    "candidates/tan-set-dd-regression/check.py": "6061b175f7f7436baa901a5c9b404bc040a33dc8840b7d1c11e1bd1bf16a79bb",
+    "candidates/pow-three-halves/generate.py": "81ebac36ce94cf599c77e33c2609f1be1b51b6d2f0f290e653c53f6afa9a19a6",
+    "candidates/pow-three-halves/check_certificate.py": "c66bba0d13ded44b6508f3ade72c56f777bf4f2b70ce086a44e9355540962675",
+    "candidates/pow-three-halves/reference.c": "ab992b175833726e79464ec247e16ad062a5c6539b0c3aed51009a628afb348c",
+    "candidates/pow-three-halves/certificates.json": "1f066d1e12ebc8468b406d4d6e1de7b2dc2dc359160cf3ddb62238ea173ba5cd"
+  },
+  "environment": {
+    "os": "Linux x86-64",
+    "gcc": "13.3.0",
+    "clang": "18.1.3",
+    "mpfr": "4.2.1",
+    "gmp": "6.3.0"
+  },
+  "checks": {
+    "helper": "4 configurations, 4 modes, 9637 pairs; two separately constructed defects rejected",
+    "reference": "644 exact certificates, 4 modes, direct 53-bit MPFR pow/sqrt cross-check"
+  },
+  "limits": [
+    "No public tan reachability established",
+    "No native CORE-MATH pow execution, flags/errno or corpus membership",
+    "No full review, exhaustive census, new bug or novelty claim",
+    "No global review watermark advance"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "binary64 positive normal sample in [2^-100,2^100], exponent exactly 1.5",
+  "sample_count": 644,
+  "mode_observations": 2576,
+  "certificate_check": {
+    "rows": 644,
+    "counts": {
+      "exact": 107,
+      "above": 506,
+      "below": 25,
+      "tie-even-down": 3,
+      "tie-even-up": 3
+    },
+    "wrong_neighbor_rejected": true,
+    "wrong_neighbor_control": "adjacent bounds shifted together; squared inequality rejects",
+    "both_wrong_tie_parities_rejected": true
+  },
+  "mpfr_agreement": "direct 53-bit pow and sqrt of exact 160-bit cube",
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "flags": [
+    "-std=c11",
+    "-O2",
+    "-march=x86-64",
+    "-frounding-math",
+    "-ffp-contract=off"
+  ],
+  "certificates_sha256": "1f066d1e12ebc8468b406d4d6e1de7b2dc2dc359160cf3ddb62238ea173ba5cd",
+  "reference_stdout_sha256": "e9da77fec4b2505aac70abaed9f4b8813d3ad6d5ce155c8a0230d8ca80869960",
+  "core_math_executed": false,
+  "hardware_flags": "not tested",
+  "errno": "not tested",
+  "limits": "No general pow qualification, corpus novelty, completeness or bivariate coverage claim."
+}

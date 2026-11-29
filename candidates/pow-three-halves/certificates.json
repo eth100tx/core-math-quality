@@ -1,0 +1,7739 @@
+{
+  "domain": "binary64 positive normal sample in [2^-100,2^100], exponent exactly 1.5",
+  "mode_order": [
+    "RN",
+    "RD",
+    "RU",
+    "RZ"
+  ],
+  "rows": [
+    {
+      "x": "39b0000000000000",
+      "lo": "3690000000000000",
+      "hi": "3690000000000001",
+      "kind": "exact",
+      "expected": [
+        "3690000000000000",
+        "3690000000000000",
+        "3690000000000000",
+        "3690000000000000"
+      ]
+    },
+    {
+      "x": "39b0000000000001",
+      "lo": "3690000000000001",
+      "hi": "3690000000000002",
+      "kind": "above",
+      "expected": [
+        "3690000000000002",
+        "3690000000000001",
+        "3690000000000002",
+        "3690000000000001"
+      ]
+    },
+    {
+      "x": "39b0000000000002",
+      "lo": "3690000000000003",
+      "hi": "3690000000000004",
+      "kind": "below",
+      "expected": [
+        "3690000000000003",
+        "3690000000000003",
+        "3690000000000004",
+        "3690000000000003"
+      ]
+    },
+    {
+      "x": "39b5555555555555",
+      "lo": "3698a2345cc04425",
+      "hi": "3698a2345cc04426",
+      "kind": "below",
+      "expected": [
+        "3698a2345cc04425",
+        "3698a2345cc04425",
+        "3698a2345cc04426",
+        "3698a2345cc04425"
+      ]
+    },
+    {
+      "x": "39baaaaaaaaaaaaa",
+      "lo": "36a13698299dd678",
+      "hi": "36a13698299dd679",
+      "kind": "below",
+      "expected": [
+        "36a13698299dd678",
+        "36a13698299dd678",
+        "36a13698299dd679",
+        "36a13698299dd678"
+      ]
+    },
+    {
+      "x": "39bffffffffffffe",
+      "lo": "36a6a09e667f3bca",
+      "hi": "36a6a09e667f3bcb",
+      "kind": "below",
+      "expected": [
+        "36a6a09e667f3bca",
+        "36a6a09e667f3bca",
+        "36a6a09e667f3bcb",
+        "36a6a09e667f3bca"
+      ]
+    },
+    {
+      "x": "39bfffffffffffff",
+      "lo": "36a6a09e667f3bcb",
+      "hi": "36a6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "36a6a09e667f3bcc",
+        "36a6a09e667f3bcb",
+        "36a6a09e667f3bcc",
+        "36a6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "39c0000000000000",
+      "lo": "36a6a09e667f3bcc",
+      "hi": "36a6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "36a6a09e667f3bcd",
+        "36a6a09e667f3bcc",
+        "36a6a09e667f3bcd",
+        "36a6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "39c0000000000001",
+      "lo": "36a6a09e667f3bce",
+      "hi": "36a6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "36a6a09e667f3bcf",
+        "36a6a09e667f3bce",
+        "36a6a09e667f3bcf",
+        "36a6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "39cfffffffffffff",
+      "lo": "36bffffffffffffe",
+      "hi": "36bfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "36bfffffffffffff",
+        "36bffffffffffffe",
+        "36bfffffffffffff",
+        "36bffffffffffffe"
+      ]
+    },
+    {
+      "x": "39d0000000000000",
+      "lo": "36c0000000000000",
+      "hi": "36c0000000000001",
+      "kind": "exact",
+      "expected": [
+        "36c0000000000000",
+        "36c0000000000000",
+        "36c0000000000000",
+        "36c0000000000000"
+      ]
+    },
+    {
+      "x": "39d0000000000001",
+      "lo": "36c0000000000001",
+      "hi": "36c0000000000002",
+      "kind": "above",
+      "expected": [
+        "36c0000000000002",
+        "36c0000000000001",
+        "36c0000000000002",
+        "36c0000000000001"
+      ]
+    },
+    {
+      "x": "39dfffffffffffff",
+      "lo": "36d6a09e667f3bcb",
+      "hi": "36d6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "36d6a09e667f3bcc",
+        "36d6a09e667f3bcb",
+        "36d6a09e667f3bcc",
+        "36d6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "39e0000000000000",
+      "lo": "36d6a09e667f3bcc",
+      "hi": "36d6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "36d6a09e667f3bcd",
+        "36d6a09e667f3bcc",
+        "36d6a09e667f3bcd",
+        "36d6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "39e0000000000001",
+      "lo": "36d6a09e667f3bce",
+      "hi": "36d6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "36d6a09e667f3bcf",
+        "36d6a09e667f3bce",
+        "36d6a09e667f3bcf",
+        "36d6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "39efffffffffffff",
+      "lo": "36effffffffffffe",
+      "hi": "36efffffffffffff",
+      "kind": "above",
+      "expected": [
+        "36efffffffffffff",
+        "36effffffffffffe",
+        "36efffffffffffff",
+        "36effffffffffffe"
+      ]
+    },
+    {
+      "x": "39f0000000000000",
+      "lo": "36f0000000000000",
+      "hi": "36f0000000000001",
+      "kind": "exact",
+      "expected": [
+        "36f0000000000000",
+        "36f0000000000000",
+        "36f0000000000000",
+        "36f0000000000000"
+      ]
+    },
+    {
+      "x": "39f0000000000001",
+      "lo": "36f0000000000001",
+      "hi": "36f0000000000002",
+      "kind": "above",
+      "expected": [
+        "36f0000000000002",
+        "36f0000000000001",
+        "36f0000000000002",
+        "36f0000000000001"
+      ]
+    },
+    {
+      "x": "39ffffffffffffff",
+      "lo": "3706a09e667f3bcb",
+      "hi": "3706a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3706a09e667f3bcc",
+        "3706a09e667f3bcb",
+        "3706a09e667f3bcc",
+        "3706a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3a00000000000000",
+      "lo": "3706a09e667f3bcc",
+      "hi": "3706a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3706a09e667f3bcd",
+        "3706a09e667f3bcc",
+        "3706a09e667f3bcd",
+        "3706a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3a00000000000001",
+      "lo": "3706a09e667f3bce",
+      "hi": "3706a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3706a09e667f3bcf",
+        "3706a09e667f3bce",
+        "3706a09e667f3bcf",
+        "3706a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3a0fffffffffffff",
+      "lo": "371ffffffffffffe",
+      "hi": "371fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "371fffffffffffff",
+        "371ffffffffffffe",
+        "371fffffffffffff",
+        "371ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3a10000000000000",
+      "lo": "3720000000000000",
+      "hi": "3720000000000001",
+      "kind": "exact",
+      "expected": [
+        "3720000000000000",
+        "3720000000000000",
+        "3720000000000000",
+        "3720000000000000"
+      ]
+    },
+    {
+      "x": "3a10000000000001",
+      "lo": "3720000000000001",
+      "hi": "3720000000000002",
+      "kind": "above",
+      "expected": [
+        "3720000000000002",
+        "3720000000000001",
+        "3720000000000002",
+        "3720000000000001"
+      ]
+    },
+    {
+      "x": "3a1fffffffffffff",
+      "lo": "3736a09e667f3bcb",
+      "hi": "3736a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3736a09e667f3bcc",
+        "3736a09e667f3bcb",
+        "3736a09e667f3bcc",
+        "3736a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3a20000000000000",
+      "lo": "3736a09e667f3bcc",
+      "hi": "3736a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3736a09e667f3bcd",
+        "3736a09e667f3bcc",
+        "3736a09e667f3bcd",
+        "3736a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3a20000000000001",
+      "lo": "3736a09e667f3bce",
+      "hi": "3736a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3736a09e667f3bcf",
+        "3736a09e667f3bce",
+        "3736a09e667f3bcf",
+        "3736a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3a2fffffffffffff",
+      "lo": "374ffffffffffffe",
+      "hi": "374fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "374fffffffffffff",
+        "374ffffffffffffe",
+        "374fffffffffffff",
+        "374ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3a30000000000000",
+      "lo": "3750000000000000",
+      "hi": "3750000000000001",
+      "kind": "exact",
+      "expected": [
+        "3750000000000000",
+        "3750000000000000",
+        "3750000000000000",
+        "3750000000000000"
+      ]
+    },
+    {
+      "x": "3a30000000000001",
+      "lo": "3750000000000001",
+      "hi": "3750000000000002",
+      "kind": "above",
+      "expected": [
+        "3750000000000002",
+        "3750000000000001",
+        "3750000000000002",
+        "3750000000000001"
+      ]
+    },
+    {
+      "x": "3a3fffffffffffff",
+      "lo": "3766a09e667f3bcb",
+      "hi": "3766a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3766a09e667f3bcc",
+        "3766a09e667f3bcb",
+        "3766a09e667f3bcc",
+        "3766a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3a40000000000000",
+      "lo": "3766a09e667f3bcc",
+      "hi": "3766a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3766a09e667f3bcd",
+        "3766a09e667f3bcc",
+        "3766a09e667f3bcd",
+        "3766a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3a40000000000001",
+      "lo": "3766a09e667f3bce",
+      "hi": "3766a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3766a09e667f3bcf",
+        "3766a09e667f3bce",
+        "3766a09e667f3bcf",
+        "3766a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3a4fffffffffffff",
+      "lo": "377ffffffffffffe",
+      "hi": "377fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "377fffffffffffff",
+        "377ffffffffffffe",
+        "377fffffffffffff",
+        "377ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3a50000000000000",
+      "lo": "3780000000000000",
+      "hi": "3780000000000001",
+      "kind": "exact",
+      "expected": [
+        "3780000000000000",
+        "3780000000000000",
+        "3780000000000000",
+        "3780000000000000"
+      ]
+    },
+    {
+      "x": "3a50000000000001",
+      "lo": "3780000000000001",
+      "hi": "3780000000000002",
+      "kind": "above",
+      "expected": [
+        "3780000000000002",
+        "3780000000000001",
+        "3780000000000002",
+        "3780000000000001"
+      ]
+    },
+    {
+      "x": "3a5fffffffffffff",
+      "lo": "3796a09e667f3bcb",
+      "hi": "3796a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3796a09e667f3bcc",
+        "3796a09e667f3bcb",
+        "3796a09e667f3bcc",
+        "3796a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3a60000000000000",
+      "lo": "3796a09e667f3bcc",
+      "hi": "3796a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3796a09e667f3bcd",
+        "3796a09e667f3bcc",
+        "3796a09e667f3bcd",
+        "3796a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3a60000000000001",
+      "lo": "3796a09e667f3bce",
+      "hi": "3796a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3796a09e667f3bcf",
+        "3796a09e667f3bce",
+        "3796a09e667f3bcf",
+        "3796a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3a6fffffffffffff",
+      "lo": "37affffffffffffe",
+      "hi": "37afffffffffffff",
+      "kind": "above",
+      "expected": [
+        "37afffffffffffff",
+        "37affffffffffffe",
+        "37afffffffffffff",
+        "37affffffffffffe"
+      ]
+    },
+    {
+      "x": "3a70000000000000",
+      "lo": "37b0000000000000",
+      "hi": "37b0000000000001",
+      "kind": "exact",
+      "expected": [
+        "37b0000000000000",
+        "37b0000000000000",
+        "37b0000000000000",
+        "37b0000000000000"
+      ]
+    },
+    {
+      "x": "3a70000000000001",
+      "lo": "37b0000000000001",
+      "hi": "37b0000000000002",
+      "kind": "above",
+      "expected": [
+        "37b0000000000002",
+        "37b0000000000001",
+        "37b0000000000002",
+        "37b0000000000001"
+      ]
+    },
+    {
+      "x": "3a7fffffffffffff",
+      "lo": "37c6a09e667f3bcb",
+      "hi": "37c6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "37c6a09e667f3bcc",
+        "37c6a09e667f3bcb",
+        "37c6a09e667f3bcc",
+        "37c6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3a80000000000000",
+      "lo": "37c6a09e667f3bcc",
+      "hi": "37c6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "37c6a09e667f3bcd",
+        "37c6a09e667f3bcc",
+        "37c6a09e667f3bcd",
+        "37c6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3a80000000000001",
+      "lo": "37c6a09e667f3bce",
+      "hi": "37c6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "37c6a09e667f3bcf",
+        "37c6a09e667f3bce",
+        "37c6a09e667f3bcf",
+        "37c6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3a8fffffffffffff",
+      "lo": "37dffffffffffffe",
+      "hi": "37dfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "37dfffffffffffff",
+        "37dffffffffffffe",
+        "37dfffffffffffff",
+        "37dffffffffffffe"
+      ]
+    },
+    {
+      "x": "3a90000000000000",
+      "lo": "37e0000000000000",
+      "hi": "37e0000000000001",
+      "kind": "exact",
+      "expected": [
+        "37e0000000000000",
+        "37e0000000000000",
+        "37e0000000000000",
+        "37e0000000000000"
+      ]
+    },
+    {
+      "x": "3a90000000000001",
+      "lo": "37e0000000000001",
+      "hi": "37e0000000000002",
+      "kind": "above",
+      "expected": [
+        "37e0000000000002",
+        "37e0000000000001",
+        "37e0000000000002",
+        "37e0000000000001"
+      ]
+    },
+    {
+      "x": "3a9fffffffffffff",
+      "lo": "37f6a09e667f3bcb",
+      "hi": "37f6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "37f6a09e667f3bcc",
+        "37f6a09e667f3bcb",
+        "37f6a09e667f3bcc",
+        "37f6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3aa0000000000000",
+      "lo": "37f6a09e667f3bcc",
+      "hi": "37f6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "37f6a09e667f3bcd",
+        "37f6a09e667f3bcc",
+        "37f6a09e667f3bcd",
+        "37f6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3aa0000000000001",
+      "lo": "37f6a09e667f3bce",
+      "hi": "37f6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "37f6a09e667f3bcf",
+        "37f6a09e667f3bce",
+        "37f6a09e667f3bcf",
+        "37f6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3aafffffffffffff",
+      "lo": "380ffffffffffffe",
+      "hi": "380fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "380fffffffffffff",
+        "380ffffffffffffe",
+        "380fffffffffffff",
+        "380ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3ab0000000000000",
+      "lo": "3810000000000000",
+      "hi": "3810000000000001",
+      "kind": "exact",
+      "expected": [
+        "3810000000000000",
+        "3810000000000000",
+        "3810000000000000",
+        "3810000000000000"
+      ]
+    },
+    {
+      "x": "3ab0000000000001",
+      "lo": "3810000000000001",
+      "hi": "3810000000000002",
+      "kind": "above",
+      "expected": [
+        "3810000000000002",
+        "3810000000000001",
+        "3810000000000002",
+        "3810000000000001"
+      ]
+    },
+    {
+      "x": "3abfffffffffffff",
+      "lo": "3826a09e667f3bcb",
+      "hi": "3826a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3826a09e667f3bcc",
+        "3826a09e667f3bcb",
+        "3826a09e667f3bcc",
+        "3826a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ac0000000000000",
+      "lo": "3826a09e667f3bcc",
+      "hi": "3826a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3826a09e667f3bcd",
+        "3826a09e667f3bcc",
+        "3826a09e667f3bcd",
+        "3826a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ac0000000000001",
+      "lo": "3826a09e667f3bce",
+      "hi": "3826a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3826a09e667f3bcf",
+        "3826a09e667f3bce",
+        "3826a09e667f3bcf",
+        "3826a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3acfffffffffffff",
+      "lo": "383ffffffffffffe",
+      "hi": "383fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "383fffffffffffff",
+        "383ffffffffffffe",
+        "383fffffffffffff",
+        "383ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3ad0000000000000",
+      "lo": "3840000000000000",
+      "hi": "3840000000000001",
+      "kind": "exact",
+      "expected": [
+        "3840000000000000",
+        "3840000000000000",
+        "3840000000000000",
+        "3840000000000000"
+      ]
+    },
+    {
+      "x": "3ad0000000000001",
+      "lo": "3840000000000001",
+      "hi": "3840000000000002",
+      "kind": "above",
+      "expected": [
+        "3840000000000002",
+        "3840000000000001",
+        "3840000000000002",
+        "3840000000000001"
+      ]
+    },
+    {
+      "x": "3adfffffffffffff",
+      "lo": "3856a09e667f3bcb",
+      "hi": "3856a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3856a09e667f3bcc",
+        "3856a09e667f3bcb",
+        "3856a09e667f3bcc",
+        "3856a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ae0000000000000",
+      "lo": "3856a09e667f3bcc",
+      "hi": "3856a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3856a09e667f3bcd",
+        "3856a09e667f3bcc",
+        "3856a09e667f3bcd",
+        "3856a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ae0000000000001",
+      "lo": "3856a09e667f3bce",
+      "hi": "3856a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3856a09e667f3bcf",
+        "3856a09e667f3bce",
+        "3856a09e667f3bcf",
+        "3856a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3aefffffffffffff",
+      "lo": "386ffffffffffffe",
+      "hi": "386fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "386fffffffffffff",
+        "386ffffffffffffe",
+        "386fffffffffffff",
+        "386ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3af0000000000000",
+      "lo": "3870000000000000",
+      "hi": "3870000000000001",
+      "kind": "exact",
+      "expected": [
+        "3870000000000000",
+        "3870000000000000",
+        "3870000000000000",
+        "3870000000000000"
+      ]
+    },
+    {
+      "x": "3af0000000000001",
+      "lo": "3870000000000001",
+      "hi": "3870000000000002",
+      "kind": "above",
+      "expected": [
+        "3870000000000002",
+        "3870000000000001",
+        "3870000000000002",
+        "3870000000000001"
+      ]
+    },
+    {
+      "x": "3affffffffffffff",
+      "lo": "3886a09e667f3bcb",
+      "hi": "3886a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3886a09e667f3bcc",
+        "3886a09e667f3bcb",
+        "3886a09e667f3bcc",
+        "3886a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3b00000000000000",
+      "lo": "3886a09e667f3bcc",
+      "hi": "3886a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3886a09e667f3bcd",
+        "3886a09e667f3bcc",
+        "3886a09e667f3bcd",
+        "3886a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3b00000000000001",
+      "lo": "3886a09e667f3bce",
+      "hi": "3886a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3886a09e667f3bcf",
+        "3886a09e667f3bce",
+        "3886a09e667f3bcf",
+        "3886a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3b0fffffffffffff",
+      "lo": "389ffffffffffffe",
+      "hi": "389fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "389fffffffffffff",
+        "389ffffffffffffe",
+        "389fffffffffffff",
+        "389ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3b10000000000000",
+      "lo": "38a0000000000000",
+      "hi": "38a0000000000001",
+      "kind": "exact",
+      "expected": [
+        "38a0000000000000",
+        "38a0000000000000",
+        "38a0000000000000",
+        "38a0000000000000"
+      ]
+    },
+    {
+      "x": "3b10000000000001",
+      "lo": "38a0000000000001",
+      "hi": "38a0000000000002",
+      "kind": "above",
+      "expected": [
+        "38a0000000000002",
+        "38a0000000000001",
+        "38a0000000000002",
+        "38a0000000000001"
+      ]
+    },
+    {
+      "x": "3b1fffffffffffff",
+      "lo": "38b6a09e667f3bcb",
+      "hi": "38b6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "38b6a09e667f3bcc",
+        "38b6a09e667f3bcb",
+        "38b6a09e667f3bcc",
+        "38b6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3b20000000000000",
+      "lo": "38b6a09e667f3bcc",
+      "hi": "38b6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "38b6a09e667f3bcd",
+        "38b6a09e667f3bcc",
+        "38b6a09e667f3bcd",
+        "38b6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3b20000000000001",
+      "lo": "38b6a09e667f3bce",
+      "hi": "38b6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "38b6a09e667f3bcf",
+        "38b6a09e667f3bce",
+        "38b6a09e667f3bcf",
+        "38b6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3b2fffffffffffff",
+      "lo": "38cffffffffffffe",
+      "hi": "38cfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "38cfffffffffffff",
+        "38cffffffffffffe",
+        "38cfffffffffffff",
+        "38cffffffffffffe"
+      ]
+    },
+    {
+      "x": "3b30000000000000",
+      "lo": "38d0000000000000",
+      "hi": "38d0000000000001",
+      "kind": "exact",
+      "expected": [
+        "38d0000000000000",
+        "38d0000000000000",
+        "38d0000000000000",
+        "38d0000000000000"
+      ]
+    },
+    {
+      "x": "3b30000000000001",
+      "lo": "38d0000000000001",
+      "hi": "38d0000000000002",
+      "kind": "above",
+      "expected": [
+        "38d0000000000002",
+        "38d0000000000001",
+        "38d0000000000002",
+        "38d0000000000001"
+      ]
+    },
+    {
+      "x": "3b3fffffffffffff",
+      "lo": "38e6a09e667f3bcb",
+      "hi": "38e6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "38e6a09e667f3bcc",
+        "38e6a09e667f3bcb",
+        "38e6a09e667f3bcc",
+        "38e6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3b40000000000000",
+      "lo": "38e6a09e667f3bcc",
+      "hi": "38e6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "38e6a09e667f3bcd",
+        "38e6a09e667f3bcc",
+        "38e6a09e667f3bcd",
+        "38e6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3b40000000000001",
+      "lo": "38e6a09e667f3bce",
+      "hi": "38e6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "38e6a09e667f3bcf",
+        "38e6a09e667f3bce",
+        "38e6a09e667f3bcf",
+        "38e6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3b4fffffffffffff",
+      "lo": "38fffffffffffffe",
+      "hi": "38ffffffffffffff",
+      "kind": "above",
+      "expected": [
+        "38ffffffffffffff",
+        "38fffffffffffffe",
+        "38ffffffffffffff",
+        "38fffffffffffffe"
+      ]
+    },
+    {
+      "x": "3b50000000000000",
+      "lo": "3900000000000000",
+      "hi": "3900000000000001",
+      "kind": "exact",
+      "expected": [
+        "3900000000000000",
+        "3900000000000000",
+        "3900000000000000",
+        "3900000000000000"
+      ]
+    },
+    {
+      "x": "3b50000000000001",
+      "lo": "3900000000000001",
+      "hi": "3900000000000002",
+      "kind": "above",
+      "expected": [
+        "3900000000000002",
+        "3900000000000001",
+        "3900000000000002",
+        "3900000000000001"
+      ]
+    },
+    {
+      "x": "3b5fffffffffffff",
+      "lo": "3916a09e667f3bcb",
+      "hi": "3916a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3916a09e667f3bcc",
+        "3916a09e667f3bcb",
+        "3916a09e667f3bcc",
+        "3916a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3b60000000000000",
+      "lo": "3916a09e667f3bcc",
+      "hi": "3916a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3916a09e667f3bcd",
+        "3916a09e667f3bcc",
+        "3916a09e667f3bcd",
+        "3916a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3b60000000000001",
+      "lo": "3916a09e667f3bce",
+      "hi": "3916a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3916a09e667f3bcf",
+        "3916a09e667f3bce",
+        "3916a09e667f3bcf",
+        "3916a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3b6fffffffffffff",
+      "lo": "392ffffffffffffe",
+      "hi": "392fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "392fffffffffffff",
+        "392ffffffffffffe",
+        "392fffffffffffff",
+        "392ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3b70000000000000",
+      "lo": "3930000000000000",
+      "hi": "3930000000000001",
+      "kind": "exact",
+      "expected": [
+        "3930000000000000",
+        "3930000000000000",
+        "3930000000000000",
+        "3930000000000000"
+      ]
+    },
+    {
+      "x": "3b70000000000001",
+      "lo": "3930000000000001",
+      "hi": "3930000000000002",
+      "kind": "above",
+      "expected": [
+        "3930000000000002",
+        "3930000000000001",
+        "3930000000000002",
+        "3930000000000001"
+      ]
+    },
+    {
+      "x": "3b7fffffffffffff",
+      "lo": "3946a09e667f3bcb",
+      "hi": "3946a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3946a09e667f3bcc",
+        "3946a09e667f3bcb",
+        "3946a09e667f3bcc",
+        "3946a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3b80000000000000",
+      "lo": "3946a09e667f3bcc",
+      "hi": "3946a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3946a09e667f3bcd",
+        "3946a09e667f3bcc",
+        "3946a09e667f3bcd",
+        "3946a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3b80000000000001",
+      "lo": "3946a09e667f3bce",
+      "hi": "3946a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3946a09e667f3bcf",
+        "3946a09e667f3bce",
+        "3946a09e667f3bcf",
+        "3946a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3b8fffffffffffff",
+      "lo": "395ffffffffffffe",
+      "hi": "395fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "395fffffffffffff",
+        "395ffffffffffffe",
+        "395fffffffffffff",
+        "395ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3b90000000000000",
+      "lo": "3960000000000000",
+      "hi": "3960000000000001",
+      "kind": "exact",
+      "expected": [
+        "3960000000000000",
+        "3960000000000000",
+        "3960000000000000",
+        "3960000000000000"
+      ]
+    },
+    {
+      "x": "3b90000000000001",
+      "lo": "3960000000000001",
+      "hi": "3960000000000002",
+      "kind": "above",
+      "expected": [
+        "3960000000000002",
+        "3960000000000001",
+        "3960000000000002",
+        "3960000000000001"
+      ]
+    },
+    {
+      "x": "3b9fffffffffffff",
+      "lo": "3976a09e667f3bcb",
+      "hi": "3976a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3976a09e667f3bcc",
+        "3976a09e667f3bcb",
+        "3976a09e667f3bcc",
+        "3976a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ba0000000000000",
+      "lo": "3976a09e667f3bcc",
+      "hi": "3976a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3976a09e667f3bcd",
+        "3976a09e667f3bcc",
+        "3976a09e667f3bcd",
+        "3976a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ba0000000000001",
+      "lo": "3976a09e667f3bce",
+      "hi": "3976a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3976a09e667f3bcf",
+        "3976a09e667f3bce",
+        "3976a09e667f3bcf",
+        "3976a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3bafffffffffffff",
+      "lo": "398ffffffffffffe",
+      "hi": "398fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "398fffffffffffff",
+        "398ffffffffffffe",
+        "398fffffffffffff",
+        "398ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3bb0000000000000",
+      "lo": "3990000000000000",
+      "hi": "3990000000000001",
+      "kind": "exact",
+      "expected": [
+        "3990000000000000",
+        "3990000000000000",
+        "3990000000000000",
+        "3990000000000000"
+      ]
+    },
+    {
+      "x": "3bb0000000000001",
+      "lo": "3990000000000001",
+      "hi": "3990000000000002",
+      "kind": "above",
+      "expected": [
+        "3990000000000002",
+        "3990000000000001",
+        "3990000000000002",
+        "3990000000000001"
+      ]
+    },
+    {
+      "x": "3bbfffffffffffff",
+      "lo": "39a6a09e667f3bcb",
+      "hi": "39a6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "39a6a09e667f3bcc",
+        "39a6a09e667f3bcb",
+        "39a6a09e667f3bcc",
+        "39a6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3bc0000000000000",
+      "lo": "39a6a09e667f3bcc",
+      "hi": "39a6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "39a6a09e667f3bcd",
+        "39a6a09e667f3bcc",
+        "39a6a09e667f3bcd",
+        "39a6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3bc0000000000001",
+      "lo": "39a6a09e667f3bce",
+      "hi": "39a6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "39a6a09e667f3bcf",
+        "39a6a09e667f3bce",
+        "39a6a09e667f3bcf",
+        "39a6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3bcfffffffffffff",
+      "lo": "39bffffffffffffe",
+      "hi": "39bfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "39bfffffffffffff",
+        "39bffffffffffffe",
+        "39bfffffffffffff",
+        "39bffffffffffffe"
+      ]
+    },
+    {
+      "x": "3bd0000000000000",
+      "lo": "39c0000000000000",
+      "hi": "39c0000000000001",
+      "kind": "exact",
+      "expected": [
+        "39c0000000000000",
+        "39c0000000000000",
+        "39c0000000000000",
+        "39c0000000000000"
+      ]
+    },
+    {
+      "x": "3bd0000000000001",
+      "lo": "39c0000000000001",
+      "hi": "39c0000000000002",
+      "kind": "above",
+      "expected": [
+        "39c0000000000002",
+        "39c0000000000001",
+        "39c0000000000002",
+        "39c0000000000001"
+      ]
+    },
+    {
+      "x": "3bdfffffffffffff",
+      "lo": "39d6a09e667f3bcb",
+      "hi": "39d6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "39d6a09e667f3bcc",
+        "39d6a09e667f3bcb",
+        "39d6a09e667f3bcc",
+        "39d6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3be0000000000000",
+      "lo": "39d6a09e667f3bcc",
+      "hi": "39d6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "39d6a09e667f3bcd",
+        "39d6a09e667f3bcc",
+        "39d6a09e667f3bcd",
+        "39d6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3be0000000000001",
+      "lo": "39d6a09e667f3bce",
+      "hi": "39d6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "39d6a09e667f3bcf",
+        "39d6a09e667f3bce",
+        "39d6a09e667f3bcf",
+        "39d6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3befffffffffffff",
+      "lo": "39effffffffffffe",
+      "hi": "39efffffffffffff",
+      "kind": "above",
+      "expected": [
+        "39efffffffffffff",
+        "39effffffffffffe",
+        "39efffffffffffff",
+        "39effffffffffffe"
+      ]
+    },
+    {
+      "x": "3bf0000000000000",
+      "lo": "39f0000000000000",
+      "hi": "39f0000000000001",
+      "kind": "exact",
+      "expected": [
+        "39f0000000000000",
+        "39f0000000000000",
+        "39f0000000000000",
+        "39f0000000000000"
+      ]
+    },
+    {
+      "x": "3bf0000000000001",
+      "lo": "39f0000000000001",
+      "hi": "39f0000000000002",
+      "kind": "above",
+      "expected": [
+        "39f0000000000002",
+        "39f0000000000001",
+        "39f0000000000002",
+        "39f0000000000001"
+      ]
+    },
+    {
+      "x": "3bffffffffffffff",
+      "lo": "3a06a09e667f3bcb",
+      "hi": "3a06a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3a06a09e667f3bcc",
+        "3a06a09e667f3bcb",
+        "3a06a09e667f3bcc",
+        "3a06a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3c00000000000000",
+      "lo": "3a06a09e667f3bcc",
+      "hi": "3a06a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3a06a09e667f3bcd",
+        "3a06a09e667f3bcc",
+        "3a06a09e667f3bcd",
+        "3a06a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3c00000000000001",
+      "lo": "3a06a09e667f3bce",
+      "hi": "3a06a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3a06a09e667f3bcf",
+        "3a06a09e667f3bce",
+        "3a06a09e667f3bcf",
+        "3a06a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3c0fffffffffffff",
+      "lo": "3a1ffffffffffffe",
+      "hi": "3a1fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3a1fffffffffffff",
+        "3a1ffffffffffffe",
+        "3a1fffffffffffff",
+        "3a1ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3c10000000000000",
+      "lo": "3a20000000000000",
+      "hi": "3a20000000000001",
+      "kind": "exact",
+      "expected": [
+        "3a20000000000000",
+        "3a20000000000000",
+        "3a20000000000000",
+        "3a20000000000000"
+      ]
+    },
+    {
+      "x": "3c10000000000001",
+      "lo": "3a20000000000001",
+      "hi": "3a20000000000002",
+      "kind": "above",
+      "expected": [
+        "3a20000000000002",
+        "3a20000000000001",
+        "3a20000000000002",
+        "3a20000000000001"
+      ]
+    },
+    {
+      "x": "3c1fffffffffffff",
+      "lo": "3a36a09e667f3bcb",
+      "hi": "3a36a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3a36a09e667f3bcc",
+        "3a36a09e667f3bcb",
+        "3a36a09e667f3bcc",
+        "3a36a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3c20000000000000",
+      "lo": "3a36a09e667f3bcc",
+      "hi": "3a36a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3a36a09e667f3bcd",
+        "3a36a09e667f3bcc",
+        "3a36a09e667f3bcd",
+        "3a36a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3c20000000000001",
+      "lo": "3a36a09e667f3bce",
+      "hi": "3a36a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3a36a09e667f3bcf",
+        "3a36a09e667f3bce",
+        "3a36a09e667f3bcf",
+        "3a36a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3c2fffffffffffff",
+      "lo": "3a4ffffffffffffe",
+      "hi": "3a4fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3a4fffffffffffff",
+        "3a4ffffffffffffe",
+        "3a4fffffffffffff",
+        "3a4ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3c30000000000000",
+      "lo": "3a50000000000000",
+      "hi": "3a50000000000001",
+      "kind": "exact",
+      "expected": [
+        "3a50000000000000",
+        "3a50000000000000",
+        "3a50000000000000",
+        "3a50000000000000"
+      ]
+    },
+    {
+      "x": "3c30000000000001",
+      "lo": "3a50000000000001",
+      "hi": "3a50000000000002",
+      "kind": "above",
+      "expected": [
+        "3a50000000000002",
+        "3a50000000000001",
+        "3a50000000000002",
+        "3a50000000000001"
+      ]
+    },
+    {
+      "x": "3c3fffffffffffff",
+      "lo": "3a66a09e667f3bcb",
+      "hi": "3a66a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3a66a09e667f3bcc",
+        "3a66a09e667f3bcb",
+        "3a66a09e667f3bcc",
+        "3a66a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3c40000000000000",
+      "lo": "3a66a09e667f3bcc",
+      "hi": "3a66a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3a66a09e667f3bcd",
+        "3a66a09e667f3bcc",
+        "3a66a09e667f3bcd",
+        "3a66a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3c40000000000001",
+      "lo": "3a66a09e667f3bce",
+      "hi": "3a66a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3a66a09e667f3bcf",
+        "3a66a09e667f3bce",
+        "3a66a09e667f3bcf",
+        "3a66a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3c4fffffffffffff",
+      "lo": "3a7ffffffffffffe",
+      "hi": "3a7fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3a7fffffffffffff",
+        "3a7ffffffffffffe",
+        "3a7fffffffffffff",
+        "3a7ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3c50000000000000",
+      "lo": "3a80000000000000",
+      "hi": "3a80000000000001",
+      "kind": "exact",
+      "expected": [
+        "3a80000000000000",
+        "3a80000000000000",
+        "3a80000000000000",
+        "3a80000000000000"
+      ]
+    },
+    {
+      "x": "3c50000000000001",
+      "lo": "3a80000000000001",
+      "hi": "3a80000000000002",
+      "kind": "above",
+      "expected": [
+        "3a80000000000002",
+        "3a80000000000001",
+        "3a80000000000002",
+        "3a80000000000001"
+      ]
+    },
+    {
+      "x": "3c5fffffffffffff",
+      "lo": "3a96a09e667f3bcb",
+      "hi": "3a96a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3a96a09e667f3bcc",
+        "3a96a09e667f3bcb",
+        "3a96a09e667f3bcc",
+        "3a96a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3c60000000000000",
+      "lo": "3a96a09e667f3bcc",
+      "hi": "3a96a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3a96a09e667f3bcd",
+        "3a96a09e667f3bcc",
+        "3a96a09e667f3bcd",
+        "3a96a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3c60000000000001",
+      "lo": "3a96a09e667f3bce",
+      "hi": "3a96a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3a96a09e667f3bcf",
+        "3a96a09e667f3bce",
+        "3a96a09e667f3bcf",
+        "3a96a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3c6fffffffffffff",
+      "lo": "3aaffffffffffffe",
+      "hi": "3aafffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3aafffffffffffff",
+        "3aaffffffffffffe",
+        "3aafffffffffffff",
+        "3aaffffffffffffe"
+      ]
+    },
+    {
+      "x": "3c70000000000000",
+      "lo": "3ab0000000000000",
+      "hi": "3ab0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3ab0000000000000",
+        "3ab0000000000000",
+        "3ab0000000000000",
+        "3ab0000000000000"
+      ]
+    },
+    {
+      "x": "3c70000000000001",
+      "lo": "3ab0000000000001",
+      "hi": "3ab0000000000002",
+      "kind": "above",
+      "expected": [
+        "3ab0000000000002",
+        "3ab0000000000001",
+        "3ab0000000000002",
+        "3ab0000000000001"
+      ]
+    },
+    {
+      "x": "3c7fffffffffffff",
+      "lo": "3ac6a09e667f3bcb",
+      "hi": "3ac6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3ac6a09e667f3bcc",
+        "3ac6a09e667f3bcb",
+        "3ac6a09e667f3bcc",
+        "3ac6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3c80000000000000",
+      "lo": "3ac6a09e667f3bcc",
+      "hi": "3ac6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3ac6a09e667f3bcd",
+        "3ac6a09e667f3bcc",
+        "3ac6a09e667f3bcd",
+        "3ac6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3c80000000000001",
+      "lo": "3ac6a09e667f3bce",
+      "hi": "3ac6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3ac6a09e667f3bcf",
+        "3ac6a09e667f3bce",
+        "3ac6a09e667f3bcf",
+        "3ac6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3c8fffffffffffff",
+      "lo": "3adffffffffffffe",
+      "hi": "3adfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3adfffffffffffff",
+        "3adffffffffffffe",
+        "3adfffffffffffff",
+        "3adffffffffffffe"
+      ]
+    },
+    {
+      "x": "3c90000000000000",
+      "lo": "3ae0000000000000",
+      "hi": "3ae0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3ae0000000000000",
+        "3ae0000000000000",
+        "3ae0000000000000",
+        "3ae0000000000000"
+      ]
+    },
+    {
+      "x": "3c90000000000001",
+      "lo": "3ae0000000000001",
+      "hi": "3ae0000000000002",
+      "kind": "above",
+      "expected": [
+        "3ae0000000000002",
+        "3ae0000000000001",
+        "3ae0000000000002",
+        "3ae0000000000001"
+      ]
+    },
+    {
+      "x": "3c9fffffffffffff",
+      "lo": "3af6a09e667f3bcb",
+      "hi": "3af6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3af6a09e667f3bcc",
+        "3af6a09e667f3bcb",
+        "3af6a09e667f3bcc",
+        "3af6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ca0000000000000",
+      "lo": "3af6a09e667f3bcc",
+      "hi": "3af6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3af6a09e667f3bcd",
+        "3af6a09e667f3bcc",
+        "3af6a09e667f3bcd",
+        "3af6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ca0000000000001",
+      "lo": "3af6a09e667f3bce",
+      "hi": "3af6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3af6a09e667f3bcf",
+        "3af6a09e667f3bce",
+        "3af6a09e667f3bcf",
+        "3af6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3cafffffffffffff",
+      "lo": "3b0ffffffffffffe",
+      "hi": "3b0fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3b0fffffffffffff",
+        "3b0ffffffffffffe",
+        "3b0fffffffffffff",
+        "3b0ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3cb0000000000000",
+      "lo": "3b10000000000000",
+      "hi": "3b10000000000001",
+      "kind": "exact",
+      "expected": [
+        "3b10000000000000",
+        "3b10000000000000",
+        "3b10000000000000",
+        "3b10000000000000"
+      ]
+    },
+    {
+      "x": "3cb0000000000001",
+      "lo": "3b10000000000001",
+      "hi": "3b10000000000002",
+      "kind": "above",
+      "expected": [
+        "3b10000000000002",
+        "3b10000000000001",
+        "3b10000000000002",
+        "3b10000000000001"
+      ]
+    },
+    {
+      "x": "3cbfffffffffffff",
+      "lo": "3b26a09e667f3bcb",
+      "hi": "3b26a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3b26a09e667f3bcc",
+        "3b26a09e667f3bcb",
+        "3b26a09e667f3bcc",
+        "3b26a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3cc0000000000000",
+      "lo": "3b26a09e667f3bcc",
+      "hi": "3b26a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3b26a09e667f3bcd",
+        "3b26a09e667f3bcc",
+        "3b26a09e667f3bcd",
+        "3b26a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3cc0000000000001",
+      "lo": "3b26a09e667f3bce",
+      "hi": "3b26a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3b26a09e667f3bcf",
+        "3b26a09e667f3bce",
+        "3b26a09e667f3bcf",
+        "3b26a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3ccfffffffffffff",
+      "lo": "3b3ffffffffffffe",
+      "hi": "3b3fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3b3fffffffffffff",
+        "3b3ffffffffffffe",
+        "3b3fffffffffffff",
+        "3b3ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3cd0000000000000",
+      "lo": "3b40000000000000",
+      "hi": "3b40000000000001",
+      "kind": "exact",
+      "expected": [
+        "3b40000000000000",
+        "3b40000000000000",
+        "3b40000000000000",
+        "3b40000000000000"
+      ]
+    },
+    {
+      "x": "3cd0000000000001",
+      "lo": "3b40000000000001",
+      "hi": "3b40000000000002",
+      "kind": "above",
+      "expected": [
+        "3b40000000000002",
+        "3b40000000000001",
+        "3b40000000000002",
+        "3b40000000000001"
+      ]
+    },
+    {
+      "x": "3cd0000000000002",
+      "lo": "3b40000000000003",
+      "hi": "3b40000000000004",
+      "kind": "below",
+      "expected": [
+        "3b40000000000003",
+        "3b40000000000003",
+        "3b40000000000004",
+        "3b40000000000003"
+      ]
+    },
+    {
+      "x": "3cd5555555555555",
+      "lo": "3b48a2345cc04425",
+      "hi": "3b48a2345cc04426",
+      "kind": "below",
+      "expected": [
+        "3b48a2345cc04425",
+        "3b48a2345cc04425",
+        "3b48a2345cc04426",
+        "3b48a2345cc04425"
+      ]
+    },
+    {
+      "x": "3cdaaaaaaaaaaaaa",
+      "lo": "3b513698299dd678",
+      "hi": "3b513698299dd679",
+      "kind": "below",
+      "expected": [
+        "3b513698299dd678",
+        "3b513698299dd678",
+        "3b513698299dd679",
+        "3b513698299dd678"
+      ]
+    },
+    {
+      "x": "3cdffffffffffffe",
+      "lo": "3b56a09e667f3bca",
+      "hi": "3b56a09e667f3bcb",
+      "kind": "below",
+      "expected": [
+        "3b56a09e667f3bca",
+        "3b56a09e667f3bca",
+        "3b56a09e667f3bcb",
+        "3b56a09e667f3bca"
+      ]
+    },
+    {
+      "x": "3cdfffffffffffff",
+      "lo": "3b56a09e667f3bcb",
+      "hi": "3b56a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3b56a09e667f3bcc",
+        "3b56a09e667f3bcb",
+        "3b56a09e667f3bcc",
+        "3b56a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ce0000000000000",
+      "lo": "3b56a09e667f3bcc",
+      "hi": "3b56a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3b56a09e667f3bcd",
+        "3b56a09e667f3bcc",
+        "3b56a09e667f3bcd",
+        "3b56a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ce0000000000001",
+      "lo": "3b56a09e667f3bce",
+      "hi": "3b56a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3b56a09e667f3bcf",
+        "3b56a09e667f3bce",
+        "3b56a09e667f3bcf",
+        "3b56a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3cefffffffffffff",
+      "lo": "3b6ffffffffffffe",
+      "hi": "3b6fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3b6fffffffffffff",
+        "3b6ffffffffffffe",
+        "3b6fffffffffffff",
+        "3b6ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3cf0000000000000",
+      "lo": "3b70000000000000",
+      "hi": "3b70000000000001",
+      "kind": "exact",
+      "expected": [
+        "3b70000000000000",
+        "3b70000000000000",
+        "3b70000000000000",
+        "3b70000000000000"
+      ]
+    },
+    {
+      "x": "3cf0000000000001",
+      "lo": "3b70000000000001",
+      "hi": "3b70000000000002",
+      "kind": "above",
+      "expected": [
+        "3b70000000000002",
+        "3b70000000000001",
+        "3b70000000000002",
+        "3b70000000000001"
+      ]
+    },
+    {
+      "x": "3cffffffffffffff",
+      "lo": "3b86a09e667f3bcb",
+      "hi": "3b86a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3b86a09e667f3bcc",
+        "3b86a09e667f3bcb",
+        "3b86a09e667f3bcc",
+        "3b86a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3d00000000000000",
+      "lo": "3b86a09e667f3bcc",
+      "hi": "3b86a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3b86a09e667f3bcd",
+        "3b86a09e667f3bcc",
+        "3b86a09e667f3bcd",
+        "3b86a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3d00000000000001",
+      "lo": "3b86a09e667f3bce",
+      "hi": "3b86a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3b86a09e667f3bcf",
+        "3b86a09e667f3bce",
+        "3b86a09e667f3bcf",
+        "3b86a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3d0fffffffffffff",
+      "lo": "3b9ffffffffffffe",
+      "hi": "3b9fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3b9fffffffffffff",
+        "3b9ffffffffffffe",
+        "3b9fffffffffffff",
+        "3b9ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3d10000000000000",
+      "lo": "3ba0000000000000",
+      "hi": "3ba0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3ba0000000000000",
+        "3ba0000000000000",
+        "3ba0000000000000",
+        "3ba0000000000000"
+      ]
+    },
+    {
+      "x": "3d10000000000001",
+      "lo": "3ba0000000000001",
+      "hi": "3ba0000000000002",
+      "kind": "above",
+      "expected": [
+        "3ba0000000000002",
+        "3ba0000000000001",
+        "3ba0000000000002",
+        "3ba0000000000001"
+      ]
+    },
+    {
+      "x": "3d1fffffffffffff",
+      "lo": "3bb6a09e667f3bcb",
+      "hi": "3bb6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3bb6a09e667f3bcc",
+        "3bb6a09e667f3bcb",
+        "3bb6a09e667f3bcc",
+        "3bb6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3d20000000000000",
+      "lo": "3bb6a09e667f3bcc",
+      "hi": "3bb6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3bb6a09e667f3bcd",
+        "3bb6a09e667f3bcc",
+        "3bb6a09e667f3bcd",
+        "3bb6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3d20000000000001",
+      "lo": "3bb6a09e667f3bce",
+      "hi": "3bb6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3bb6a09e667f3bcf",
+        "3bb6a09e667f3bce",
+        "3bb6a09e667f3bcf",
+        "3bb6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3d2fffffffffffff",
+      "lo": "3bcffffffffffffe",
+      "hi": "3bcfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3bcfffffffffffff",
+        "3bcffffffffffffe",
+        "3bcfffffffffffff",
+        "3bcffffffffffffe"
+      ]
+    },
+    {
+      "x": "3d30000000000000",
+      "lo": "3bd0000000000000",
+      "hi": "3bd0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3bd0000000000000",
+        "3bd0000000000000",
+        "3bd0000000000000",
+        "3bd0000000000000"
+      ]
+    },
+    {
+      "x": "3d30000000000001",
+      "lo": "3bd0000000000001",
+      "hi": "3bd0000000000002",
+      "kind": "above",
+      "expected": [
+        "3bd0000000000002",
+        "3bd0000000000001",
+        "3bd0000000000002",
+        "3bd0000000000001"
+      ]
+    },
+    {
+      "x": "3d3fffffffffffff",
+      "lo": "3be6a09e667f3bcb",
+      "hi": "3be6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3be6a09e667f3bcc",
+        "3be6a09e667f3bcb",
+        "3be6a09e667f3bcc",
+        "3be6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3d40000000000000",
+      "lo": "3be6a09e667f3bcc",
+      "hi": "3be6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3be6a09e667f3bcd",
+        "3be6a09e667f3bcc",
+        "3be6a09e667f3bcd",
+        "3be6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3d40000000000001",
+      "lo": "3be6a09e667f3bce",
+      "hi": "3be6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3be6a09e667f3bcf",
+        "3be6a09e667f3bce",
+        "3be6a09e667f3bcf",
+        "3be6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3d4fffffffffffff",
+      "lo": "3bfffffffffffffe",
+      "hi": "3bffffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3bffffffffffffff",
+        "3bfffffffffffffe",
+        "3bffffffffffffff",
+        "3bfffffffffffffe"
+      ]
+    },
+    {
+      "x": "3d50000000000000",
+      "lo": "3c00000000000000",
+      "hi": "3c00000000000001",
+      "kind": "exact",
+      "expected": [
+        "3c00000000000000",
+        "3c00000000000000",
+        "3c00000000000000",
+        "3c00000000000000"
+      ]
+    },
+    {
+      "x": "3d50000000000001",
+      "lo": "3c00000000000001",
+      "hi": "3c00000000000002",
+      "kind": "above",
+      "expected": [
+        "3c00000000000002",
+        "3c00000000000001",
+        "3c00000000000002",
+        "3c00000000000001"
+      ]
+    },
+    {
+      "x": "3d5fffffffffffff",
+      "lo": "3c16a09e667f3bcb",
+      "hi": "3c16a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3c16a09e667f3bcc",
+        "3c16a09e667f3bcb",
+        "3c16a09e667f3bcc",
+        "3c16a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3d60000000000000",
+      "lo": "3c16a09e667f3bcc",
+      "hi": "3c16a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3c16a09e667f3bcd",
+        "3c16a09e667f3bcc",
+        "3c16a09e667f3bcd",
+        "3c16a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3d60000000000001",
+      "lo": "3c16a09e667f3bce",
+      "hi": "3c16a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3c16a09e667f3bcf",
+        "3c16a09e667f3bce",
+        "3c16a09e667f3bcf",
+        "3c16a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3d6fffffffffffff",
+      "lo": "3c2ffffffffffffe",
+      "hi": "3c2fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3c2fffffffffffff",
+        "3c2ffffffffffffe",
+        "3c2fffffffffffff",
+        "3c2ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3d70000000000000",
+      "lo": "3c30000000000000",
+      "hi": "3c30000000000001",
+      "kind": "exact",
+      "expected": [
+        "3c30000000000000",
+        "3c30000000000000",
+        "3c30000000000000",
+        "3c30000000000000"
+      ]
+    },
+    {
+      "x": "3d70000000000001",
+      "lo": "3c30000000000001",
+      "hi": "3c30000000000002",
+      "kind": "above",
+      "expected": [
+        "3c30000000000002",
+        "3c30000000000001",
+        "3c30000000000002",
+        "3c30000000000001"
+      ]
+    },
+    {
+      "x": "3d7fffffffffffff",
+      "lo": "3c46a09e667f3bcb",
+      "hi": "3c46a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3c46a09e667f3bcc",
+        "3c46a09e667f3bcb",
+        "3c46a09e667f3bcc",
+        "3c46a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3d80000000000000",
+      "lo": "3c46a09e667f3bcc",
+      "hi": "3c46a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3c46a09e667f3bcd",
+        "3c46a09e667f3bcc",
+        "3c46a09e667f3bcd",
+        "3c46a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3d80000000000001",
+      "lo": "3c46a09e667f3bce",
+      "hi": "3c46a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3c46a09e667f3bcf",
+        "3c46a09e667f3bce",
+        "3c46a09e667f3bcf",
+        "3c46a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3d8fffffffffffff",
+      "lo": "3c5ffffffffffffe",
+      "hi": "3c5fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3c5fffffffffffff",
+        "3c5ffffffffffffe",
+        "3c5fffffffffffff",
+        "3c5ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3d90000000000000",
+      "lo": "3c60000000000000",
+      "hi": "3c60000000000001",
+      "kind": "exact",
+      "expected": [
+        "3c60000000000000",
+        "3c60000000000000",
+        "3c60000000000000",
+        "3c60000000000000"
+      ]
+    },
+    {
+      "x": "3d90000000000001",
+      "lo": "3c60000000000001",
+      "hi": "3c60000000000002",
+      "kind": "above",
+      "expected": [
+        "3c60000000000002",
+        "3c60000000000001",
+        "3c60000000000002",
+        "3c60000000000001"
+      ]
+    },
+    {
+      "x": "3d9fffffffffffff",
+      "lo": "3c76a09e667f3bcb",
+      "hi": "3c76a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3c76a09e667f3bcc",
+        "3c76a09e667f3bcb",
+        "3c76a09e667f3bcc",
+        "3c76a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3da0000000000000",
+      "lo": "3c76a09e667f3bcc",
+      "hi": "3c76a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3c76a09e667f3bcd",
+        "3c76a09e667f3bcc",
+        "3c76a09e667f3bcd",
+        "3c76a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3da0000000000001",
+      "lo": "3c76a09e667f3bce",
+      "hi": "3c76a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3c76a09e667f3bcf",
+        "3c76a09e667f3bce",
+        "3c76a09e667f3bcf",
+        "3c76a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3da2000000000000",
+      "lo": "3c7b000000000000",
+      "hi": "3c7b000000000001",
+      "kind": "exact",
+      "expected": [
+        "3c7b000000000000",
+        "3c7b000000000000",
+        "3c7b000000000000",
+        "3c7b000000000000"
+      ]
+    },
+    {
+      "x": "3dafffffffffffff",
+      "lo": "3c8ffffffffffffe",
+      "hi": "3c8fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3c8fffffffffffff",
+        "3c8ffffffffffffe",
+        "3c8fffffffffffff",
+        "3c8ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3db0000000000000",
+      "lo": "3c90000000000000",
+      "hi": "3c90000000000001",
+      "kind": "exact",
+      "expected": [
+        "3c90000000000000",
+        "3c90000000000000",
+        "3c90000000000000",
+        "3c90000000000000"
+      ]
+    },
+    {
+      "x": "3db0000000000001",
+      "lo": "3c90000000000001",
+      "hi": "3c90000000000002",
+      "kind": "above",
+      "expected": [
+        "3c90000000000002",
+        "3c90000000000001",
+        "3c90000000000002",
+        "3c90000000000001"
+      ]
+    },
+    {
+      "x": "3dbfffffffffffff",
+      "lo": "3ca6a09e667f3bcb",
+      "hi": "3ca6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3ca6a09e667f3bcc",
+        "3ca6a09e667f3bcb",
+        "3ca6a09e667f3bcc",
+        "3ca6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3dc0000000000000",
+      "lo": "3ca6a09e667f3bcc",
+      "hi": "3ca6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3ca6a09e667f3bcd",
+        "3ca6a09e667f3bcc",
+        "3ca6a09e667f3bcd",
+        "3ca6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3dc0000000000001",
+      "lo": "3ca6a09e667f3bce",
+      "hi": "3ca6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3ca6a09e667f3bcf",
+        "3ca6a09e667f3bce",
+        "3ca6a09e667f3bcf",
+        "3ca6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3dcfffffffffffff",
+      "lo": "3cbffffffffffffe",
+      "hi": "3cbfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3cbfffffffffffff",
+        "3cbffffffffffffe",
+        "3cbfffffffffffff",
+        "3cbffffffffffffe"
+      ]
+    },
+    {
+      "x": "3dd0000000000000",
+      "lo": "3cc0000000000000",
+      "hi": "3cc0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3cc0000000000000",
+        "3cc0000000000000",
+        "3cc0000000000000",
+        "3cc0000000000000"
+      ]
+    },
+    {
+      "x": "3dd0000000000001",
+      "lo": "3cc0000000000001",
+      "hi": "3cc0000000000002",
+      "kind": "above",
+      "expected": [
+        "3cc0000000000002",
+        "3cc0000000000001",
+        "3cc0000000000002",
+        "3cc0000000000001"
+      ]
+    },
+    {
+      "x": "3ddfffffffffffff",
+      "lo": "3cd6a09e667f3bcb",
+      "hi": "3cd6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3cd6a09e667f3bcc",
+        "3cd6a09e667f3bcb",
+        "3cd6a09e667f3bcc",
+        "3cd6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3de0000000000000",
+      "lo": "3cd6a09e667f3bcc",
+      "hi": "3cd6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3cd6a09e667f3bcd",
+        "3cd6a09e667f3bcc",
+        "3cd6a09e667f3bcd",
+        "3cd6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3de0000000000001",
+      "lo": "3cd6a09e667f3bce",
+      "hi": "3cd6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3cd6a09e667f3bcf",
+        "3cd6a09e667f3bce",
+        "3cd6a09e667f3bcf",
+        "3cd6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3defffffffffffff",
+      "lo": "3ceffffffffffffe",
+      "hi": "3cefffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3cefffffffffffff",
+        "3ceffffffffffffe",
+        "3cefffffffffffff",
+        "3ceffffffffffffe"
+      ]
+    },
+    {
+      "x": "3df0000000000000",
+      "lo": "3cf0000000000000",
+      "hi": "3cf0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3cf0000000000000",
+        "3cf0000000000000",
+        "3cf0000000000000",
+        "3cf0000000000000"
+      ]
+    },
+    {
+      "x": "3df0000000000001",
+      "lo": "3cf0000000000001",
+      "hi": "3cf0000000000002",
+      "kind": "above",
+      "expected": [
+        "3cf0000000000002",
+        "3cf0000000000001",
+        "3cf0000000000002",
+        "3cf0000000000001"
+      ]
+    },
+    {
+      "x": "3dffffffffffffff",
+      "lo": "3d06a09e667f3bcb",
+      "hi": "3d06a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3d06a09e667f3bcc",
+        "3d06a09e667f3bcb",
+        "3d06a09e667f3bcc",
+        "3d06a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3e00000000000000",
+      "lo": "3d06a09e667f3bcc",
+      "hi": "3d06a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3d06a09e667f3bcd",
+        "3d06a09e667f3bcc",
+        "3d06a09e667f3bcd",
+        "3d06a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3e00000000000001",
+      "lo": "3d06a09e667f3bce",
+      "hi": "3d06a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3d06a09e667f3bcf",
+        "3d06a09e667f3bce",
+        "3d06a09e667f3bcf",
+        "3d06a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3e0fffffffffffff",
+      "lo": "3d1ffffffffffffe",
+      "hi": "3d1fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3d1fffffffffffff",
+        "3d1ffffffffffffe",
+        "3d1fffffffffffff",
+        "3d1ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3e10000000000000",
+      "lo": "3d20000000000000",
+      "hi": "3d20000000000001",
+      "kind": "exact",
+      "expected": [
+        "3d20000000000000",
+        "3d20000000000000",
+        "3d20000000000000",
+        "3d20000000000000"
+      ]
+    },
+    {
+      "x": "3e10000000000001",
+      "lo": "3d20000000000001",
+      "hi": "3d20000000000002",
+      "kind": "above",
+      "expected": [
+        "3d20000000000002",
+        "3d20000000000001",
+        "3d20000000000002",
+        "3d20000000000001"
+      ]
+    },
+    {
+      "x": "3e1fffffffffffff",
+      "lo": "3d36a09e667f3bcb",
+      "hi": "3d36a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3d36a09e667f3bcc",
+        "3d36a09e667f3bcb",
+        "3d36a09e667f3bcc",
+        "3d36a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3e20000000000000",
+      "lo": "3d36a09e667f3bcc",
+      "hi": "3d36a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3d36a09e667f3bcd",
+        "3d36a09e667f3bcc",
+        "3d36a09e667f3bcd",
+        "3d36a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3e20000000000001",
+      "lo": "3d36a09e667f3bce",
+      "hi": "3d36a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3d36a09e667f3bcf",
+        "3d36a09e667f3bce",
+        "3d36a09e667f3bcf",
+        "3d36a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3e2fffffffffffff",
+      "lo": "3d4ffffffffffffe",
+      "hi": "3d4fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3d4fffffffffffff",
+        "3d4ffffffffffffe",
+        "3d4fffffffffffff",
+        "3d4ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3e30000000000000",
+      "lo": "3d50000000000000",
+      "hi": "3d50000000000001",
+      "kind": "exact",
+      "expected": [
+        "3d50000000000000",
+        "3d50000000000000",
+        "3d50000000000000",
+        "3d50000000000000"
+      ]
+    },
+    {
+      "x": "3e30000000000001",
+      "lo": "3d50000000000001",
+      "hi": "3d50000000000002",
+      "kind": "above",
+      "expected": [
+        "3d50000000000002",
+        "3d50000000000001",
+        "3d50000000000002",
+        "3d50000000000001"
+      ]
+    },
+    {
+      "x": "3e3fffffffffffff",
+      "lo": "3d66a09e667f3bcb",
+      "hi": "3d66a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3d66a09e667f3bcc",
+        "3d66a09e667f3bcb",
+        "3d66a09e667f3bcc",
+        "3d66a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3e40000000000000",
+      "lo": "3d66a09e667f3bcc",
+      "hi": "3d66a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3d66a09e667f3bcd",
+        "3d66a09e667f3bcc",
+        "3d66a09e667f3bcd",
+        "3d66a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3e40000000000001",
+      "lo": "3d66a09e667f3bce",
+      "hi": "3d66a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3d66a09e667f3bcf",
+        "3d66a09e667f3bce",
+        "3d66a09e667f3bcf",
+        "3d66a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3e4fffffffffffff",
+      "lo": "3d7ffffffffffffe",
+      "hi": "3d7fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3d7fffffffffffff",
+        "3d7ffffffffffffe",
+        "3d7fffffffffffff",
+        "3d7ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3e50000000000000",
+      "lo": "3d80000000000000",
+      "hi": "3d80000000000001",
+      "kind": "exact",
+      "expected": [
+        "3d80000000000000",
+        "3d80000000000000",
+        "3d80000000000000",
+        "3d80000000000000"
+      ]
+    },
+    {
+      "x": "3e50000000000001",
+      "lo": "3d80000000000001",
+      "hi": "3d80000000000002",
+      "kind": "above",
+      "expected": [
+        "3d80000000000002",
+        "3d80000000000001",
+        "3d80000000000002",
+        "3d80000000000001"
+      ]
+    },
+    {
+      "x": "3e5fffffffffffff",
+      "lo": "3d96a09e667f3bcb",
+      "hi": "3d96a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3d96a09e667f3bcc",
+        "3d96a09e667f3bcb",
+        "3d96a09e667f3bcc",
+        "3d96a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3e60000000000000",
+      "lo": "3d96a09e667f3bcc",
+      "hi": "3d96a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3d96a09e667f3bcd",
+        "3d96a09e667f3bcc",
+        "3d96a09e667f3bcd",
+        "3d96a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3e60000000000001",
+      "lo": "3d96a09e667f3bce",
+      "hi": "3d96a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3d96a09e667f3bcf",
+        "3d96a09e667f3bce",
+        "3d96a09e667f3bcf",
+        "3d96a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3e6fffffffffffff",
+      "lo": "3daffffffffffffe",
+      "hi": "3dafffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3dafffffffffffff",
+        "3daffffffffffffe",
+        "3dafffffffffffff",
+        "3daffffffffffffe"
+      ]
+    },
+    {
+      "x": "3e70000000000000",
+      "lo": "3db0000000000000",
+      "hi": "3db0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3db0000000000000",
+        "3db0000000000000",
+        "3db0000000000000",
+        "3db0000000000000"
+      ]
+    },
+    {
+      "x": "3e70000000000001",
+      "lo": "3db0000000000001",
+      "hi": "3db0000000000002",
+      "kind": "above",
+      "expected": [
+        "3db0000000000002",
+        "3db0000000000001",
+        "3db0000000000002",
+        "3db0000000000001"
+      ]
+    },
+    {
+      "x": "3e7fffffffffffff",
+      "lo": "3dc6a09e667f3bcb",
+      "hi": "3dc6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3dc6a09e667f3bcc",
+        "3dc6a09e667f3bcb",
+        "3dc6a09e667f3bcc",
+        "3dc6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3e80000000000000",
+      "lo": "3dc6a09e667f3bcc",
+      "hi": "3dc6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3dc6a09e667f3bcd",
+        "3dc6a09e667f3bcc",
+        "3dc6a09e667f3bcd",
+        "3dc6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3e80000000000001",
+      "lo": "3dc6a09e667f3bce",
+      "hi": "3dc6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3dc6a09e667f3bcf",
+        "3dc6a09e667f3bce",
+        "3dc6a09e667f3bcf",
+        "3dc6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3e8fffffffffffff",
+      "lo": "3ddffffffffffffe",
+      "hi": "3ddfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3ddfffffffffffff",
+        "3ddffffffffffffe",
+        "3ddfffffffffffff",
+        "3ddffffffffffffe"
+      ]
+    },
+    {
+      "x": "3e90000000000000",
+      "lo": "3de0000000000000",
+      "hi": "3de0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3de0000000000000",
+        "3de0000000000000",
+        "3de0000000000000",
+        "3de0000000000000"
+      ]
+    },
+    {
+      "x": "3e90000000000001",
+      "lo": "3de0000000000001",
+      "hi": "3de0000000000002",
+      "kind": "above",
+      "expected": [
+        "3de0000000000002",
+        "3de0000000000001",
+        "3de0000000000002",
+        "3de0000000000001"
+      ]
+    },
+    {
+      "x": "3e9fffffffffffff",
+      "lo": "3df6a09e667f3bcb",
+      "hi": "3df6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3df6a09e667f3bcc",
+        "3df6a09e667f3bcb",
+        "3df6a09e667f3bcc",
+        "3df6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ea0000000000000",
+      "lo": "3df6a09e667f3bcc",
+      "hi": "3df6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3df6a09e667f3bcd",
+        "3df6a09e667f3bcc",
+        "3df6a09e667f3bcd",
+        "3df6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ea0000000000001",
+      "lo": "3df6a09e667f3bce",
+      "hi": "3df6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3df6a09e667f3bcf",
+        "3df6a09e667f3bce",
+        "3df6a09e667f3bcf",
+        "3df6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3eafffffffffffff",
+      "lo": "3e0ffffffffffffe",
+      "hi": "3e0fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3e0fffffffffffff",
+        "3e0ffffffffffffe",
+        "3e0fffffffffffff",
+        "3e0ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3eb0000000000000",
+      "lo": "3e10000000000000",
+      "hi": "3e10000000000001",
+      "kind": "exact",
+      "expected": [
+        "3e10000000000000",
+        "3e10000000000000",
+        "3e10000000000000",
+        "3e10000000000000"
+      ]
+    },
+    {
+      "x": "3eb0000000000001",
+      "lo": "3e10000000000001",
+      "hi": "3e10000000000002",
+      "kind": "above",
+      "expected": [
+        "3e10000000000002",
+        "3e10000000000001",
+        "3e10000000000002",
+        "3e10000000000001"
+      ]
+    },
+    {
+      "x": "3ebfffffffffffff",
+      "lo": "3e26a09e667f3bcb",
+      "hi": "3e26a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3e26a09e667f3bcc",
+        "3e26a09e667f3bcb",
+        "3e26a09e667f3bcc",
+        "3e26a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ec0000000000000",
+      "lo": "3e26a09e667f3bcc",
+      "hi": "3e26a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3e26a09e667f3bcd",
+        "3e26a09e667f3bcc",
+        "3e26a09e667f3bcd",
+        "3e26a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ec0000000000001",
+      "lo": "3e26a09e667f3bce",
+      "hi": "3e26a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3e26a09e667f3bcf",
+        "3e26a09e667f3bce",
+        "3e26a09e667f3bcf",
+        "3e26a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3ecfffffffffffff",
+      "lo": "3e3ffffffffffffe",
+      "hi": "3e3fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3e3fffffffffffff",
+        "3e3ffffffffffffe",
+        "3e3fffffffffffff",
+        "3e3ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3ed0000000000000",
+      "lo": "3e40000000000000",
+      "hi": "3e40000000000001",
+      "kind": "exact",
+      "expected": [
+        "3e40000000000000",
+        "3e40000000000000",
+        "3e40000000000000",
+        "3e40000000000000"
+      ]
+    },
+    {
+      "x": "3ed0000000000001",
+      "lo": "3e40000000000001",
+      "hi": "3e40000000000002",
+      "kind": "above",
+      "expected": [
+        "3e40000000000002",
+        "3e40000000000001",
+        "3e40000000000002",
+        "3e40000000000001"
+      ]
+    },
+    {
+      "x": "3edfffffffffffff",
+      "lo": "3e56a09e667f3bcb",
+      "hi": "3e56a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3e56a09e667f3bcc",
+        "3e56a09e667f3bcb",
+        "3e56a09e667f3bcc",
+        "3e56a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3ee0000000000000",
+      "lo": "3e56a09e667f3bcc",
+      "hi": "3e56a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3e56a09e667f3bcd",
+        "3e56a09e667f3bcc",
+        "3e56a09e667f3bcd",
+        "3e56a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3ee0000000000001",
+      "lo": "3e56a09e667f3bce",
+      "hi": "3e56a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3e56a09e667f3bcf",
+        "3e56a09e667f3bce",
+        "3e56a09e667f3bcf",
+        "3e56a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3eefffffffffffff",
+      "lo": "3e6ffffffffffffe",
+      "hi": "3e6fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3e6fffffffffffff",
+        "3e6ffffffffffffe",
+        "3e6fffffffffffff",
+        "3e6ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3ef0000000000000",
+      "lo": "3e70000000000000",
+      "hi": "3e70000000000001",
+      "kind": "exact",
+      "expected": [
+        "3e70000000000000",
+        "3e70000000000000",
+        "3e70000000000000",
+        "3e70000000000000"
+      ]
+    },
+    {
+      "x": "3ef0000000000001",
+      "lo": "3e70000000000001",
+      "hi": "3e70000000000002",
+      "kind": "above",
+      "expected": [
+        "3e70000000000002",
+        "3e70000000000001",
+        "3e70000000000002",
+        "3e70000000000001"
+      ]
+    },
+    {
+      "x": "3effffffffffffff",
+      "lo": "3e86a09e667f3bcb",
+      "hi": "3e86a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3e86a09e667f3bcc",
+        "3e86a09e667f3bcb",
+        "3e86a09e667f3bcc",
+        "3e86a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3f00000000000000",
+      "lo": "3e86a09e667f3bcc",
+      "hi": "3e86a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3e86a09e667f3bcd",
+        "3e86a09e667f3bcc",
+        "3e86a09e667f3bcd",
+        "3e86a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3f00000000000001",
+      "lo": "3e86a09e667f3bce",
+      "hi": "3e86a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3e86a09e667f3bcf",
+        "3e86a09e667f3bce",
+        "3e86a09e667f3bcf",
+        "3e86a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3f0fffffffffffff",
+      "lo": "3e9ffffffffffffe",
+      "hi": "3e9fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3e9fffffffffffff",
+        "3e9ffffffffffffe",
+        "3e9fffffffffffff",
+        "3e9ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3f10000000000000",
+      "lo": "3ea0000000000000",
+      "hi": "3ea0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3ea0000000000000",
+        "3ea0000000000000",
+        "3ea0000000000000",
+        "3ea0000000000000"
+      ]
+    },
+    {
+      "x": "3f10000000000001",
+      "lo": "3ea0000000000001",
+      "hi": "3ea0000000000002",
+      "kind": "above",
+      "expected": [
+        "3ea0000000000002",
+        "3ea0000000000001",
+        "3ea0000000000002",
+        "3ea0000000000001"
+      ]
+    },
+    {
+      "x": "3f1fffffffffffff",
+      "lo": "3eb6a09e667f3bcb",
+      "hi": "3eb6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3eb6a09e667f3bcc",
+        "3eb6a09e667f3bcb",
+        "3eb6a09e667f3bcc",
+        "3eb6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3f20000000000000",
+      "lo": "3eb6a09e667f3bcc",
+      "hi": "3eb6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3eb6a09e667f3bcd",
+        "3eb6a09e667f3bcc",
+        "3eb6a09e667f3bcd",
+        "3eb6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3f20000000000001",
+      "lo": "3eb6a09e667f3bce",
+      "hi": "3eb6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3eb6a09e667f3bcf",
+        "3eb6a09e667f3bce",
+        "3eb6a09e667f3bcf",
+        "3eb6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3f2fffffffffffff",
+      "lo": "3ecffffffffffffe",
+      "hi": "3ecfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3ecfffffffffffff",
+        "3ecffffffffffffe",
+        "3ecfffffffffffff",
+        "3ecffffffffffffe"
+      ]
+    },
+    {
+      "x": "3f30000000000000",
+      "lo": "3ed0000000000000",
+      "hi": "3ed0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3ed0000000000000",
+        "3ed0000000000000",
+        "3ed0000000000000",
+        "3ed0000000000000"
+      ]
+    },
+    {
+      "x": "3f30000000000001",
+      "lo": "3ed0000000000001",
+      "hi": "3ed0000000000002",
+      "kind": "above",
+      "expected": [
+        "3ed0000000000002",
+        "3ed0000000000001",
+        "3ed0000000000002",
+        "3ed0000000000001"
+      ]
+    },
+    {
+      "x": "3f3fffffffffffff",
+      "lo": "3ee6a09e667f3bcb",
+      "hi": "3ee6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3ee6a09e667f3bcc",
+        "3ee6a09e667f3bcb",
+        "3ee6a09e667f3bcc",
+        "3ee6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3f40000000000000",
+      "lo": "3ee6a09e667f3bcc",
+      "hi": "3ee6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3ee6a09e667f3bcd",
+        "3ee6a09e667f3bcc",
+        "3ee6a09e667f3bcd",
+        "3ee6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3f40000000000001",
+      "lo": "3ee6a09e667f3bce",
+      "hi": "3ee6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3ee6a09e667f3bcf",
+        "3ee6a09e667f3bce",
+        "3ee6a09e667f3bcf",
+        "3ee6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3f4fffffffffffff",
+      "lo": "3efffffffffffffe",
+      "hi": "3effffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3effffffffffffff",
+        "3efffffffffffffe",
+        "3effffffffffffff",
+        "3efffffffffffffe"
+      ]
+    },
+    {
+      "x": "3f50000000000000",
+      "lo": "3f00000000000000",
+      "hi": "3f00000000000001",
+      "kind": "exact",
+      "expected": [
+        "3f00000000000000",
+        "3f00000000000000",
+        "3f00000000000000",
+        "3f00000000000000"
+      ]
+    },
+    {
+      "x": "3f50000000000001",
+      "lo": "3f00000000000001",
+      "hi": "3f00000000000002",
+      "kind": "above",
+      "expected": [
+        "3f00000000000002",
+        "3f00000000000001",
+        "3f00000000000002",
+        "3f00000000000001"
+      ]
+    },
+    {
+      "x": "3f5fffffffffffff",
+      "lo": "3f16a09e667f3bcb",
+      "hi": "3f16a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3f16a09e667f3bcc",
+        "3f16a09e667f3bcb",
+        "3f16a09e667f3bcc",
+        "3f16a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3f60000000000000",
+      "lo": "3f16a09e667f3bcc",
+      "hi": "3f16a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3f16a09e667f3bcd",
+        "3f16a09e667f3bcc",
+        "3f16a09e667f3bcd",
+        "3f16a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3f60000000000001",
+      "lo": "3f16a09e667f3bce",
+      "hi": "3f16a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3f16a09e667f3bcf",
+        "3f16a09e667f3bce",
+        "3f16a09e667f3bcf",
+        "3f16a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3f6fffffffffffff",
+      "lo": "3f2ffffffffffffe",
+      "hi": "3f2fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3f2fffffffffffff",
+        "3f2ffffffffffffe",
+        "3f2fffffffffffff",
+        "3f2ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3f70000000000000",
+      "lo": "3f30000000000000",
+      "hi": "3f30000000000001",
+      "kind": "exact",
+      "expected": [
+        "3f30000000000000",
+        "3f30000000000000",
+        "3f30000000000000",
+        "3f30000000000000"
+      ]
+    },
+    {
+      "x": "3f70000000000001",
+      "lo": "3f30000000000001",
+      "hi": "3f30000000000002",
+      "kind": "above",
+      "expected": [
+        "3f30000000000002",
+        "3f30000000000001",
+        "3f30000000000002",
+        "3f30000000000001"
+      ]
+    },
+    {
+      "x": "3f7fffffffffffff",
+      "lo": "3f46a09e667f3bcb",
+      "hi": "3f46a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3f46a09e667f3bcc",
+        "3f46a09e667f3bcb",
+        "3f46a09e667f3bcc",
+        "3f46a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3f80000000000000",
+      "lo": "3f46a09e667f3bcc",
+      "hi": "3f46a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3f46a09e667f3bcd",
+        "3f46a09e667f3bcc",
+        "3f46a09e667f3bcd",
+        "3f46a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3f80000000000001",
+      "lo": "3f46a09e667f3bce",
+      "hi": "3f46a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3f46a09e667f3bcf",
+        "3f46a09e667f3bce",
+        "3f46a09e667f3bcf",
+        "3f46a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3f8fffffffffffff",
+      "lo": "3f5ffffffffffffe",
+      "hi": "3f5fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3f5fffffffffffff",
+        "3f5ffffffffffffe",
+        "3f5fffffffffffff",
+        "3f5ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3f90000000000000",
+      "lo": "3f60000000000000",
+      "hi": "3f60000000000001",
+      "kind": "exact",
+      "expected": [
+        "3f60000000000000",
+        "3f60000000000000",
+        "3f60000000000000",
+        "3f60000000000000"
+      ]
+    },
+    {
+      "x": "3f90000000000001",
+      "lo": "3f60000000000001",
+      "hi": "3f60000000000002",
+      "kind": "above",
+      "expected": [
+        "3f60000000000002",
+        "3f60000000000001",
+        "3f60000000000002",
+        "3f60000000000001"
+      ]
+    },
+    {
+      "x": "3f9fffffffffffff",
+      "lo": "3f76a09e667f3bcb",
+      "hi": "3f76a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3f76a09e667f3bcc",
+        "3f76a09e667f3bcb",
+        "3f76a09e667f3bcc",
+        "3f76a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3fa0000000000000",
+      "lo": "3f76a09e667f3bcc",
+      "hi": "3f76a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3f76a09e667f3bcd",
+        "3f76a09e667f3bcc",
+        "3f76a09e667f3bcd",
+        "3f76a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3fa0000000000001",
+      "lo": "3f76a09e667f3bce",
+      "hi": "3f76a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3f76a09e667f3bcf",
+        "3f76a09e667f3bce",
+        "3f76a09e667f3bcf",
+        "3f76a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3fa428986d020000",
+      "lo": "3f7fffe6e1bdd63f",
+      "hi": "3f7fffe6e1bdd640",
+      "kind": "exact",
+      "expected": [
+        "3f7fffe6e1bdd63f",
+        "3f7fffe6e1bdd63f",
+        "3f7fffe6e1bdd63f",
+        "3f7fffe6e1bdd63f"
+      ]
+    },
+    {
+      "x": "3fa689c835820000",
+      "lo": "3f82ea374019df10",
+      "hi": "3f82ea374019df11",
+      "kind": "tie-even-down",
+      "expected": [
+        "3f82ea374019df10",
+        "3f82ea374019df10",
+        "3f82ea374019df11",
+        "3f82ea374019df10"
+      ]
+    },
+    {
+      "x": "3fa689e310920000",
+      "lo": "3f82ea590eda539d",
+      "hi": "3f82ea590eda539e",
+      "kind": "tie-even-up",
+      "expected": [
+        "3f82ea590eda539e",
+        "3f82ea590eda539d",
+        "3f82ea590eda539e",
+        "3f82ea590eda539d"
+      ]
+    },
+    {
+      "x": "3fafffffffffffff",
+      "lo": "3f8ffffffffffffe",
+      "hi": "3f8fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3f8fffffffffffff",
+        "3f8ffffffffffffe",
+        "3f8fffffffffffff",
+        "3f8ffffffffffffe"
+      ]
+    },
+    {
+      "x": "3fb0000000000000",
+      "lo": "3f90000000000000",
+      "hi": "3f90000000000001",
+      "kind": "exact",
+      "expected": [
+        "3f90000000000000",
+        "3f90000000000000",
+        "3f90000000000000",
+        "3f90000000000000"
+      ]
+    },
+    {
+      "x": "3fb0000000000001",
+      "lo": "3f90000000000001",
+      "hi": "3f90000000000002",
+      "kind": "above",
+      "expected": [
+        "3f90000000000002",
+        "3f90000000000001",
+        "3f90000000000002",
+        "3f90000000000001"
+      ]
+    },
+    {
+      "x": "3fb0000800010000",
+      "lo": "3f90000c00030000",
+      "hi": "3f90000c00030001",
+      "kind": "below",
+      "expected": [
+        "3f90000c00030000",
+        "3f90000c00030000",
+        "3f90000c00030001",
+        "3f90000c00030000"
+      ]
+    },
+    {
+      "x": "3fbfffffffffffff",
+      "lo": "3fa6a09e667f3bcb",
+      "hi": "3fa6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3fa6a09e667f3bcc",
+        "3fa6a09e667f3bcb",
+        "3fa6a09e667f3bcc",
+        "3fa6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3fc0000000000000",
+      "lo": "3fa6a09e667f3bcc",
+      "hi": "3fa6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3fa6a09e667f3bcd",
+        "3fa6a09e667f3bcc",
+        "3fa6a09e667f3bcd",
+        "3fa6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3fc0000000000001",
+      "lo": "3fa6a09e667f3bce",
+      "hi": "3fa6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3fa6a09e667f3bcf",
+        "3fa6a09e667f3bce",
+        "3fa6a09e667f3bcf",
+        "3fa6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3fcfffffffffffff",
+      "lo": "3fbffffffffffffe",
+      "hi": "3fbfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3fbfffffffffffff",
+        "3fbffffffffffffe",
+        "3fbfffffffffffff",
+        "3fbffffffffffffe"
+      ]
+    },
+    {
+      "x": "3fd0000000000000",
+      "lo": "3fc0000000000000",
+      "hi": "3fc0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3fc0000000000000",
+        "3fc0000000000000",
+        "3fc0000000000000",
+        "3fc0000000000000"
+      ]
+    },
+    {
+      "x": "3fd0000000000001",
+      "lo": "3fc0000000000001",
+      "hi": "3fc0000000000002",
+      "kind": "above",
+      "expected": [
+        "3fc0000000000002",
+        "3fc0000000000001",
+        "3fc0000000000002",
+        "3fc0000000000001"
+      ]
+    },
+    {
+      "x": "3fdfffffffffffff",
+      "lo": "3fd6a09e667f3bcb",
+      "hi": "3fd6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "3fd6a09e667f3bcc",
+        "3fd6a09e667f3bcb",
+        "3fd6a09e667f3bcc",
+        "3fd6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "3fe0000000000000",
+      "lo": "3fd6a09e667f3bcc",
+      "hi": "3fd6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "3fd6a09e667f3bcd",
+        "3fd6a09e667f3bcc",
+        "3fd6a09e667f3bcd",
+        "3fd6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "3fe0000000000001",
+      "lo": "3fd6a09e667f3bce",
+      "hi": "3fd6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "3fd6a09e667f3bcf",
+        "3fd6a09e667f3bce",
+        "3fd6a09e667f3bcf",
+        "3fd6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "3fe0000000000002",
+      "lo": "3fd6a09e667f3bd0",
+      "hi": "3fd6a09e667f3bd1",
+      "kind": "above",
+      "expected": [
+        "3fd6a09e667f3bd1",
+        "3fd6a09e667f3bd0",
+        "3fd6a09e667f3bd1",
+        "3fd6a09e667f3bd0"
+      ]
+    },
+    {
+      "x": "3fe5555555555555",
+      "lo": "3fe16b28f55d72d3",
+      "hi": "3fe16b28f55d72d4",
+      "kind": "above",
+      "expected": [
+        "3fe16b28f55d72d4",
+        "3fe16b28f55d72d3",
+        "3fe16b28f55d72d4",
+        "3fe16b28f55d72d3"
+      ]
+    },
+    {
+      "x": "3feaaaaaaaaaaaaa",
+      "lo": "3fe857dd943cb7f3",
+      "hi": "3fe857dd943cb7f4",
+      "kind": "below",
+      "expected": [
+        "3fe857dd943cb7f3",
+        "3fe857dd943cb7f3",
+        "3fe857dd943cb7f4",
+        "3fe857dd943cb7f3"
+      ]
+    },
+    {
+      "x": "3feffffffffffffe",
+      "lo": "3feffffffffffffd",
+      "hi": "3feffffffffffffe",
+      "kind": "below",
+      "expected": [
+        "3feffffffffffffd",
+        "3feffffffffffffd",
+        "3feffffffffffffe",
+        "3feffffffffffffd"
+      ]
+    },
+    {
+      "x": "3fefffffffffffff",
+      "lo": "3feffffffffffffe",
+      "hi": "3fefffffffffffff",
+      "kind": "above",
+      "expected": [
+        "3fefffffffffffff",
+        "3feffffffffffffe",
+        "3fefffffffffffff",
+        "3feffffffffffffe"
+      ]
+    },
+    {
+      "x": "3ff0000000000000",
+      "lo": "3ff0000000000000",
+      "hi": "3ff0000000000001",
+      "kind": "exact",
+      "expected": [
+        "3ff0000000000000",
+        "3ff0000000000000",
+        "3ff0000000000000",
+        "3ff0000000000000"
+      ]
+    },
+    {
+      "x": "3ff0000000000001",
+      "lo": "3ff0000000000001",
+      "hi": "3ff0000000000002",
+      "kind": "above",
+      "expected": [
+        "3ff0000000000002",
+        "3ff0000000000001",
+        "3ff0000000000002",
+        "3ff0000000000001"
+      ]
+    },
+    {
+      "x": "3ff0000000000002",
+      "lo": "3ff0000000000003",
+      "hi": "3ff0000000000004",
+      "kind": "below",
+      "expected": [
+        "3ff0000000000003",
+        "3ff0000000000003",
+        "3ff0000000000004",
+        "3ff0000000000003"
+      ]
+    },
+    {
+      "x": "3ff5555555555555",
+      "lo": "3ff8a2345cc04425",
+      "hi": "3ff8a2345cc04426",
+      "kind": "below",
+      "expected": [
+        "3ff8a2345cc04425",
+        "3ff8a2345cc04425",
+        "3ff8a2345cc04426",
+        "3ff8a2345cc04425"
+      ]
+    },
+    {
+      "x": "3ffaaaaaaaaaaaaa",
+      "lo": "40013698299dd678",
+      "hi": "40013698299dd679",
+      "kind": "below",
+      "expected": [
+        "40013698299dd678",
+        "40013698299dd678",
+        "40013698299dd679",
+        "40013698299dd678"
+      ]
+    },
+    {
+      "x": "3ffffffffffffffe",
+      "lo": "4006a09e667f3bca",
+      "hi": "4006a09e667f3bcb",
+      "kind": "below",
+      "expected": [
+        "4006a09e667f3bca",
+        "4006a09e667f3bca",
+        "4006a09e667f3bcb",
+        "4006a09e667f3bca"
+      ]
+    },
+    {
+      "x": "3fffffffffffffff",
+      "lo": "4006a09e667f3bcb",
+      "hi": "4006a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4006a09e667f3bcc",
+        "4006a09e667f3bcb",
+        "4006a09e667f3bcc",
+        "4006a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4000000000000000",
+      "lo": "4006a09e667f3bcc",
+      "hi": "4006a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4006a09e667f3bcd",
+        "4006a09e667f3bcc",
+        "4006a09e667f3bcd",
+        "4006a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4000000000000001",
+      "lo": "4006a09e667f3bce",
+      "hi": "4006a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4006a09e667f3bcf",
+        "4006a09e667f3bce",
+        "4006a09e667f3bcf",
+        "4006a09e667f3bce"
+      ]
+    },
+    {
+      "x": "4000000000000002",
+      "lo": "4006a09e667f3bd0",
+      "hi": "4006a09e667f3bd1",
+      "kind": "above",
+      "expected": [
+        "4006a09e667f3bd1",
+        "4006a09e667f3bd0",
+        "4006a09e667f3bd1",
+        "4006a09e667f3bd0"
+      ]
+    },
+    {
+      "x": "4005555555555555",
+      "lo": "40116b28f55d72d3",
+      "hi": "40116b28f55d72d4",
+      "kind": "above",
+      "expected": [
+        "40116b28f55d72d4",
+        "40116b28f55d72d3",
+        "40116b28f55d72d4",
+        "40116b28f55d72d3"
+      ]
+    },
+    {
+      "x": "400aaaaaaaaaaaaa",
+      "lo": "401857dd943cb7f3",
+      "hi": "401857dd943cb7f4",
+      "kind": "below",
+      "expected": [
+        "401857dd943cb7f3",
+        "401857dd943cb7f3",
+        "401857dd943cb7f4",
+        "401857dd943cb7f3"
+      ]
+    },
+    {
+      "x": "400ffffffffffffe",
+      "lo": "401ffffffffffffd",
+      "hi": "401ffffffffffffe",
+      "kind": "below",
+      "expected": [
+        "401ffffffffffffd",
+        "401ffffffffffffd",
+        "401ffffffffffffe",
+        "401ffffffffffffd"
+      ]
+    },
+    {
+      "x": "400fffffffffffff",
+      "lo": "401ffffffffffffe",
+      "hi": "401fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "401fffffffffffff",
+        "401ffffffffffffe",
+        "401fffffffffffff",
+        "401ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4010000000000000",
+      "lo": "4020000000000000",
+      "hi": "4020000000000001",
+      "kind": "exact",
+      "expected": [
+        "4020000000000000",
+        "4020000000000000",
+        "4020000000000000",
+        "4020000000000000"
+      ]
+    },
+    {
+      "x": "4010000000000001",
+      "lo": "4020000000000001",
+      "hi": "4020000000000002",
+      "kind": "above",
+      "expected": [
+        "4020000000000002",
+        "4020000000000001",
+        "4020000000000002",
+        "4020000000000001"
+      ]
+    },
+    {
+      "x": "401fffffffffffff",
+      "lo": "4036a09e667f3bcb",
+      "hi": "4036a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4036a09e667f3bcc",
+        "4036a09e667f3bcb",
+        "4036a09e667f3bcc",
+        "4036a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4020000000000000",
+      "lo": "4036a09e667f3bcc",
+      "hi": "4036a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4036a09e667f3bcd",
+        "4036a09e667f3bcc",
+        "4036a09e667f3bcd",
+        "4036a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4020000000000001",
+      "lo": "4036a09e667f3bce",
+      "hi": "4036a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4036a09e667f3bcf",
+        "4036a09e667f3bce",
+        "4036a09e667f3bcf",
+        "4036a09e667f3bce"
+      ]
+    },
+    {
+      "x": "4022000000000000",
+      "lo": "403b000000000000",
+      "hi": "403b000000000001",
+      "kind": "exact",
+      "expected": [
+        "403b000000000000",
+        "403b000000000000",
+        "403b000000000000",
+        "403b000000000000"
+      ]
+    },
+    {
+      "x": "402fffffffffffff",
+      "lo": "404ffffffffffffe",
+      "hi": "404fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "404fffffffffffff",
+        "404ffffffffffffe",
+        "404fffffffffffff",
+        "404ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4030000000000000",
+      "lo": "4050000000000000",
+      "hi": "4050000000000001",
+      "kind": "exact",
+      "expected": [
+        "4050000000000000",
+        "4050000000000000",
+        "4050000000000000",
+        "4050000000000000"
+      ]
+    },
+    {
+      "x": "4030000000000001",
+      "lo": "4050000000000001",
+      "hi": "4050000000000002",
+      "kind": "above",
+      "expected": [
+        "4050000000000002",
+        "4050000000000001",
+        "4050000000000002",
+        "4050000000000001"
+      ]
+    },
+    {
+      "x": "403fffffffffffff",
+      "lo": "4066a09e667f3bcb",
+      "hi": "4066a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4066a09e667f3bcc",
+        "4066a09e667f3bcb",
+        "4066a09e667f3bcc",
+        "4066a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4040000000000000",
+      "lo": "4066a09e667f3bcc",
+      "hi": "4066a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4066a09e667f3bcd",
+        "4066a09e667f3bcc",
+        "4066a09e667f3bcd",
+        "4066a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4040000000000001",
+      "lo": "4066a09e667f3bce",
+      "hi": "4066a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4066a09e667f3bcf",
+        "4066a09e667f3bce",
+        "4066a09e667f3bcf",
+        "4066a09e667f3bce"
+      ]
+    },
+    {
+      "x": "404fffffffffffff",
+      "lo": "407ffffffffffffe",
+      "hi": "407fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "407fffffffffffff",
+        "407ffffffffffffe",
+        "407fffffffffffff",
+        "407ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4050000000000000",
+      "lo": "4080000000000000",
+      "hi": "4080000000000001",
+      "kind": "exact",
+      "expected": [
+        "4080000000000000",
+        "4080000000000000",
+        "4080000000000000",
+        "4080000000000000"
+      ]
+    },
+    {
+      "x": "4050000000000001",
+      "lo": "4080000000000001",
+      "hi": "4080000000000002",
+      "kind": "above",
+      "expected": [
+        "4080000000000002",
+        "4080000000000001",
+        "4080000000000002",
+        "4080000000000001"
+      ]
+    },
+    {
+      "x": "405fffffffffffff",
+      "lo": "4096a09e667f3bcb",
+      "hi": "4096a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4096a09e667f3bcc",
+        "4096a09e667f3bcb",
+        "4096a09e667f3bcc",
+        "4096a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4060000000000000",
+      "lo": "4096a09e667f3bcc",
+      "hi": "4096a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4096a09e667f3bcd",
+        "4096a09e667f3bcc",
+        "4096a09e667f3bcd",
+        "4096a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4060000000000001",
+      "lo": "4096a09e667f3bce",
+      "hi": "4096a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4096a09e667f3bcf",
+        "4096a09e667f3bce",
+        "4096a09e667f3bcf",
+        "4096a09e667f3bce"
+      ]
+    },
+    {
+      "x": "406fffffffffffff",
+      "lo": "40affffffffffffe",
+      "hi": "40afffffffffffff",
+      "kind": "above",
+      "expected": [
+        "40afffffffffffff",
+        "40affffffffffffe",
+        "40afffffffffffff",
+        "40affffffffffffe"
+      ]
+    },
+    {
+      "x": "4070000000000000",
+      "lo": "40b0000000000000",
+      "hi": "40b0000000000001",
+      "kind": "exact",
+      "expected": [
+        "40b0000000000000",
+        "40b0000000000000",
+        "40b0000000000000",
+        "40b0000000000000"
+      ]
+    },
+    {
+      "x": "4070000000000001",
+      "lo": "40b0000000000001",
+      "hi": "40b0000000000002",
+      "kind": "above",
+      "expected": [
+        "40b0000000000002",
+        "40b0000000000001",
+        "40b0000000000002",
+        "40b0000000000001"
+      ]
+    },
+    {
+      "x": "407fffffffffffff",
+      "lo": "40c6a09e667f3bcb",
+      "hi": "40c6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "40c6a09e667f3bcc",
+        "40c6a09e667f3bcb",
+        "40c6a09e667f3bcc",
+        "40c6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4080000000000000",
+      "lo": "40c6a09e667f3bcc",
+      "hi": "40c6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "40c6a09e667f3bcd",
+        "40c6a09e667f3bcc",
+        "40c6a09e667f3bcd",
+        "40c6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4080000000000001",
+      "lo": "40c6a09e667f3bce",
+      "hi": "40c6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "40c6a09e667f3bcf",
+        "40c6a09e667f3bce",
+        "40c6a09e667f3bcf",
+        "40c6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "408fffffffffffff",
+      "lo": "40dffffffffffffe",
+      "hi": "40dfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "40dfffffffffffff",
+        "40dffffffffffffe",
+        "40dfffffffffffff",
+        "40dffffffffffffe"
+      ]
+    },
+    {
+      "x": "4090000000000000",
+      "lo": "40e0000000000000",
+      "hi": "40e0000000000001",
+      "kind": "exact",
+      "expected": [
+        "40e0000000000000",
+        "40e0000000000000",
+        "40e0000000000000",
+        "40e0000000000000"
+      ]
+    },
+    {
+      "x": "4090000000000001",
+      "lo": "40e0000000000001",
+      "hi": "40e0000000000002",
+      "kind": "above",
+      "expected": [
+        "40e0000000000002",
+        "40e0000000000001",
+        "40e0000000000002",
+        "40e0000000000001"
+      ]
+    },
+    {
+      "x": "409fffffffffffff",
+      "lo": "40f6a09e667f3bcb",
+      "hi": "40f6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "40f6a09e667f3bcc",
+        "40f6a09e667f3bcb",
+        "40f6a09e667f3bcc",
+        "40f6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "40a0000000000000",
+      "lo": "40f6a09e667f3bcc",
+      "hi": "40f6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "40f6a09e667f3bcd",
+        "40f6a09e667f3bcc",
+        "40f6a09e667f3bcd",
+        "40f6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "40a0000000000001",
+      "lo": "40f6a09e667f3bce",
+      "hi": "40f6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "40f6a09e667f3bcf",
+        "40f6a09e667f3bce",
+        "40f6a09e667f3bcf",
+        "40f6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "40afffffffffffff",
+      "lo": "410ffffffffffffe",
+      "hi": "410fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "410fffffffffffff",
+        "410ffffffffffffe",
+        "410fffffffffffff",
+        "410ffffffffffffe"
+      ]
+    },
+    {
+      "x": "40b0000000000000",
+      "lo": "4110000000000000",
+      "hi": "4110000000000001",
+      "kind": "exact",
+      "expected": [
+        "4110000000000000",
+        "4110000000000000",
+        "4110000000000000",
+        "4110000000000000"
+      ]
+    },
+    {
+      "x": "40b0000000000001",
+      "lo": "4110000000000001",
+      "hi": "4110000000000002",
+      "kind": "above",
+      "expected": [
+        "4110000000000002",
+        "4110000000000001",
+        "4110000000000002",
+        "4110000000000001"
+      ]
+    },
+    {
+      "x": "40bfffffffffffff",
+      "lo": "4126a09e667f3bcb",
+      "hi": "4126a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4126a09e667f3bcc",
+        "4126a09e667f3bcb",
+        "4126a09e667f3bcc",
+        "4126a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "40c0000000000000",
+      "lo": "4126a09e667f3bcc",
+      "hi": "4126a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4126a09e667f3bcd",
+        "4126a09e667f3bcc",
+        "4126a09e667f3bcd",
+        "4126a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "40c0000000000001",
+      "lo": "4126a09e667f3bce",
+      "hi": "4126a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4126a09e667f3bcf",
+        "4126a09e667f3bce",
+        "4126a09e667f3bcf",
+        "4126a09e667f3bce"
+      ]
+    },
+    {
+      "x": "40cfffffffffffff",
+      "lo": "413ffffffffffffe",
+      "hi": "413fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "413fffffffffffff",
+        "413ffffffffffffe",
+        "413fffffffffffff",
+        "413ffffffffffffe"
+      ]
+    },
+    {
+      "x": "40d0000000000000",
+      "lo": "4140000000000000",
+      "hi": "4140000000000001",
+      "kind": "exact",
+      "expected": [
+        "4140000000000000",
+        "4140000000000000",
+        "4140000000000000",
+        "4140000000000000"
+      ]
+    },
+    {
+      "x": "40d0000000000001",
+      "lo": "4140000000000001",
+      "hi": "4140000000000002",
+      "kind": "above",
+      "expected": [
+        "4140000000000002",
+        "4140000000000001",
+        "4140000000000002",
+        "4140000000000001"
+      ]
+    },
+    {
+      "x": "40dfffffffffffff",
+      "lo": "4156a09e667f3bcb",
+      "hi": "4156a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4156a09e667f3bcc",
+        "4156a09e667f3bcb",
+        "4156a09e667f3bcc",
+        "4156a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "40e0000000000000",
+      "lo": "4156a09e667f3bcc",
+      "hi": "4156a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4156a09e667f3bcd",
+        "4156a09e667f3bcc",
+        "4156a09e667f3bcd",
+        "4156a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "40e0000000000001",
+      "lo": "4156a09e667f3bce",
+      "hi": "4156a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4156a09e667f3bcf",
+        "4156a09e667f3bce",
+        "4156a09e667f3bcf",
+        "4156a09e667f3bce"
+      ]
+    },
+    {
+      "x": "40efffffffffffff",
+      "lo": "416ffffffffffffe",
+      "hi": "416fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "416fffffffffffff",
+        "416ffffffffffffe",
+        "416fffffffffffff",
+        "416ffffffffffffe"
+      ]
+    },
+    {
+      "x": "40f0000000000000",
+      "lo": "4170000000000000",
+      "hi": "4170000000000001",
+      "kind": "exact",
+      "expected": [
+        "4170000000000000",
+        "4170000000000000",
+        "4170000000000000",
+        "4170000000000000"
+      ]
+    },
+    {
+      "x": "40f0000000000001",
+      "lo": "4170000000000001",
+      "hi": "4170000000000002",
+      "kind": "above",
+      "expected": [
+        "4170000000000002",
+        "4170000000000001",
+        "4170000000000002",
+        "4170000000000001"
+      ]
+    },
+    {
+      "x": "40ffffffffffffff",
+      "lo": "4186a09e667f3bcb",
+      "hi": "4186a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4186a09e667f3bcc",
+        "4186a09e667f3bcb",
+        "4186a09e667f3bcc",
+        "4186a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4100000000000000",
+      "lo": "4186a09e667f3bcc",
+      "hi": "4186a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4186a09e667f3bcd",
+        "4186a09e667f3bcc",
+        "4186a09e667f3bcd",
+        "4186a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4100000000000001",
+      "lo": "4186a09e667f3bce",
+      "hi": "4186a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4186a09e667f3bcf",
+        "4186a09e667f3bce",
+        "4186a09e667f3bcf",
+        "4186a09e667f3bce"
+      ]
+    },
+    {
+      "x": "410fffffffffffff",
+      "lo": "419ffffffffffffe",
+      "hi": "419fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "419fffffffffffff",
+        "419ffffffffffffe",
+        "419fffffffffffff",
+        "419ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4110000000000000",
+      "lo": "41a0000000000000",
+      "hi": "41a0000000000001",
+      "kind": "exact",
+      "expected": [
+        "41a0000000000000",
+        "41a0000000000000",
+        "41a0000000000000",
+        "41a0000000000000"
+      ]
+    },
+    {
+      "x": "4110000000000001",
+      "lo": "41a0000000000001",
+      "hi": "41a0000000000002",
+      "kind": "above",
+      "expected": [
+        "41a0000000000002",
+        "41a0000000000001",
+        "41a0000000000002",
+        "41a0000000000001"
+      ]
+    },
+    {
+      "x": "411fffffffffffff",
+      "lo": "41b6a09e667f3bcb",
+      "hi": "41b6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "41b6a09e667f3bcc",
+        "41b6a09e667f3bcb",
+        "41b6a09e667f3bcc",
+        "41b6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4120000000000000",
+      "lo": "41b6a09e667f3bcc",
+      "hi": "41b6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "41b6a09e667f3bcd",
+        "41b6a09e667f3bcc",
+        "41b6a09e667f3bcd",
+        "41b6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4120000000000001",
+      "lo": "41b6a09e667f3bce",
+      "hi": "41b6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "41b6a09e667f3bcf",
+        "41b6a09e667f3bce",
+        "41b6a09e667f3bcf",
+        "41b6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "412fffffffffffff",
+      "lo": "41cffffffffffffe",
+      "hi": "41cfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "41cfffffffffffff",
+        "41cffffffffffffe",
+        "41cfffffffffffff",
+        "41cffffffffffffe"
+      ]
+    },
+    {
+      "x": "4130000000000000",
+      "lo": "41d0000000000000",
+      "hi": "41d0000000000001",
+      "kind": "exact",
+      "expected": [
+        "41d0000000000000",
+        "41d0000000000000",
+        "41d0000000000000",
+        "41d0000000000000"
+      ]
+    },
+    {
+      "x": "4130000000000001",
+      "lo": "41d0000000000001",
+      "hi": "41d0000000000002",
+      "kind": "above",
+      "expected": [
+        "41d0000000000002",
+        "41d0000000000001",
+        "41d0000000000002",
+        "41d0000000000001"
+      ]
+    },
+    {
+      "x": "413fffffffffffff",
+      "lo": "41e6a09e667f3bcb",
+      "hi": "41e6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "41e6a09e667f3bcc",
+        "41e6a09e667f3bcb",
+        "41e6a09e667f3bcc",
+        "41e6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4140000000000000",
+      "lo": "41e6a09e667f3bcc",
+      "hi": "41e6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "41e6a09e667f3bcd",
+        "41e6a09e667f3bcc",
+        "41e6a09e667f3bcd",
+        "41e6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4140000000000001",
+      "lo": "41e6a09e667f3bce",
+      "hi": "41e6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "41e6a09e667f3bcf",
+        "41e6a09e667f3bce",
+        "41e6a09e667f3bcf",
+        "41e6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "414fffffffffffff",
+      "lo": "41fffffffffffffe",
+      "hi": "41ffffffffffffff",
+      "kind": "above",
+      "expected": [
+        "41ffffffffffffff",
+        "41fffffffffffffe",
+        "41ffffffffffffff",
+        "41fffffffffffffe"
+      ]
+    },
+    {
+      "x": "4150000000000000",
+      "lo": "4200000000000000",
+      "hi": "4200000000000001",
+      "kind": "exact",
+      "expected": [
+        "4200000000000000",
+        "4200000000000000",
+        "4200000000000000",
+        "4200000000000000"
+      ]
+    },
+    {
+      "x": "4150000000000001",
+      "lo": "4200000000000001",
+      "hi": "4200000000000002",
+      "kind": "above",
+      "expected": [
+        "4200000000000002",
+        "4200000000000001",
+        "4200000000000002",
+        "4200000000000001"
+      ]
+    },
+    {
+      "x": "415fffffffffffff",
+      "lo": "4216a09e667f3bcb",
+      "hi": "4216a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4216a09e667f3bcc",
+        "4216a09e667f3bcb",
+        "4216a09e667f3bcc",
+        "4216a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4160000000000000",
+      "lo": "4216a09e667f3bcc",
+      "hi": "4216a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4216a09e667f3bcd",
+        "4216a09e667f3bcc",
+        "4216a09e667f3bcd",
+        "4216a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4160000000000001",
+      "lo": "4216a09e667f3bce",
+      "hi": "4216a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4216a09e667f3bcf",
+        "4216a09e667f3bce",
+        "4216a09e667f3bcf",
+        "4216a09e667f3bce"
+      ]
+    },
+    {
+      "x": "416fffffffffffff",
+      "lo": "422ffffffffffffe",
+      "hi": "422fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "422fffffffffffff",
+        "422ffffffffffffe",
+        "422fffffffffffff",
+        "422ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4170000000000000",
+      "lo": "4230000000000000",
+      "hi": "4230000000000001",
+      "kind": "exact",
+      "expected": [
+        "4230000000000000",
+        "4230000000000000",
+        "4230000000000000",
+        "4230000000000000"
+      ]
+    },
+    {
+      "x": "4170000000000001",
+      "lo": "4230000000000001",
+      "hi": "4230000000000002",
+      "kind": "above",
+      "expected": [
+        "4230000000000002",
+        "4230000000000001",
+        "4230000000000002",
+        "4230000000000001"
+      ]
+    },
+    {
+      "x": "417fffffffffffff",
+      "lo": "4246a09e667f3bcb",
+      "hi": "4246a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4246a09e667f3bcc",
+        "4246a09e667f3bcb",
+        "4246a09e667f3bcc",
+        "4246a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4180000000000000",
+      "lo": "4246a09e667f3bcc",
+      "hi": "4246a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4246a09e667f3bcd",
+        "4246a09e667f3bcc",
+        "4246a09e667f3bcd",
+        "4246a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4180000000000001",
+      "lo": "4246a09e667f3bce",
+      "hi": "4246a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4246a09e667f3bcf",
+        "4246a09e667f3bce",
+        "4246a09e667f3bcf",
+        "4246a09e667f3bce"
+      ]
+    },
+    {
+      "x": "418fffffffffffff",
+      "lo": "425ffffffffffffe",
+      "hi": "425fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "425fffffffffffff",
+        "425ffffffffffffe",
+        "425fffffffffffff",
+        "425ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4190000000000000",
+      "lo": "4260000000000000",
+      "hi": "4260000000000001",
+      "kind": "exact",
+      "expected": [
+        "4260000000000000",
+        "4260000000000000",
+        "4260000000000000",
+        "4260000000000000"
+      ]
+    },
+    {
+      "x": "4190000000000001",
+      "lo": "4260000000000001",
+      "hi": "4260000000000002",
+      "kind": "above",
+      "expected": [
+        "4260000000000002",
+        "4260000000000001",
+        "4260000000000002",
+        "4260000000000001"
+      ]
+    },
+    {
+      "x": "419fffffffffffff",
+      "lo": "4276a09e667f3bcb",
+      "hi": "4276a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4276a09e667f3bcc",
+        "4276a09e667f3bcb",
+        "4276a09e667f3bcc",
+        "4276a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "41a0000000000000",
+      "lo": "4276a09e667f3bcc",
+      "hi": "4276a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4276a09e667f3bcd",
+        "4276a09e667f3bcc",
+        "4276a09e667f3bcd",
+        "4276a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "41a0000000000001",
+      "lo": "4276a09e667f3bce",
+      "hi": "4276a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4276a09e667f3bcf",
+        "4276a09e667f3bce",
+        "4276a09e667f3bcf",
+        "4276a09e667f3bce"
+      ]
+    },
+    {
+      "x": "41afffffffffffff",
+      "lo": "428ffffffffffffe",
+      "hi": "428fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "428fffffffffffff",
+        "428ffffffffffffe",
+        "428fffffffffffff",
+        "428ffffffffffffe"
+      ]
+    },
+    {
+      "x": "41b0000000000000",
+      "lo": "4290000000000000",
+      "hi": "4290000000000001",
+      "kind": "exact",
+      "expected": [
+        "4290000000000000",
+        "4290000000000000",
+        "4290000000000000",
+        "4290000000000000"
+      ]
+    },
+    {
+      "x": "41b0000000000001",
+      "lo": "4290000000000001",
+      "hi": "4290000000000002",
+      "kind": "above",
+      "expected": [
+        "4290000000000002",
+        "4290000000000001",
+        "4290000000000002",
+        "4290000000000001"
+      ]
+    },
+    {
+      "x": "41bfffffffffffff",
+      "lo": "42a6a09e667f3bcb",
+      "hi": "42a6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "42a6a09e667f3bcc",
+        "42a6a09e667f3bcb",
+        "42a6a09e667f3bcc",
+        "42a6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "41c0000000000000",
+      "lo": "42a6a09e667f3bcc",
+      "hi": "42a6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "42a6a09e667f3bcd",
+        "42a6a09e667f3bcc",
+        "42a6a09e667f3bcd",
+        "42a6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "41c0000000000001",
+      "lo": "42a6a09e667f3bce",
+      "hi": "42a6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "42a6a09e667f3bcf",
+        "42a6a09e667f3bce",
+        "42a6a09e667f3bcf",
+        "42a6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "41cfffffffffffff",
+      "lo": "42bffffffffffffe",
+      "hi": "42bfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "42bfffffffffffff",
+        "42bffffffffffffe",
+        "42bfffffffffffff",
+        "42bffffffffffffe"
+      ]
+    },
+    {
+      "x": "41d0000000000000",
+      "lo": "42c0000000000000",
+      "hi": "42c0000000000001",
+      "kind": "exact",
+      "expected": [
+        "42c0000000000000",
+        "42c0000000000000",
+        "42c0000000000000",
+        "42c0000000000000"
+      ]
+    },
+    {
+      "x": "41d0000000000001",
+      "lo": "42c0000000000001",
+      "hi": "42c0000000000002",
+      "kind": "above",
+      "expected": [
+        "42c0000000000002",
+        "42c0000000000001",
+        "42c0000000000002",
+        "42c0000000000001"
+      ]
+    },
+    {
+      "x": "41dfffffffffffff",
+      "lo": "42d6a09e667f3bcb",
+      "hi": "42d6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "42d6a09e667f3bcc",
+        "42d6a09e667f3bcb",
+        "42d6a09e667f3bcc",
+        "42d6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "41e0000000000000",
+      "lo": "42d6a09e667f3bcc",
+      "hi": "42d6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "42d6a09e667f3bcd",
+        "42d6a09e667f3bcc",
+        "42d6a09e667f3bcd",
+        "42d6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "41e0000000000001",
+      "lo": "42d6a09e667f3bce",
+      "hi": "42d6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "42d6a09e667f3bcf",
+        "42d6a09e667f3bce",
+        "42d6a09e667f3bcf",
+        "42d6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "41efffffffffffff",
+      "lo": "42effffffffffffe",
+      "hi": "42efffffffffffff",
+      "kind": "above",
+      "expected": [
+        "42efffffffffffff",
+        "42effffffffffffe",
+        "42efffffffffffff",
+        "42effffffffffffe"
+      ]
+    },
+    {
+      "x": "41f0000000000000",
+      "lo": "42f0000000000000",
+      "hi": "42f0000000000001",
+      "kind": "exact",
+      "expected": [
+        "42f0000000000000",
+        "42f0000000000000",
+        "42f0000000000000",
+        "42f0000000000000"
+      ]
+    },
+    {
+      "x": "41f0000000000001",
+      "lo": "42f0000000000001",
+      "hi": "42f0000000000002",
+      "kind": "above",
+      "expected": [
+        "42f0000000000002",
+        "42f0000000000001",
+        "42f0000000000002",
+        "42f0000000000001"
+      ]
+    },
+    {
+      "x": "41ffffffffffffff",
+      "lo": "4306a09e667f3bcb",
+      "hi": "4306a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4306a09e667f3bcc",
+        "4306a09e667f3bcb",
+        "4306a09e667f3bcc",
+        "4306a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4200000000000000",
+      "lo": "4306a09e667f3bcc",
+      "hi": "4306a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4306a09e667f3bcd",
+        "4306a09e667f3bcc",
+        "4306a09e667f3bcd",
+        "4306a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4200000000000001",
+      "lo": "4306a09e667f3bce",
+      "hi": "4306a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4306a09e667f3bcf",
+        "4306a09e667f3bce",
+        "4306a09e667f3bcf",
+        "4306a09e667f3bce"
+      ]
+    },
+    {
+      "x": "420fffffffffffff",
+      "lo": "431ffffffffffffe",
+      "hi": "431fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "431fffffffffffff",
+        "431ffffffffffffe",
+        "431fffffffffffff",
+        "431ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4210000000000000",
+      "lo": "4320000000000000",
+      "hi": "4320000000000001",
+      "kind": "exact",
+      "expected": [
+        "4320000000000000",
+        "4320000000000000",
+        "4320000000000000",
+        "4320000000000000"
+      ]
+    },
+    {
+      "x": "4210000000000001",
+      "lo": "4320000000000001",
+      "hi": "4320000000000002",
+      "kind": "above",
+      "expected": [
+        "4320000000000002",
+        "4320000000000001",
+        "4320000000000002",
+        "4320000000000001"
+      ]
+    },
+    {
+      "x": "421fffffffffffff",
+      "lo": "4336a09e667f3bcb",
+      "hi": "4336a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4336a09e667f3bcc",
+        "4336a09e667f3bcb",
+        "4336a09e667f3bcc",
+        "4336a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4220000000000000",
+      "lo": "4336a09e667f3bcc",
+      "hi": "4336a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4336a09e667f3bcd",
+        "4336a09e667f3bcc",
+        "4336a09e667f3bcd",
+        "4336a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4220000000000001",
+      "lo": "4336a09e667f3bce",
+      "hi": "4336a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4336a09e667f3bcf",
+        "4336a09e667f3bce",
+        "4336a09e667f3bcf",
+        "4336a09e667f3bce"
+      ]
+    },
+    {
+      "x": "422428986d020000",
+      "lo": "433fffe6e1bdd63f",
+      "hi": "433fffe6e1bdd640",
+      "kind": "exact",
+      "expected": [
+        "433fffe6e1bdd63f",
+        "433fffe6e1bdd63f",
+        "433fffe6e1bdd63f",
+        "433fffe6e1bdd63f"
+      ]
+    },
+    {
+      "x": "422689c835820000",
+      "lo": "4342ea374019df10",
+      "hi": "4342ea374019df11",
+      "kind": "tie-even-down",
+      "expected": [
+        "4342ea374019df10",
+        "4342ea374019df10",
+        "4342ea374019df11",
+        "4342ea374019df10"
+      ]
+    },
+    {
+      "x": "422689e310920000",
+      "lo": "4342ea590eda539d",
+      "hi": "4342ea590eda539e",
+      "kind": "tie-even-up",
+      "expected": [
+        "4342ea590eda539e",
+        "4342ea590eda539d",
+        "4342ea590eda539e",
+        "4342ea590eda539d"
+      ]
+    },
+    {
+      "x": "422fffffffffffff",
+      "lo": "434ffffffffffffe",
+      "hi": "434fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "434fffffffffffff",
+        "434ffffffffffffe",
+        "434fffffffffffff",
+        "434ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4230000000000000",
+      "lo": "4350000000000000",
+      "hi": "4350000000000001",
+      "kind": "exact",
+      "expected": [
+        "4350000000000000",
+        "4350000000000000",
+        "4350000000000000",
+        "4350000000000000"
+      ]
+    },
+    {
+      "x": "4230000000000001",
+      "lo": "4350000000000001",
+      "hi": "4350000000000002",
+      "kind": "above",
+      "expected": [
+        "4350000000000002",
+        "4350000000000001",
+        "4350000000000002",
+        "4350000000000001"
+      ]
+    },
+    {
+      "x": "4230000800010000",
+      "lo": "4350000c00030000",
+      "hi": "4350000c00030001",
+      "kind": "below",
+      "expected": [
+        "4350000c00030000",
+        "4350000c00030000",
+        "4350000c00030001",
+        "4350000c00030000"
+      ]
+    },
+    {
+      "x": "423fffffffffffff",
+      "lo": "4366a09e667f3bcb",
+      "hi": "4366a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4366a09e667f3bcc",
+        "4366a09e667f3bcb",
+        "4366a09e667f3bcc",
+        "4366a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4240000000000000",
+      "lo": "4366a09e667f3bcc",
+      "hi": "4366a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4366a09e667f3bcd",
+        "4366a09e667f3bcc",
+        "4366a09e667f3bcd",
+        "4366a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4240000000000001",
+      "lo": "4366a09e667f3bce",
+      "hi": "4366a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4366a09e667f3bcf",
+        "4366a09e667f3bce",
+        "4366a09e667f3bcf",
+        "4366a09e667f3bce"
+      ]
+    },
+    {
+      "x": "424fffffffffffff",
+      "lo": "437ffffffffffffe",
+      "hi": "437fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "437fffffffffffff",
+        "437ffffffffffffe",
+        "437fffffffffffff",
+        "437ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4250000000000000",
+      "lo": "4380000000000000",
+      "hi": "4380000000000001",
+      "kind": "exact",
+      "expected": [
+        "4380000000000000",
+        "4380000000000000",
+        "4380000000000000",
+        "4380000000000000"
+      ]
+    },
+    {
+      "x": "4250000000000001",
+      "lo": "4380000000000001",
+      "hi": "4380000000000002",
+      "kind": "above",
+      "expected": [
+        "4380000000000002",
+        "4380000000000001",
+        "4380000000000002",
+        "4380000000000001"
+      ]
+    },
+    {
+      "x": "425fffffffffffff",
+      "lo": "4396a09e667f3bcb",
+      "hi": "4396a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4396a09e667f3bcc",
+        "4396a09e667f3bcb",
+        "4396a09e667f3bcc",
+        "4396a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4260000000000000",
+      "lo": "4396a09e667f3bcc",
+      "hi": "4396a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4396a09e667f3bcd",
+        "4396a09e667f3bcc",
+        "4396a09e667f3bcd",
+        "4396a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4260000000000001",
+      "lo": "4396a09e667f3bce",
+      "hi": "4396a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4396a09e667f3bcf",
+        "4396a09e667f3bce",
+        "4396a09e667f3bcf",
+        "4396a09e667f3bce"
+      ]
+    },
+    {
+      "x": "426fffffffffffff",
+      "lo": "43affffffffffffe",
+      "hi": "43afffffffffffff",
+      "kind": "above",
+      "expected": [
+        "43afffffffffffff",
+        "43affffffffffffe",
+        "43afffffffffffff",
+        "43affffffffffffe"
+      ]
+    },
+    {
+      "x": "4270000000000000",
+      "lo": "43b0000000000000",
+      "hi": "43b0000000000001",
+      "kind": "exact",
+      "expected": [
+        "43b0000000000000",
+        "43b0000000000000",
+        "43b0000000000000",
+        "43b0000000000000"
+      ]
+    },
+    {
+      "x": "4270000000000001",
+      "lo": "43b0000000000001",
+      "hi": "43b0000000000002",
+      "kind": "above",
+      "expected": [
+        "43b0000000000002",
+        "43b0000000000001",
+        "43b0000000000002",
+        "43b0000000000001"
+      ]
+    },
+    {
+      "x": "427fffffffffffff",
+      "lo": "43c6a09e667f3bcb",
+      "hi": "43c6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "43c6a09e667f3bcc",
+        "43c6a09e667f3bcb",
+        "43c6a09e667f3bcc",
+        "43c6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4280000000000000",
+      "lo": "43c6a09e667f3bcc",
+      "hi": "43c6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "43c6a09e667f3bcd",
+        "43c6a09e667f3bcc",
+        "43c6a09e667f3bcd",
+        "43c6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4280000000000001",
+      "lo": "43c6a09e667f3bce",
+      "hi": "43c6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "43c6a09e667f3bcf",
+        "43c6a09e667f3bce",
+        "43c6a09e667f3bcf",
+        "43c6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "428fffffffffffff",
+      "lo": "43dffffffffffffe",
+      "hi": "43dfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "43dfffffffffffff",
+        "43dffffffffffffe",
+        "43dfffffffffffff",
+        "43dffffffffffffe"
+      ]
+    },
+    {
+      "x": "4290000000000000",
+      "lo": "43e0000000000000",
+      "hi": "43e0000000000001",
+      "kind": "exact",
+      "expected": [
+        "43e0000000000000",
+        "43e0000000000000",
+        "43e0000000000000",
+        "43e0000000000000"
+      ]
+    },
+    {
+      "x": "4290000000000001",
+      "lo": "43e0000000000001",
+      "hi": "43e0000000000002",
+      "kind": "above",
+      "expected": [
+        "43e0000000000002",
+        "43e0000000000001",
+        "43e0000000000002",
+        "43e0000000000001"
+      ]
+    },
+    {
+      "x": "429fffffffffffff",
+      "lo": "43f6a09e667f3bcb",
+      "hi": "43f6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "43f6a09e667f3bcc",
+        "43f6a09e667f3bcb",
+        "43f6a09e667f3bcc",
+        "43f6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "42a0000000000000",
+      "lo": "43f6a09e667f3bcc",
+      "hi": "43f6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "43f6a09e667f3bcd",
+        "43f6a09e667f3bcc",
+        "43f6a09e667f3bcd",
+        "43f6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "42a0000000000001",
+      "lo": "43f6a09e667f3bce",
+      "hi": "43f6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "43f6a09e667f3bcf",
+        "43f6a09e667f3bce",
+        "43f6a09e667f3bcf",
+        "43f6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "42a2000000000000",
+      "lo": "43fb000000000000",
+      "hi": "43fb000000000001",
+      "kind": "exact",
+      "expected": [
+        "43fb000000000000",
+        "43fb000000000000",
+        "43fb000000000000",
+        "43fb000000000000"
+      ]
+    },
+    {
+      "x": "42afffffffffffff",
+      "lo": "440ffffffffffffe",
+      "hi": "440fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "440fffffffffffff",
+        "440ffffffffffffe",
+        "440fffffffffffff",
+        "440ffffffffffffe"
+      ]
+    },
+    {
+      "x": "42b0000000000000",
+      "lo": "4410000000000000",
+      "hi": "4410000000000001",
+      "kind": "exact",
+      "expected": [
+        "4410000000000000",
+        "4410000000000000",
+        "4410000000000000",
+        "4410000000000000"
+      ]
+    },
+    {
+      "x": "42b0000000000001",
+      "lo": "4410000000000001",
+      "hi": "4410000000000002",
+      "kind": "above",
+      "expected": [
+        "4410000000000002",
+        "4410000000000001",
+        "4410000000000002",
+        "4410000000000001"
+      ]
+    },
+    {
+      "x": "42bfffffffffffff",
+      "lo": "4426a09e667f3bcb",
+      "hi": "4426a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4426a09e667f3bcc",
+        "4426a09e667f3bcb",
+        "4426a09e667f3bcc",
+        "4426a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "42c0000000000000",
+      "lo": "4426a09e667f3bcc",
+      "hi": "4426a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4426a09e667f3bcd",
+        "4426a09e667f3bcc",
+        "4426a09e667f3bcd",
+        "4426a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "42c0000000000001",
+      "lo": "4426a09e667f3bce",
+      "hi": "4426a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4426a09e667f3bcf",
+        "4426a09e667f3bce",
+        "4426a09e667f3bcf",
+        "4426a09e667f3bce"
+      ]
+    },
+    {
+      "x": "42cfffffffffffff",
+      "lo": "443ffffffffffffe",
+      "hi": "443fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "443fffffffffffff",
+        "443ffffffffffffe",
+        "443fffffffffffff",
+        "443ffffffffffffe"
+      ]
+    },
+    {
+      "x": "42d0000000000000",
+      "lo": "4440000000000000",
+      "hi": "4440000000000001",
+      "kind": "exact",
+      "expected": [
+        "4440000000000000",
+        "4440000000000000",
+        "4440000000000000",
+        "4440000000000000"
+      ]
+    },
+    {
+      "x": "42d0000000000001",
+      "lo": "4440000000000001",
+      "hi": "4440000000000002",
+      "kind": "above",
+      "expected": [
+        "4440000000000002",
+        "4440000000000001",
+        "4440000000000002",
+        "4440000000000001"
+      ]
+    },
+    {
+      "x": "42dfffffffffffff",
+      "lo": "4456a09e667f3bcb",
+      "hi": "4456a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4456a09e667f3bcc",
+        "4456a09e667f3bcb",
+        "4456a09e667f3bcc",
+        "4456a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "42e0000000000000",
+      "lo": "4456a09e667f3bcc",
+      "hi": "4456a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4456a09e667f3bcd",
+        "4456a09e667f3bcc",
+        "4456a09e667f3bcd",
+        "4456a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "42e0000000000001",
+      "lo": "4456a09e667f3bce",
+      "hi": "4456a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4456a09e667f3bcf",
+        "4456a09e667f3bce",
+        "4456a09e667f3bcf",
+        "4456a09e667f3bce"
+      ]
+    },
+    {
+      "x": "42efffffffffffff",
+      "lo": "446ffffffffffffe",
+      "hi": "446fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "446fffffffffffff",
+        "446ffffffffffffe",
+        "446fffffffffffff",
+        "446ffffffffffffe"
+      ]
+    },
+    {
+      "x": "42f0000000000000",
+      "lo": "4470000000000000",
+      "hi": "4470000000000001",
+      "kind": "exact",
+      "expected": [
+        "4470000000000000",
+        "4470000000000000",
+        "4470000000000000",
+        "4470000000000000"
+      ]
+    },
+    {
+      "x": "42f0000000000001",
+      "lo": "4470000000000001",
+      "hi": "4470000000000002",
+      "kind": "above",
+      "expected": [
+        "4470000000000002",
+        "4470000000000001",
+        "4470000000000002",
+        "4470000000000001"
+      ]
+    },
+    {
+      "x": "42ffffffffffffff",
+      "lo": "4486a09e667f3bcb",
+      "hi": "4486a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4486a09e667f3bcc",
+        "4486a09e667f3bcb",
+        "4486a09e667f3bcc",
+        "4486a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4300000000000000",
+      "lo": "4486a09e667f3bcc",
+      "hi": "4486a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4486a09e667f3bcd",
+        "4486a09e667f3bcc",
+        "4486a09e667f3bcd",
+        "4486a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4300000000000001",
+      "lo": "4486a09e667f3bce",
+      "hi": "4486a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4486a09e667f3bcf",
+        "4486a09e667f3bce",
+        "4486a09e667f3bcf",
+        "4486a09e667f3bce"
+      ]
+    },
+    {
+      "x": "430fffffffffffff",
+      "lo": "449ffffffffffffe",
+      "hi": "449fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "449fffffffffffff",
+        "449ffffffffffffe",
+        "449fffffffffffff",
+        "449ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4310000000000000",
+      "lo": "44a0000000000000",
+      "hi": "44a0000000000001",
+      "kind": "exact",
+      "expected": [
+        "44a0000000000000",
+        "44a0000000000000",
+        "44a0000000000000",
+        "44a0000000000000"
+      ]
+    },
+    {
+      "x": "4310000000000001",
+      "lo": "44a0000000000001",
+      "hi": "44a0000000000002",
+      "kind": "above",
+      "expected": [
+        "44a0000000000002",
+        "44a0000000000001",
+        "44a0000000000002",
+        "44a0000000000001"
+      ]
+    },
+    {
+      "x": "4310000000000002",
+      "lo": "44a0000000000003",
+      "hi": "44a0000000000004",
+      "kind": "below",
+      "expected": [
+        "44a0000000000003",
+        "44a0000000000003",
+        "44a0000000000004",
+        "44a0000000000003"
+      ]
+    },
+    {
+      "x": "4315555555555555",
+      "lo": "44a8a2345cc04425",
+      "hi": "44a8a2345cc04426",
+      "kind": "below",
+      "expected": [
+        "44a8a2345cc04425",
+        "44a8a2345cc04425",
+        "44a8a2345cc04426",
+        "44a8a2345cc04425"
+      ]
+    },
+    {
+      "x": "431aaaaaaaaaaaaa",
+      "lo": "44b13698299dd678",
+      "hi": "44b13698299dd679",
+      "kind": "below",
+      "expected": [
+        "44b13698299dd678",
+        "44b13698299dd678",
+        "44b13698299dd679",
+        "44b13698299dd678"
+      ]
+    },
+    {
+      "x": "431ffffffffffffe",
+      "lo": "44b6a09e667f3bca",
+      "hi": "44b6a09e667f3bcb",
+      "kind": "below",
+      "expected": [
+        "44b6a09e667f3bca",
+        "44b6a09e667f3bca",
+        "44b6a09e667f3bcb",
+        "44b6a09e667f3bca"
+      ]
+    },
+    {
+      "x": "431fffffffffffff",
+      "lo": "44b6a09e667f3bcb",
+      "hi": "44b6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "44b6a09e667f3bcc",
+        "44b6a09e667f3bcb",
+        "44b6a09e667f3bcc",
+        "44b6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4320000000000000",
+      "lo": "44b6a09e667f3bcc",
+      "hi": "44b6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "44b6a09e667f3bcd",
+        "44b6a09e667f3bcc",
+        "44b6a09e667f3bcd",
+        "44b6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4320000000000001",
+      "lo": "44b6a09e667f3bce",
+      "hi": "44b6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "44b6a09e667f3bcf",
+        "44b6a09e667f3bce",
+        "44b6a09e667f3bcf",
+        "44b6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "432fffffffffffff",
+      "lo": "44cffffffffffffe",
+      "hi": "44cfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "44cfffffffffffff",
+        "44cffffffffffffe",
+        "44cfffffffffffff",
+        "44cffffffffffffe"
+      ]
+    },
+    {
+      "x": "4330000000000000",
+      "lo": "44d0000000000000",
+      "hi": "44d0000000000001",
+      "kind": "exact",
+      "expected": [
+        "44d0000000000000",
+        "44d0000000000000",
+        "44d0000000000000",
+        "44d0000000000000"
+      ]
+    },
+    {
+      "x": "4330000000000001",
+      "lo": "44d0000000000001",
+      "hi": "44d0000000000002",
+      "kind": "above",
+      "expected": [
+        "44d0000000000002",
+        "44d0000000000001",
+        "44d0000000000002",
+        "44d0000000000001"
+      ]
+    },
+    {
+      "x": "433fffffffffffff",
+      "lo": "44e6a09e667f3bcb",
+      "hi": "44e6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "44e6a09e667f3bcc",
+        "44e6a09e667f3bcb",
+        "44e6a09e667f3bcc",
+        "44e6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4340000000000000",
+      "lo": "44e6a09e667f3bcc",
+      "hi": "44e6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "44e6a09e667f3bcd",
+        "44e6a09e667f3bcc",
+        "44e6a09e667f3bcd",
+        "44e6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4340000000000001",
+      "lo": "44e6a09e667f3bce",
+      "hi": "44e6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "44e6a09e667f3bcf",
+        "44e6a09e667f3bce",
+        "44e6a09e667f3bcf",
+        "44e6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "434fffffffffffff",
+      "lo": "44fffffffffffffe",
+      "hi": "44ffffffffffffff",
+      "kind": "above",
+      "expected": [
+        "44ffffffffffffff",
+        "44fffffffffffffe",
+        "44ffffffffffffff",
+        "44fffffffffffffe"
+      ]
+    },
+    {
+      "x": "4350000000000000",
+      "lo": "4500000000000000",
+      "hi": "4500000000000001",
+      "kind": "exact",
+      "expected": [
+        "4500000000000000",
+        "4500000000000000",
+        "4500000000000000",
+        "4500000000000000"
+      ]
+    },
+    {
+      "x": "4350000000000001",
+      "lo": "4500000000000001",
+      "hi": "4500000000000002",
+      "kind": "above",
+      "expected": [
+        "4500000000000002",
+        "4500000000000001",
+        "4500000000000002",
+        "4500000000000001"
+      ]
+    },
+    {
+      "x": "435fffffffffffff",
+      "lo": "4516a09e667f3bcb",
+      "hi": "4516a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4516a09e667f3bcc",
+        "4516a09e667f3bcb",
+        "4516a09e667f3bcc",
+        "4516a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4360000000000000",
+      "lo": "4516a09e667f3bcc",
+      "hi": "4516a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4516a09e667f3bcd",
+        "4516a09e667f3bcc",
+        "4516a09e667f3bcd",
+        "4516a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4360000000000001",
+      "lo": "4516a09e667f3bce",
+      "hi": "4516a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4516a09e667f3bcf",
+        "4516a09e667f3bce",
+        "4516a09e667f3bcf",
+        "4516a09e667f3bce"
+      ]
+    },
+    {
+      "x": "436fffffffffffff",
+      "lo": "452ffffffffffffe",
+      "hi": "452fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "452fffffffffffff",
+        "452ffffffffffffe",
+        "452fffffffffffff",
+        "452ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4370000000000000",
+      "lo": "4530000000000000",
+      "hi": "4530000000000001",
+      "kind": "exact",
+      "expected": [
+        "4530000000000000",
+        "4530000000000000",
+        "4530000000000000",
+        "4530000000000000"
+      ]
+    },
+    {
+      "x": "4370000000000001",
+      "lo": "4530000000000001",
+      "hi": "4530000000000002",
+      "kind": "above",
+      "expected": [
+        "4530000000000002",
+        "4530000000000001",
+        "4530000000000002",
+        "4530000000000001"
+      ]
+    },
+    {
+      "x": "437fffffffffffff",
+      "lo": "4546a09e667f3bcb",
+      "hi": "4546a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4546a09e667f3bcc",
+        "4546a09e667f3bcb",
+        "4546a09e667f3bcc",
+        "4546a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4380000000000000",
+      "lo": "4546a09e667f3bcc",
+      "hi": "4546a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4546a09e667f3bcd",
+        "4546a09e667f3bcc",
+        "4546a09e667f3bcd",
+        "4546a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4380000000000001",
+      "lo": "4546a09e667f3bce",
+      "hi": "4546a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4546a09e667f3bcf",
+        "4546a09e667f3bce",
+        "4546a09e667f3bcf",
+        "4546a09e667f3bce"
+      ]
+    },
+    {
+      "x": "438fffffffffffff",
+      "lo": "455ffffffffffffe",
+      "hi": "455fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "455fffffffffffff",
+        "455ffffffffffffe",
+        "455fffffffffffff",
+        "455ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4390000000000000",
+      "lo": "4560000000000000",
+      "hi": "4560000000000001",
+      "kind": "exact",
+      "expected": [
+        "4560000000000000",
+        "4560000000000000",
+        "4560000000000000",
+        "4560000000000000"
+      ]
+    },
+    {
+      "x": "4390000000000001",
+      "lo": "4560000000000001",
+      "hi": "4560000000000002",
+      "kind": "above",
+      "expected": [
+        "4560000000000002",
+        "4560000000000001",
+        "4560000000000002",
+        "4560000000000001"
+      ]
+    },
+    {
+      "x": "439fffffffffffff",
+      "lo": "4576a09e667f3bcb",
+      "hi": "4576a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4576a09e667f3bcc",
+        "4576a09e667f3bcb",
+        "4576a09e667f3bcc",
+        "4576a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "43a0000000000000",
+      "lo": "4576a09e667f3bcc",
+      "hi": "4576a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4576a09e667f3bcd",
+        "4576a09e667f3bcc",
+        "4576a09e667f3bcd",
+        "4576a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "43a0000000000001",
+      "lo": "4576a09e667f3bce",
+      "hi": "4576a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4576a09e667f3bcf",
+        "4576a09e667f3bce",
+        "4576a09e667f3bcf",
+        "4576a09e667f3bce"
+      ]
+    },
+    {
+      "x": "43afffffffffffff",
+      "lo": "458ffffffffffffe",
+      "hi": "458fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "458fffffffffffff",
+        "458ffffffffffffe",
+        "458fffffffffffff",
+        "458ffffffffffffe"
+      ]
+    },
+    {
+      "x": "43b0000000000000",
+      "lo": "4590000000000000",
+      "hi": "4590000000000001",
+      "kind": "exact",
+      "expected": [
+        "4590000000000000",
+        "4590000000000000",
+        "4590000000000000",
+        "4590000000000000"
+      ]
+    },
+    {
+      "x": "43b0000000000001",
+      "lo": "4590000000000001",
+      "hi": "4590000000000002",
+      "kind": "above",
+      "expected": [
+        "4590000000000002",
+        "4590000000000001",
+        "4590000000000002",
+        "4590000000000001"
+      ]
+    },
+    {
+      "x": "43bfffffffffffff",
+      "lo": "45a6a09e667f3bcb",
+      "hi": "45a6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "45a6a09e667f3bcc",
+        "45a6a09e667f3bcb",
+        "45a6a09e667f3bcc",
+        "45a6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "43c0000000000000",
+      "lo": "45a6a09e667f3bcc",
+      "hi": "45a6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "45a6a09e667f3bcd",
+        "45a6a09e667f3bcc",
+        "45a6a09e667f3bcd",
+        "45a6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "43c0000000000001",
+      "lo": "45a6a09e667f3bce",
+      "hi": "45a6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "45a6a09e667f3bcf",
+        "45a6a09e667f3bce",
+        "45a6a09e667f3bcf",
+        "45a6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "43cfffffffffffff",
+      "lo": "45bffffffffffffe",
+      "hi": "45bfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "45bfffffffffffff",
+        "45bffffffffffffe",
+        "45bfffffffffffff",
+        "45bffffffffffffe"
+      ]
+    },
+    {
+      "x": "43d0000000000000",
+      "lo": "45c0000000000000",
+      "hi": "45c0000000000001",
+      "kind": "exact",
+      "expected": [
+        "45c0000000000000",
+        "45c0000000000000",
+        "45c0000000000000",
+        "45c0000000000000"
+      ]
+    },
+    {
+      "x": "43d0000000000001",
+      "lo": "45c0000000000001",
+      "hi": "45c0000000000002",
+      "kind": "above",
+      "expected": [
+        "45c0000000000002",
+        "45c0000000000001",
+        "45c0000000000002",
+        "45c0000000000001"
+      ]
+    },
+    {
+      "x": "43dfffffffffffff",
+      "lo": "45d6a09e667f3bcb",
+      "hi": "45d6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "45d6a09e667f3bcc",
+        "45d6a09e667f3bcb",
+        "45d6a09e667f3bcc",
+        "45d6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "43e0000000000000",
+      "lo": "45d6a09e667f3bcc",
+      "hi": "45d6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "45d6a09e667f3bcd",
+        "45d6a09e667f3bcc",
+        "45d6a09e667f3bcd",
+        "45d6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "43e0000000000001",
+      "lo": "45d6a09e667f3bce",
+      "hi": "45d6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "45d6a09e667f3bcf",
+        "45d6a09e667f3bce",
+        "45d6a09e667f3bcf",
+        "45d6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "43efffffffffffff",
+      "lo": "45effffffffffffe",
+      "hi": "45efffffffffffff",
+      "kind": "above",
+      "expected": [
+        "45efffffffffffff",
+        "45effffffffffffe",
+        "45efffffffffffff",
+        "45effffffffffffe"
+      ]
+    },
+    {
+      "x": "43f0000000000000",
+      "lo": "45f0000000000000",
+      "hi": "45f0000000000001",
+      "kind": "exact",
+      "expected": [
+        "45f0000000000000",
+        "45f0000000000000",
+        "45f0000000000000",
+        "45f0000000000000"
+      ]
+    },
+    {
+      "x": "43f0000000000001",
+      "lo": "45f0000000000001",
+      "hi": "45f0000000000002",
+      "kind": "above",
+      "expected": [
+        "45f0000000000002",
+        "45f0000000000001",
+        "45f0000000000002",
+        "45f0000000000001"
+      ]
+    },
+    {
+      "x": "43ffffffffffffff",
+      "lo": "4606a09e667f3bcb",
+      "hi": "4606a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4606a09e667f3bcc",
+        "4606a09e667f3bcb",
+        "4606a09e667f3bcc",
+        "4606a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4400000000000000",
+      "lo": "4606a09e667f3bcc",
+      "hi": "4606a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4606a09e667f3bcd",
+        "4606a09e667f3bcc",
+        "4606a09e667f3bcd",
+        "4606a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4400000000000001",
+      "lo": "4606a09e667f3bce",
+      "hi": "4606a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4606a09e667f3bcf",
+        "4606a09e667f3bce",
+        "4606a09e667f3bcf",
+        "4606a09e667f3bce"
+      ]
+    },
+    {
+      "x": "440fffffffffffff",
+      "lo": "461ffffffffffffe",
+      "hi": "461fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "461fffffffffffff",
+        "461ffffffffffffe",
+        "461fffffffffffff",
+        "461ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4410000000000000",
+      "lo": "4620000000000000",
+      "hi": "4620000000000001",
+      "kind": "exact",
+      "expected": [
+        "4620000000000000",
+        "4620000000000000",
+        "4620000000000000",
+        "4620000000000000"
+      ]
+    },
+    {
+      "x": "4410000000000001",
+      "lo": "4620000000000001",
+      "hi": "4620000000000002",
+      "kind": "above",
+      "expected": [
+        "4620000000000002",
+        "4620000000000001",
+        "4620000000000002",
+        "4620000000000001"
+      ]
+    },
+    {
+      "x": "441fffffffffffff",
+      "lo": "4636a09e667f3bcb",
+      "hi": "4636a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4636a09e667f3bcc",
+        "4636a09e667f3bcb",
+        "4636a09e667f3bcc",
+        "4636a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4420000000000000",
+      "lo": "4636a09e667f3bcc",
+      "hi": "4636a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4636a09e667f3bcd",
+        "4636a09e667f3bcc",
+        "4636a09e667f3bcd",
+        "4636a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4420000000000001",
+      "lo": "4636a09e667f3bce",
+      "hi": "4636a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4636a09e667f3bcf",
+        "4636a09e667f3bce",
+        "4636a09e667f3bcf",
+        "4636a09e667f3bce"
+      ]
+    },
+    {
+      "x": "442fffffffffffff",
+      "lo": "464ffffffffffffe",
+      "hi": "464fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "464fffffffffffff",
+        "464ffffffffffffe",
+        "464fffffffffffff",
+        "464ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4430000000000000",
+      "lo": "4650000000000000",
+      "hi": "4650000000000001",
+      "kind": "exact",
+      "expected": [
+        "4650000000000000",
+        "4650000000000000",
+        "4650000000000000",
+        "4650000000000000"
+      ]
+    },
+    {
+      "x": "4430000000000001",
+      "lo": "4650000000000001",
+      "hi": "4650000000000002",
+      "kind": "above",
+      "expected": [
+        "4650000000000002",
+        "4650000000000001",
+        "4650000000000002",
+        "4650000000000001"
+      ]
+    },
+    {
+      "x": "443fffffffffffff",
+      "lo": "4666a09e667f3bcb",
+      "hi": "4666a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4666a09e667f3bcc",
+        "4666a09e667f3bcb",
+        "4666a09e667f3bcc",
+        "4666a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4440000000000000",
+      "lo": "4666a09e667f3bcc",
+      "hi": "4666a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4666a09e667f3bcd",
+        "4666a09e667f3bcc",
+        "4666a09e667f3bcd",
+        "4666a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4440000000000001",
+      "lo": "4666a09e667f3bce",
+      "hi": "4666a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4666a09e667f3bcf",
+        "4666a09e667f3bce",
+        "4666a09e667f3bcf",
+        "4666a09e667f3bce"
+      ]
+    },
+    {
+      "x": "444fffffffffffff",
+      "lo": "467ffffffffffffe",
+      "hi": "467fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "467fffffffffffff",
+        "467ffffffffffffe",
+        "467fffffffffffff",
+        "467ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4450000000000000",
+      "lo": "4680000000000000",
+      "hi": "4680000000000001",
+      "kind": "exact",
+      "expected": [
+        "4680000000000000",
+        "4680000000000000",
+        "4680000000000000",
+        "4680000000000000"
+      ]
+    },
+    {
+      "x": "4450000000000001",
+      "lo": "4680000000000001",
+      "hi": "4680000000000002",
+      "kind": "above",
+      "expected": [
+        "4680000000000002",
+        "4680000000000001",
+        "4680000000000002",
+        "4680000000000001"
+      ]
+    },
+    {
+      "x": "445fffffffffffff",
+      "lo": "4696a09e667f3bcb",
+      "hi": "4696a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4696a09e667f3bcc",
+        "4696a09e667f3bcb",
+        "4696a09e667f3bcc",
+        "4696a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4460000000000000",
+      "lo": "4696a09e667f3bcc",
+      "hi": "4696a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4696a09e667f3bcd",
+        "4696a09e667f3bcc",
+        "4696a09e667f3bcd",
+        "4696a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4460000000000001",
+      "lo": "4696a09e667f3bce",
+      "hi": "4696a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4696a09e667f3bcf",
+        "4696a09e667f3bce",
+        "4696a09e667f3bcf",
+        "4696a09e667f3bce"
+      ]
+    },
+    {
+      "x": "446fffffffffffff",
+      "lo": "46affffffffffffe",
+      "hi": "46afffffffffffff",
+      "kind": "above",
+      "expected": [
+        "46afffffffffffff",
+        "46affffffffffffe",
+        "46afffffffffffff",
+        "46affffffffffffe"
+      ]
+    },
+    {
+      "x": "4470000000000000",
+      "lo": "46b0000000000000",
+      "hi": "46b0000000000001",
+      "kind": "exact",
+      "expected": [
+        "46b0000000000000",
+        "46b0000000000000",
+        "46b0000000000000",
+        "46b0000000000000"
+      ]
+    },
+    {
+      "x": "4470000000000001",
+      "lo": "46b0000000000001",
+      "hi": "46b0000000000002",
+      "kind": "above",
+      "expected": [
+        "46b0000000000002",
+        "46b0000000000001",
+        "46b0000000000002",
+        "46b0000000000001"
+      ]
+    },
+    {
+      "x": "447fffffffffffff",
+      "lo": "46c6a09e667f3bcb",
+      "hi": "46c6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "46c6a09e667f3bcc",
+        "46c6a09e667f3bcb",
+        "46c6a09e667f3bcc",
+        "46c6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4480000000000000",
+      "lo": "46c6a09e667f3bcc",
+      "hi": "46c6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "46c6a09e667f3bcd",
+        "46c6a09e667f3bcc",
+        "46c6a09e667f3bcd",
+        "46c6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4480000000000001",
+      "lo": "46c6a09e667f3bce",
+      "hi": "46c6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "46c6a09e667f3bcf",
+        "46c6a09e667f3bce",
+        "46c6a09e667f3bcf",
+        "46c6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "448fffffffffffff",
+      "lo": "46dffffffffffffe",
+      "hi": "46dfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "46dfffffffffffff",
+        "46dffffffffffffe",
+        "46dfffffffffffff",
+        "46dffffffffffffe"
+      ]
+    },
+    {
+      "x": "4490000000000000",
+      "lo": "46e0000000000000",
+      "hi": "46e0000000000001",
+      "kind": "exact",
+      "expected": [
+        "46e0000000000000",
+        "46e0000000000000",
+        "46e0000000000000",
+        "46e0000000000000"
+      ]
+    },
+    {
+      "x": "4490000000000001",
+      "lo": "46e0000000000001",
+      "hi": "46e0000000000002",
+      "kind": "above",
+      "expected": [
+        "46e0000000000002",
+        "46e0000000000001",
+        "46e0000000000002",
+        "46e0000000000001"
+      ]
+    },
+    {
+      "x": "449fffffffffffff",
+      "lo": "46f6a09e667f3bcb",
+      "hi": "46f6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "46f6a09e667f3bcc",
+        "46f6a09e667f3bcb",
+        "46f6a09e667f3bcc",
+        "46f6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "44a0000000000000",
+      "lo": "46f6a09e667f3bcc",
+      "hi": "46f6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "46f6a09e667f3bcd",
+        "46f6a09e667f3bcc",
+        "46f6a09e667f3bcd",
+        "46f6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "44a0000000000001",
+      "lo": "46f6a09e667f3bce",
+      "hi": "46f6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "46f6a09e667f3bcf",
+        "46f6a09e667f3bce",
+        "46f6a09e667f3bcf",
+        "46f6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "44a428986d020000",
+      "lo": "46ffffe6e1bdd63f",
+      "hi": "46ffffe6e1bdd640",
+      "kind": "exact",
+      "expected": [
+        "46ffffe6e1bdd63f",
+        "46ffffe6e1bdd63f",
+        "46ffffe6e1bdd63f",
+        "46ffffe6e1bdd63f"
+      ]
+    },
+    {
+      "x": "44a689c835820000",
+      "lo": "4702ea374019df10",
+      "hi": "4702ea374019df11",
+      "kind": "tie-even-down",
+      "expected": [
+        "4702ea374019df10",
+        "4702ea374019df10",
+        "4702ea374019df11",
+        "4702ea374019df10"
+      ]
+    },
+    {
+      "x": "44a689e310920000",
+      "lo": "4702ea590eda539d",
+      "hi": "4702ea590eda539e",
+      "kind": "tie-even-up",
+      "expected": [
+        "4702ea590eda539e",
+        "4702ea590eda539d",
+        "4702ea590eda539e",
+        "4702ea590eda539d"
+      ]
+    },
+    {
+      "x": "44afffffffffffff",
+      "lo": "470ffffffffffffe",
+      "hi": "470fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "470fffffffffffff",
+        "470ffffffffffffe",
+        "470fffffffffffff",
+        "470ffffffffffffe"
+      ]
+    },
+    {
+      "x": "44b0000000000000",
+      "lo": "4710000000000000",
+      "hi": "4710000000000001",
+      "kind": "exact",
+      "expected": [
+        "4710000000000000",
+        "4710000000000000",
+        "4710000000000000",
+        "4710000000000000"
+      ]
+    },
+    {
+      "x": "44b0000000000001",
+      "lo": "4710000000000001",
+      "hi": "4710000000000002",
+      "kind": "above",
+      "expected": [
+        "4710000000000002",
+        "4710000000000001",
+        "4710000000000002",
+        "4710000000000001"
+      ]
+    },
+    {
+      "x": "44b0000800010000",
+      "lo": "4710000c00030000",
+      "hi": "4710000c00030001",
+      "kind": "below",
+      "expected": [
+        "4710000c00030000",
+        "4710000c00030000",
+        "4710000c00030001",
+        "4710000c00030000"
+      ]
+    },
+    {
+      "x": "44bfffffffffffff",
+      "lo": "4726a09e667f3bcb",
+      "hi": "4726a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4726a09e667f3bcc",
+        "4726a09e667f3bcb",
+        "4726a09e667f3bcc",
+        "4726a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "44c0000000000000",
+      "lo": "4726a09e667f3bcc",
+      "hi": "4726a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4726a09e667f3bcd",
+        "4726a09e667f3bcc",
+        "4726a09e667f3bcd",
+        "4726a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "44c0000000000001",
+      "lo": "4726a09e667f3bce",
+      "hi": "4726a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4726a09e667f3bcf",
+        "4726a09e667f3bce",
+        "4726a09e667f3bcf",
+        "4726a09e667f3bce"
+      ]
+    },
+    {
+      "x": "44cfffffffffffff",
+      "lo": "473ffffffffffffe",
+      "hi": "473fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "473fffffffffffff",
+        "473ffffffffffffe",
+        "473fffffffffffff",
+        "473ffffffffffffe"
+      ]
+    },
+    {
+      "x": "44d0000000000000",
+      "lo": "4740000000000000",
+      "hi": "4740000000000001",
+      "kind": "exact",
+      "expected": [
+        "4740000000000000",
+        "4740000000000000",
+        "4740000000000000",
+        "4740000000000000"
+      ]
+    },
+    {
+      "x": "44d0000000000001",
+      "lo": "4740000000000001",
+      "hi": "4740000000000002",
+      "kind": "above",
+      "expected": [
+        "4740000000000002",
+        "4740000000000001",
+        "4740000000000002",
+        "4740000000000001"
+      ]
+    },
+    {
+      "x": "44dfffffffffffff",
+      "lo": "4756a09e667f3bcb",
+      "hi": "4756a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4756a09e667f3bcc",
+        "4756a09e667f3bcb",
+        "4756a09e667f3bcc",
+        "4756a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "44e0000000000000",
+      "lo": "4756a09e667f3bcc",
+      "hi": "4756a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4756a09e667f3bcd",
+        "4756a09e667f3bcc",
+        "4756a09e667f3bcd",
+        "4756a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "44e0000000000001",
+      "lo": "4756a09e667f3bce",
+      "hi": "4756a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4756a09e667f3bcf",
+        "4756a09e667f3bce",
+        "4756a09e667f3bcf",
+        "4756a09e667f3bce"
+      ]
+    },
+    {
+      "x": "44efffffffffffff",
+      "lo": "476ffffffffffffe",
+      "hi": "476fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "476fffffffffffff",
+        "476ffffffffffffe",
+        "476fffffffffffff",
+        "476ffffffffffffe"
+      ]
+    },
+    {
+      "x": "44f0000000000000",
+      "lo": "4770000000000000",
+      "hi": "4770000000000001",
+      "kind": "exact",
+      "expected": [
+        "4770000000000000",
+        "4770000000000000",
+        "4770000000000000",
+        "4770000000000000"
+      ]
+    },
+    {
+      "x": "44f0000000000001",
+      "lo": "4770000000000001",
+      "hi": "4770000000000002",
+      "kind": "above",
+      "expected": [
+        "4770000000000002",
+        "4770000000000001",
+        "4770000000000002",
+        "4770000000000001"
+      ]
+    },
+    {
+      "x": "44ffffffffffffff",
+      "lo": "4786a09e667f3bcb",
+      "hi": "4786a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4786a09e667f3bcc",
+        "4786a09e667f3bcb",
+        "4786a09e667f3bcc",
+        "4786a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4500000000000000",
+      "lo": "4786a09e667f3bcc",
+      "hi": "4786a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4786a09e667f3bcd",
+        "4786a09e667f3bcc",
+        "4786a09e667f3bcd",
+        "4786a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4500000000000001",
+      "lo": "4786a09e667f3bce",
+      "hi": "4786a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4786a09e667f3bcf",
+        "4786a09e667f3bce",
+        "4786a09e667f3bcf",
+        "4786a09e667f3bce"
+      ]
+    },
+    {
+      "x": "450fffffffffffff",
+      "lo": "479ffffffffffffe",
+      "hi": "479fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "479fffffffffffff",
+        "479ffffffffffffe",
+        "479fffffffffffff",
+        "479ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4510000000000000",
+      "lo": "47a0000000000000",
+      "hi": "47a0000000000001",
+      "kind": "exact",
+      "expected": [
+        "47a0000000000000",
+        "47a0000000000000",
+        "47a0000000000000",
+        "47a0000000000000"
+      ]
+    },
+    {
+      "x": "4510000000000001",
+      "lo": "47a0000000000001",
+      "hi": "47a0000000000002",
+      "kind": "above",
+      "expected": [
+        "47a0000000000002",
+        "47a0000000000001",
+        "47a0000000000002",
+        "47a0000000000001"
+      ]
+    },
+    {
+      "x": "451fffffffffffff",
+      "lo": "47b6a09e667f3bcb",
+      "hi": "47b6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "47b6a09e667f3bcc",
+        "47b6a09e667f3bcb",
+        "47b6a09e667f3bcc",
+        "47b6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4520000000000000",
+      "lo": "47b6a09e667f3bcc",
+      "hi": "47b6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "47b6a09e667f3bcd",
+        "47b6a09e667f3bcc",
+        "47b6a09e667f3bcd",
+        "47b6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4520000000000001",
+      "lo": "47b6a09e667f3bce",
+      "hi": "47b6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "47b6a09e667f3bcf",
+        "47b6a09e667f3bce",
+        "47b6a09e667f3bcf",
+        "47b6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "452fffffffffffff",
+      "lo": "47cffffffffffffe",
+      "hi": "47cfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "47cfffffffffffff",
+        "47cffffffffffffe",
+        "47cfffffffffffff",
+        "47cffffffffffffe"
+      ]
+    },
+    {
+      "x": "4530000000000000",
+      "lo": "47d0000000000000",
+      "hi": "47d0000000000001",
+      "kind": "exact",
+      "expected": [
+        "47d0000000000000",
+        "47d0000000000000",
+        "47d0000000000000",
+        "47d0000000000000"
+      ]
+    },
+    {
+      "x": "4530000000000001",
+      "lo": "47d0000000000001",
+      "hi": "47d0000000000002",
+      "kind": "above",
+      "expected": [
+        "47d0000000000002",
+        "47d0000000000001",
+        "47d0000000000002",
+        "47d0000000000001"
+      ]
+    },
+    {
+      "x": "453fffffffffffff",
+      "lo": "47e6a09e667f3bcb",
+      "hi": "47e6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "47e6a09e667f3bcc",
+        "47e6a09e667f3bcb",
+        "47e6a09e667f3bcc",
+        "47e6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4540000000000000",
+      "lo": "47e6a09e667f3bcc",
+      "hi": "47e6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "47e6a09e667f3bcd",
+        "47e6a09e667f3bcc",
+        "47e6a09e667f3bcd",
+        "47e6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4540000000000001",
+      "lo": "47e6a09e667f3bce",
+      "hi": "47e6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "47e6a09e667f3bcf",
+        "47e6a09e667f3bce",
+        "47e6a09e667f3bcf",
+        "47e6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "454fffffffffffff",
+      "lo": "47fffffffffffffe",
+      "hi": "47ffffffffffffff",
+      "kind": "above",
+      "expected": [
+        "47ffffffffffffff",
+        "47fffffffffffffe",
+        "47ffffffffffffff",
+        "47fffffffffffffe"
+      ]
+    },
+    {
+      "x": "4550000000000000",
+      "lo": "4800000000000000",
+      "hi": "4800000000000001",
+      "kind": "exact",
+      "expected": [
+        "4800000000000000",
+        "4800000000000000",
+        "4800000000000000",
+        "4800000000000000"
+      ]
+    },
+    {
+      "x": "4550000000000001",
+      "lo": "4800000000000001",
+      "hi": "4800000000000002",
+      "kind": "above",
+      "expected": [
+        "4800000000000002",
+        "4800000000000001",
+        "4800000000000002",
+        "4800000000000001"
+      ]
+    },
+    {
+      "x": "455fffffffffffff",
+      "lo": "4816a09e667f3bcb",
+      "hi": "4816a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4816a09e667f3bcc",
+        "4816a09e667f3bcb",
+        "4816a09e667f3bcc",
+        "4816a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4560000000000000",
+      "lo": "4816a09e667f3bcc",
+      "hi": "4816a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4816a09e667f3bcd",
+        "4816a09e667f3bcc",
+        "4816a09e667f3bcd",
+        "4816a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4560000000000001",
+      "lo": "4816a09e667f3bce",
+      "hi": "4816a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4816a09e667f3bcf",
+        "4816a09e667f3bce",
+        "4816a09e667f3bcf",
+        "4816a09e667f3bce"
+      ]
+    },
+    {
+      "x": "456fffffffffffff",
+      "lo": "482ffffffffffffe",
+      "hi": "482fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "482fffffffffffff",
+        "482ffffffffffffe",
+        "482fffffffffffff",
+        "482ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4570000000000000",
+      "lo": "4830000000000000",
+      "hi": "4830000000000001",
+      "kind": "exact",
+      "expected": [
+        "4830000000000000",
+        "4830000000000000",
+        "4830000000000000",
+        "4830000000000000"
+      ]
+    },
+    {
+      "x": "4570000000000001",
+      "lo": "4830000000000001",
+      "hi": "4830000000000002",
+      "kind": "above",
+      "expected": [
+        "4830000000000002",
+        "4830000000000001",
+        "4830000000000002",
+        "4830000000000001"
+      ]
+    },
+    {
+      "x": "457fffffffffffff",
+      "lo": "4846a09e667f3bcb",
+      "hi": "4846a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4846a09e667f3bcc",
+        "4846a09e667f3bcb",
+        "4846a09e667f3bcc",
+        "4846a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4580000000000000",
+      "lo": "4846a09e667f3bcc",
+      "hi": "4846a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4846a09e667f3bcd",
+        "4846a09e667f3bcc",
+        "4846a09e667f3bcd",
+        "4846a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4580000000000001",
+      "lo": "4846a09e667f3bce",
+      "hi": "4846a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4846a09e667f3bcf",
+        "4846a09e667f3bce",
+        "4846a09e667f3bcf",
+        "4846a09e667f3bce"
+      ]
+    },
+    {
+      "x": "458fffffffffffff",
+      "lo": "485ffffffffffffe",
+      "hi": "485fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "485fffffffffffff",
+        "485ffffffffffffe",
+        "485fffffffffffff",
+        "485ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4590000000000000",
+      "lo": "4860000000000000",
+      "hi": "4860000000000001",
+      "kind": "exact",
+      "expected": [
+        "4860000000000000",
+        "4860000000000000",
+        "4860000000000000",
+        "4860000000000000"
+      ]
+    },
+    {
+      "x": "4590000000000001",
+      "lo": "4860000000000001",
+      "hi": "4860000000000002",
+      "kind": "above",
+      "expected": [
+        "4860000000000002",
+        "4860000000000001",
+        "4860000000000002",
+        "4860000000000001"
+      ]
+    },
+    {
+      "x": "459fffffffffffff",
+      "lo": "4876a09e667f3bcb",
+      "hi": "4876a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4876a09e667f3bcc",
+        "4876a09e667f3bcb",
+        "4876a09e667f3bcc",
+        "4876a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "45a0000000000000",
+      "lo": "4876a09e667f3bcc",
+      "hi": "4876a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4876a09e667f3bcd",
+        "4876a09e667f3bcc",
+        "4876a09e667f3bcd",
+        "4876a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "45a0000000000001",
+      "lo": "4876a09e667f3bce",
+      "hi": "4876a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4876a09e667f3bcf",
+        "4876a09e667f3bce",
+        "4876a09e667f3bcf",
+        "4876a09e667f3bce"
+      ]
+    },
+    {
+      "x": "45afffffffffffff",
+      "lo": "488ffffffffffffe",
+      "hi": "488fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "488fffffffffffff",
+        "488ffffffffffffe",
+        "488fffffffffffff",
+        "488ffffffffffffe"
+      ]
+    },
+    {
+      "x": "45b0000000000000",
+      "lo": "4890000000000000",
+      "hi": "4890000000000001",
+      "kind": "exact",
+      "expected": [
+        "4890000000000000",
+        "4890000000000000",
+        "4890000000000000",
+        "4890000000000000"
+      ]
+    },
+    {
+      "x": "45b0000000000001",
+      "lo": "4890000000000001",
+      "hi": "4890000000000002",
+      "kind": "above",
+      "expected": [
+        "4890000000000002",
+        "4890000000000001",
+        "4890000000000002",
+        "4890000000000001"
+      ]
+    },
+    {
+      "x": "45bfffffffffffff",
+      "lo": "48a6a09e667f3bcb",
+      "hi": "48a6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "48a6a09e667f3bcc",
+        "48a6a09e667f3bcb",
+        "48a6a09e667f3bcc",
+        "48a6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "45c0000000000000",
+      "lo": "48a6a09e667f3bcc",
+      "hi": "48a6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "48a6a09e667f3bcd",
+        "48a6a09e667f3bcc",
+        "48a6a09e667f3bcd",
+        "48a6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "45c0000000000001",
+      "lo": "48a6a09e667f3bce",
+      "hi": "48a6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "48a6a09e667f3bcf",
+        "48a6a09e667f3bce",
+        "48a6a09e667f3bcf",
+        "48a6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "45cfffffffffffff",
+      "lo": "48bffffffffffffe",
+      "hi": "48bfffffffffffff",
+      "kind": "above",
+      "expected": [
+        "48bfffffffffffff",
+        "48bffffffffffffe",
+        "48bfffffffffffff",
+        "48bffffffffffffe"
+      ]
+    },
+    {
+      "x": "45d0000000000000",
+      "lo": "48c0000000000000",
+      "hi": "48c0000000000001",
+      "kind": "exact",
+      "expected": [
+        "48c0000000000000",
+        "48c0000000000000",
+        "48c0000000000000",
+        "48c0000000000000"
+      ]
+    },
+    {
+      "x": "45d0000000000001",
+      "lo": "48c0000000000001",
+      "hi": "48c0000000000002",
+      "kind": "above",
+      "expected": [
+        "48c0000000000002",
+        "48c0000000000001",
+        "48c0000000000002",
+        "48c0000000000001"
+      ]
+    },
+    {
+      "x": "45dfffffffffffff",
+      "lo": "48d6a09e667f3bcb",
+      "hi": "48d6a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "48d6a09e667f3bcc",
+        "48d6a09e667f3bcb",
+        "48d6a09e667f3bcc",
+        "48d6a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "45e0000000000000",
+      "lo": "48d6a09e667f3bcc",
+      "hi": "48d6a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "48d6a09e667f3bcd",
+        "48d6a09e667f3bcc",
+        "48d6a09e667f3bcd",
+        "48d6a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "45e0000000000001",
+      "lo": "48d6a09e667f3bce",
+      "hi": "48d6a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "48d6a09e667f3bcf",
+        "48d6a09e667f3bce",
+        "48d6a09e667f3bcf",
+        "48d6a09e667f3bce"
+      ]
+    },
+    {
+      "x": "45efffffffffffff",
+      "lo": "48effffffffffffe",
+      "hi": "48efffffffffffff",
+      "kind": "above",
+      "expected": [
+        "48efffffffffffff",
+        "48effffffffffffe",
+        "48efffffffffffff",
+        "48effffffffffffe"
+      ]
+    },
+    {
+      "x": "45f0000000000000",
+      "lo": "48f0000000000000",
+      "hi": "48f0000000000001",
+      "kind": "exact",
+      "expected": [
+        "48f0000000000000",
+        "48f0000000000000",
+        "48f0000000000000",
+        "48f0000000000000"
+      ]
+    },
+    {
+      "x": "45f0000000000001",
+      "lo": "48f0000000000001",
+      "hi": "48f0000000000002",
+      "kind": "above",
+      "expected": [
+        "48f0000000000002",
+        "48f0000000000001",
+        "48f0000000000002",
+        "48f0000000000001"
+      ]
+    },
+    {
+      "x": "45ffffffffffffff",
+      "lo": "4906a09e667f3bcb",
+      "hi": "4906a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4906a09e667f3bcc",
+        "4906a09e667f3bcb",
+        "4906a09e667f3bcc",
+        "4906a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4600000000000000",
+      "lo": "4906a09e667f3bcc",
+      "hi": "4906a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4906a09e667f3bcd",
+        "4906a09e667f3bcc",
+        "4906a09e667f3bcd",
+        "4906a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4600000000000001",
+      "lo": "4906a09e667f3bce",
+      "hi": "4906a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4906a09e667f3bcf",
+        "4906a09e667f3bce",
+        "4906a09e667f3bcf",
+        "4906a09e667f3bce"
+      ]
+    },
+    {
+      "x": "460fffffffffffff",
+      "lo": "491ffffffffffffe",
+      "hi": "491fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "491fffffffffffff",
+        "491ffffffffffffe",
+        "491fffffffffffff",
+        "491ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4610000000000000",
+      "lo": "4920000000000000",
+      "hi": "4920000000000001",
+      "kind": "exact",
+      "expected": [
+        "4920000000000000",
+        "4920000000000000",
+        "4920000000000000",
+        "4920000000000000"
+      ]
+    },
+    {
+      "x": "4610000000000001",
+      "lo": "4920000000000001",
+      "hi": "4920000000000002",
+      "kind": "above",
+      "expected": [
+        "4920000000000002",
+        "4920000000000001",
+        "4920000000000002",
+        "4920000000000001"
+      ]
+    },
+    {
+      "x": "461fffffffffffff",
+      "lo": "4936a09e667f3bcb",
+      "hi": "4936a09e667f3bcc",
+      "kind": "above",
+      "expected": [
+        "4936a09e667f3bcc",
+        "4936a09e667f3bcb",
+        "4936a09e667f3bcc",
+        "4936a09e667f3bcb"
+      ]
+    },
+    {
+      "x": "4620000000000000",
+      "lo": "4936a09e667f3bcc",
+      "hi": "4936a09e667f3bcd",
+      "kind": "above",
+      "expected": [
+        "4936a09e667f3bcd",
+        "4936a09e667f3bcc",
+        "4936a09e667f3bcd",
+        "4936a09e667f3bcc"
+      ]
+    },
+    {
+      "x": "4620000000000001",
+      "lo": "4936a09e667f3bce",
+      "hi": "4936a09e667f3bcf",
+      "kind": "above",
+      "expected": [
+        "4936a09e667f3bcf",
+        "4936a09e667f3bce",
+        "4936a09e667f3bcf",
+        "4936a09e667f3bce"
+      ]
+    },
+    {
+      "x": "4620000000000002",
+      "lo": "4936a09e667f3bd0",
+      "hi": "4936a09e667f3bd1",
+      "kind": "above",
+      "expected": [
+        "4936a09e667f3bd1",
+        "4936a09e667f3bd0",
+        "4936a09e667f3bd1",
+        "4936a09e667f3bd0"
+      ]
+    },
+    {
+      "x": "4625555555555555",
+      "lo": "49416b28f55d72d3",
+      "hi": "49416b28f55d72d4",
+      "kind": "above",
+      "expected": [
+        "49416b28f55d72d4",
+        "49416b28f55d72d3",
+        "49416b28f55d72d4",
+        "49416b28f55d72d3"
+      ]
+    },
+    {
+      "x": "462aaaaaaaaaaaaa",
+      "lo": "494857dd943cb7f3",
+      "hi": "494857dd943cb7f4",
+      "kind": "below",
+      "expected": [
+        "494857dd943cb7f3",
+        "494857dd943cb7f3",
+        "494857dd943cb7f4",
+        "494857dd943cb7f3"
+      ]
+    },
+    {
+      "x": "462ffffffffffffe",
+      "lo": "494ffffffffffffd",
+      "hi": "494ffffffffffffe",
+      "kind": "below",
+      "expected": [
+        "494ffffffffffffd",
+        "494ffffffffffffd",
+        "494ffffffffffffe",
+        "494ffffffffffffd"
+      ]
+    },
+    {
+      "x": "462fffffffffffff",
+      "lo": "494ffffffffffffe",
+      "hi": "494fffffffffffff",
+      "kind": "above",
+      "expected": [
+        "494fffffffffffff",
+        "494ffffffffffffe",
+        "494fffffffffffff",
+        "494ffffffffffffe"
+      ]
+    },
+    {
+      "x": "4630000000000000",
+      "lo": "4950000000000000",
+      "hi": "4950000000000001",
+      "kind": "exact",
+      "expected": [
+        "4950000000000000",
+        "4950000000000000",
+        "4950000000000000",
+        "4950000000000000"
+      ]
+    }
+  ]
+}

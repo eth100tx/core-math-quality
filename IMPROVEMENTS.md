@@ -36,13 +36,13 @@ P2 closed for the strict operation graph on November 9. [Range proof, two-line c
 
 [November 8 results](weekly/2026-11-08/REPORT.md): P6 closes for the three stated log evaluation orders; other compilation patterns and the accurate fallback are not certified.
 
-| Next pickup | Deliverable and decision |
+| Next pickup | Status, artifact and next action |
 |---|---|
-| 1 · Tangent conversion regression (P11) | Isolate the just-fixed `set_dd` shift/exponent boundaries. Deliver exact helper-level boundary cases, or state why they are not reachable through the public function. This is scoped regression work, not a duplicate of the maintainer's tangent proof. |
-| 2 · Exact pow(x, 3/2) reference (P3) | Compare exact x³ with squared dyadic rounding boundaries on a bounded positive-normal sample, including a wrong-neighbor control. This has the next bivariate slot. |
-| 3 · Hypot completeness dependencies (P12, blocked) | Recover the missing adjacent-family generator and raw census/native receipts; identify exact bounds and exclusions before proposing a bounded regeneration. Table replay alone cannot close this. No search is dispatched while dependencies are missing. |
+| 1 · Tangent helper regressions | **Tested artifact:** [harness and two minimal internal fixtures](candidates/tan-set-dd-regression/README.md). P11 closes its finite regression deliverable. P13 next inspects caller reachability before any bounded public-input search; no public witness is claimed. |
+| 2 · Exact pow(x, 3/2) | **Tested reference:** [644 certificates and independent checker](candidates/pow-three-halves/README.md). P3 advances to a restricted native comparison with four modes and separate flags/errno observations; the reference alone is not native qualification. |
+| 3 · Hypot completeness | **Blocked:** P12 still needs the original census generator and raw exclusions/native receipts. No repeated search or request this week. Supplied-row verification remains available; completeness remains open. |
 
-P11 is the primary unary task; P3 has the next bivariate slot. P12 remains dependency-blocked. [November 22 results and limits](weekly/2026-11-22/REPORT.md)
+P13 has the primary unary slot; P3 retains the bivariate slot. P12 is dependency-blocked. [November 29 results](weekly/2026-11-29/REPORT.md)
 
 The [machine-readable queue](config/improvements.json) owns status, next action,
 budget and checkpoint. These are three real proposals, **not a quota of three

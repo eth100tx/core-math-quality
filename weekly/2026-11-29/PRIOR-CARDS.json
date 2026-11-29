@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-22",
+  "implementation_pin": "333d11d04d73ef165cf217e773b3b3d6372aa66f",
+  "proof_pin": "08b804138d9e39b507522762c5b0df5e1b0b1478",
+  "weekly_budget": {
+    "cpu_hours": 4,
+    "wall_minutes": 120
+  },
+  "execution_policy": "One primary review task and at most one bivariate task, serially under existing locks. Remaining budget is reserve, not permission for automatic expansion.",
+  "priorities": [
+    {
+      "id": "P11",
+      "rank": 1,
+      "title": "Tangent set_dd boundary regression",
+      "status": "planned",
+      "owner": "workbench agent",
+      "reason": "The maintainer just corrected a shift guard and low-part exponent; full corpus passes but branch reachability is unmeasured.",
+      "next_action": "Reconcile newer maintainer work first; isolate exact helper words at the shift/exponent boundaries and check reconstruction. Seek a public-input witness only within the card budget.",
+      "deliverable": "Exact helper fixtures and tested regression candidate, or an explicit reachability limit.",
+      "acceptance": "Distinguish internal helper tests from public tan witnesses; include a sanitizer or exact-model old/new negative control (never rely on the old shift-by-64 native output) and no whole-function proof claim.",
+      "budget": {
+        "cpu_hours": 1,
+        "wall_minutes": 30
+      },
+      "stop": "Stop at the card budget, missing prerequisite, failed control or superseding upstream work.",
+      "dependency": "One unary slot; pinned source and no overlapping maintainer regression. Do not duplicate the ongoing tangent proof.",
+      "last_substantive_change": "2026-11-22",
+      "change": "The maintainer just corrected a shift guard and low-part exponent; full corpus passes but branch reachability is unmeasured.",
+      "next_checkpoint": "2026-11-29",
+      "evidence": [
+        "weekly/2026-11-22/REPORT.md",
+        "weekly/2026-11-22/SOURCE-REVIEW.json"
+      ]
+    },
+    {
+      "id": "P3",
+      "rank": 2,
+      "title": "Exact bivariate regressions: move beyond the two hypot midpoint families",
+      "status": "planned",
+      "owner": "workbench agent",
+      "reason": "Both sides of the restricted hypot midpoint now have small certified examples. Preserve the separate archive replay work and try a different pow hypothesis.",
+      "next_action": "Design an exact comparator for positive normal pow(x,3/2) by comparing x cubed with squared dyadic rounding boundaries. First certify a bounded sample and controls; no general pow runner qualification or altered exponent sweep.",
+      "deliverable": "One bounded exact pow reference sample, or a precise feasibility limit. Keep angular/import checkpoints separate.",
+      "acceptance": "Exact input decoding, positive/negative controls and bounds; values, flags and errno separate. Table verification does not regenerate a completeness census. No new bug or novelty claim from a hard-but-correct case.",
+      "budget": {
+        "cpu_hours": 1,
+        "wall_minutes": 30
+      },
+      "stop": "Stop at the card budget or on a failed control. Keep archive replay and full-corpus angular comparison as separate milestones.",
+      "dependency": "P10 supplied-table replay is closed; next available bivariate slot.",
+      "last_substantive_change": "2026-11-22",
+      "change": "P10 closed; the exact comparator is now the next bivariate task.",
+      "next_checkpoint": "2026-11-29",
+      "evidence": [
+        "weekly/2026-11-01/REPORT.md",
+        "candidates/hypot-midpoint-plus-one/README.md",
+        "docs/HYPOT-QUALIFICATION.md",
+        "weekly/2026-11-08/REPORT.md",
+        "weekly/2026-11-09/REPORT.md",
+        "weekly/2026-11-14-planning/PLANNING.md",
+        "weekly/2026-11-22/REPORT.md"
+      ]
+    },
+    {
+      "id": "P12",
+      "rank": 3,
+      "title": "Recover hypot completeness dependencies",
+      "status": "blocked",
+      "owner": "workbench agent",
+      "reason": "The compact table passes independent row replay but omits its census generator and native raw evidence.",
+      "next_action": "Locate the original adjacent-family census generator, raw residual/exclusion evidence and native replay harness/receipt. If unavailable, specify a separately bounded reconstruction design before execution.",
+      "deliverable": "Dependency map and recoverable inputs for a future completeness regeneration.",
+      "acceptance": "Authenticate recovered bytes and distinguish table soundness, enumerated population and completeness theorem. No unchanged open-ended search.",
+      "budget": {
+        "cpu_hours": 1,
+        "wall_minutes": 30
+      },
+      "stop": "Stop at the card budget, missing prerequisite, failed control or superseding upstream work.",
+      "dependency": "Missing original artifacts; P3 has the next bivariate slot. No numerical dispatch under this blocked card.",
+      "last_substantive_change": "2026-11-22",
+      "change": "The compact table passes independent row replay but omits its census generator and native raw evidence.",
+      "next_checkpoint": "2026-11-29",
+      "evidence": [
+        "weekly/2026-11-22/REPORT.md",
+        "weekly/2026-11-22/SOURCE-REVIEW.json"
+      ]
+    }
+  ]
+}
