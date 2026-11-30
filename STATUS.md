@@ -1,5 +1,7 @@
 # Current status
 
+**November 30 requested follow-up.** The new pow underflow fix passes the supplied cases; overflow failures remain with 20 additional exact transforms. Two binary16 atan2 one-run witnesses and a 25-declaration static-const patch are available. [Evidence and limits](weekly/2026-11-30-followup/REPORT.md).
+
 **November 29.** Tangent internal helper regressions pass across four builds; 644 exact pow reference cases pass four-mode MPFR cross-checks. No new native pow qualification or public tan reachability claim. [Weekly report](weekly/2026-11-29/REPORT.md) · [Next work](ROADMAP.md)
 
 **November 22.** Updated tangent passes its full Clang corpus in four modes. All 160 supplied hypot families pass an independent replay, with completeness explicitly open. Clang v3 asin fast/off objects are identical; no new range proof. [Weekly review](weekly/2026-11-22/REPORT.md) · [Next proposals](ROADMAP.md)

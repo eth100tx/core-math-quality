@@ -1,0 +1,38 @@
+# November 30 requested follow-up
+
+**At implementation `457b06407aa0299d0a563c43a87355f03021e913`, the new underflow fix resolves all 83 supplied near-underflow RN failures in our replay. The 33 supplied overflow cases and 20 exact transformed overflow inputs still fail. Two binary16 atan2 input pairs have results with 23 consecutive ones after the round bit; a 25-declaration static-const candidate compiles across four configurations. These are scoped results, not a repository-wide health assessment.**
+
+## 1. atan2 ones and completeness
+
+The cited commits concern **atan2(y,x)**. All 400 newly added rows in 6a93eaf have zero-runs: 134 binary64, 134 binary80 and 132 binary128. Directed 2048-bit MPFR intervals and an independent exact rational alternating-series enclosure agree on the run lengths and terminating bit. Minimum lengths are respectively 116, 149 and 296. This validates those rows, not completeness of their construction.
+
+A direct MPFR search, with no CORE-MATH prefilter, examined all 17,661,952 pairs in the precisely defined p=8,9,10,11 domain in EVIDENCE.json. It found 1,3,3,2 one-run hits respectively. For p=11 (binary16), both hits are:
+
+- `0x1.b340000000000p-4,0x1.eac0000000000p-1` — 23 ones, round bit 1.
+- `0x1.87c0000000000p-9,0x1.f480000000000p-1` — 23 ones, round bit 1.
+
+Exact rational Taylor bounds independently certify all nine one-run hits. The p=11 hits lie just below a p-bit representable value (round bit 1); do not describe them as just below a midpoint. The sole p=8 one-run hit has round bit 0 and is just below a midpoint. No binary32/64/80/128 census was run. Elementary examples `atan2(2^(-2p),1)` have exactly 3p ones after the round bit for p=11,24,53,64,113, also rationally certified; they use a different tiny-argument mechanism and lie outside worst_tiny2's e<=p+1 window. The p=11 elementary example is an unbounded-exponent significand example: its input/output are subnormal in binary16, so do not count that 3p statement as a binary16 rounding certificate. The two p=11 census witnesses above are normal binary16 cases.
+
+`find_wc(p,1000)` is a bounded, cancellation-based construction; `worst_tiny2` searches a finite positive normalized window. Neither establishes completeness over a floating-point format. The 400 added rows were checked, but a complete regeneration of find_wc's accepted set and a full-format census were not performed. No claim is made that these cases are absent from the full upstream corpus.
+
+## 2. Additional static const declarations
+
+[const.patch](const.patch) adds only `static` to 25 existing local `const double` declarations with exact hexadecimal literal initializers in 11 of the 25 target binary64 functions. There is no initializer change, address-taking was not found for these names, and no mutable or runtime-initialized declaration is included. [Exact declarations](CONST-DECLARATIONS.json).
+
+The 25-declaration scalar patch was built at 6ab02d67; the separately tested pow sign-array patch uses 457b0640. Both patches apply cleanly to their exact source copies, and the complete one-commit delta to 457b0640 leaves all scalar-patch source files unchanged, so both apply at 457b0640. GCC 13.3 and Clang 18.1.3, baseline/v3, O2, frounding-math and errno support: all 44 objects compile, 43 pairs are byte-identical. Baseline GCC cosh differs in four stack displacements: the paired stores/loads for rax and xmm11 exchange the 0x10 and 0x18 spill slots. This is a reviewed code-layout difference, not a numerical regression test or performance result. Decimal and mutable locals, other precisions, and a complete AST census remain outside this patch. A separate [pow sign-table candidate](pow-sign-table.patch) makes its read-only `{1,-1}` automatic array static const. GCC changes its code; Clang text is identical. In each of four configurations, 816 negative-base/integer-exponent comparisons preserve result bits, flags and errno. This finite regression is not a general proof or a performance result. The 25-function source scan found four writable `L[3]` work arrays, which are excluded; no whole-repository aggregate census is claimed. Exp changes here are declaration-only work requested for this follow-up; its unrelated numerical campaign stays paused.
+
+## 3. Similar pow inputs
+
+At initial pin 6ab02d67d783d9357799ba07d15f5e5df27ff300, the 116 rows added by 7d0f142 reproduce 215 value mismatches per configuration: 33 overflow rows fail all four modes; 83 near-underflow rows fail RN. No added failure was found among 5,568 unique neighboring pairs (offsets -4,-2,-1,0,1,2,4 in each input encoding). Six controls complete the 5,690-pair base set. These supplied failures belong to the cited upstream report, not this work.
+
+During this investigation upstream advanced to **457b06407aa0299d0a563c43a87355f03021e913**. Its pow.h change resolves all 83 supplied near-underflow RN failures in the same four configurations; the base mismatch count falls to 132 (33 overflow pairs times four modes). The 20 transformed overflow pairs still fail, 80 observations per configuration. The corpus delta reorders the contributed rows; no removal/adoption claim is inferred from diff minus signs. The new source was reviewed and blob-verified separately, and both revisions' evidence is retained.
+
+For power-of-two bases, preserve the exact integer product k*y while changing k and y to another exactly representable pair. Of 36 additional transforms outside the base set, 20 fail all four modes and 16 pass. The failures exercise the same overflowing exact_pow conversion mechanism as the 33 supplied overflow rows; they are additional regression inputs, not 20 distinct defects. [Pickup rows](pow-additional.wc) and [exact product certificates](pow-transform-certificates.json). Full pinned pow.wc acquisition timed out; their membership in the full corpus is **unknown**.
+
+One standalone witness is `0x1.0000000000000p-674,-0x1.1127428849747p+1015`. Its exact positive result must overflow; expected RN/RU are +infinity and RD/RZ are maximum finite binary64. The uninstrumented result is 1 in all four modes, reproduced with GCC/Clang at O0/O2 and contraction disabled. Flags were invalid|overflow|inexact (0x29), errno=ERANGE (34). A separate Clang float-cast-overflow build reports an out-of-range double-to-int64_t conversion at pow.c:1247 in exact_pow (infinity in the first, RN, call). The overflowing E*y is infinity in RN/RU and maximum finite in RD/RZ; both are outside int64_t range. The earlier acceptance test controls whether exact_pow is reached, so neighboring inputs need not take this path. The direct witness does not depend on the MPFR harness.
+
+All value oracles agree between 1024-bit directed enclosures and direct 53-bit MPFR with the binary64 exponent range and mpfr_subnormalize. The four native configuration CSVs are identical, including flags and errno. Values, observed flags and errno are separate columns; this is not a general flags/errno qualification. There is no numerical fix proposed or full pow qualification. The next bounded task is to reconcile the remaining exact_pow overflow path against subsequent upstream changes, reusing these regressions rather than reopening the now-fixed supplied underflow failures.
+
+## Evidence and reproduction
+
+Sources are pinned and hashed in [EVIDENCE.json](EVIDENCE.json). [REPRODUCE.md](REPRODUCE.md) describes bounded commands; each child has a 600-second cap. The public artifacts contain no correspondence or host identities. Review dispositions are in REVIEW.md. Prior global review pins, unrelated pauses, and the separate ARM campaign are unchanged.

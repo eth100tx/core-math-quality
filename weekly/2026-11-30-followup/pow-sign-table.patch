@@ -1,0 +1,11 @@
+--- a/src/binary64/pow/pow.c
++++ b/src/binary64/pow/pow.c
+@@ -1701,7 +1701,7 @@
+       return NAN;
+     }
+ 
+-    double cs[] = {1.0, -1.0};
++    static const double cs[] = {1.0, -1.0};
+ 
+     // set sign to 1 for y even, to -1 for y odd
+     int y_parity = __builtin_fabs (y) >= 0x1p53 ? 0 : ((int64_t) y & 0x1);

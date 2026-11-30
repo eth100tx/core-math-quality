@@ -1,0 +1,4 @@
+mode=0 x=0x1p-674 y=-0x1.1127428849747p+1015 got=0x1p+0 flags=29 errno=34
+mode=1024 x=0x1p-674 y=-0x1.1127428849747p+1015 got=0x1p+0 flags=29 errno=34
+mode=2048 x=0x1p-674 y=-0x1.1127428849747p+1015 got=0x1p+0 flags=29 errno=34
+mode=3072 x=0x1p-674 y=-0x1.1127428849747p+1015 got=0x1p+0 flags=29 errno=34

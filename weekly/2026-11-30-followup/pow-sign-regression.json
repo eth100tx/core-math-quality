@@ -1,0 +1,26 @@
+[
+  {
+    "configuration": "gcc-x86-64",
+    "observations": 816,
+    "value_flags_errno_differences": 0,
+    "text_identical": false
+  },
+  {
+    "configuration": "gcc-x86-64-v3",
+    "observations": 816,
+    "value_flags_errno_differences": 0,
+    "text_identical": false
+  },
+  {
+    "configuration": "clang-18-x86-64",
+    "observations": 816,
+    "value_flags_errno_differences": 0,
+    "text_identical": true
+  },
+  {
+    "configuration": "clang-18-x86-64-v3",
+    "observations": 816,
+    "value_flags_errno_differences": 0,
+    "text_identical": true
+  }
+]

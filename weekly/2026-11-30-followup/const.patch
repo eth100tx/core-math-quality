@@ -1,0 +1,245 @@
+--- a/src/binary64/acosh/acosh.c
++++ b/src/binary64/acosh/acosh.c
+@@ -287,7 +287,7 @@
+   /* l2h+l2l is a double-double approximation of log(2), with error less
+      than 2^-102.018, and l2h representable on 42 bits, so that l2h*ed
+      is exact */
+-  const double l2h = 0x1.62e42fefa38p-1, l2l = 0x1.ef35793c7673p-45;
++  static const double l2h = 0x1.62e42fefa38p-1, l2l = 0x1.ef35793c7673p-45;
+   double lh = (l1[i1][1] + l2[i2][1]) + l2h*ed;
+   double t1 = (l2l*ed) + (l1[i1][0] + l2[i2][0]);
+   double t2 = f + t1;
+@@ -472,7 +472,7 @@
+   // we have a ~ e+log2(t) thus a-e ~ log2(t)
+   u64 i = (v.u - ((u64)0x3ff<<52))>>(52-16); // i = floor(2^16*(v-1))
+   int i1 = (i>>12)&0x1f, i2 = (i>>8)&0xf, i3 = (i>>4)&0xf, i4 = i&0xf;
+-  const double l20 = 0x1.62e42fefa38p-2, l21 = 0x1.ef35793c768p-46, l22 = -0x1.9ff0342542fc3p-91;
++  static const double l20 = 0x1.62e42fefa38p-2, l21 = 0x1.ef35793c768p-46, l22 = -0x1.9ff0342542fc3p-91;
+   double el2 = l22*ed, el1 = l21*ed, el0 = l20*ed;
+   double L[3];
+   /* since all LL[.][.][0] are multiples of 2^-40, |LL[0][i1][0]| < 0.347,
+--- a/src/binary64/asinh/asinh.c
++++ b/src/binary64/asinh/asinh.c
+@@ -269,7 +269,7 @@
+   int i1 = j>>5, i2 = j&0x1f;
+   double r = r1[i1]*r2[i2], dx = __builtin_fma(r, t.f, -1), dx2 = dx*dx;
+   double f = dx2*((c[0] + dx*c[1]) + dx2*((c[2] + dx*c[3]) + dx2*c[4]));
+-  const double l2h = 0x1.62e42fefa38p-1, l2l = 0x1.ef35793c7673p-45;
++  static const double l2h = 0x1.62e42fefa38p-1, l2l = 0x1.ef35793c7673p-45;
+   double lh = l2h*ed + (l1[i1][1] + l2[i2][1]);
+   double ll = l2l*ed + l1[i1][0] + l2[i2][0] + al/ah + f;
+   ll += dx;
+@@ -442,7 +442,7 @@
+   b64u64_u v = {.f = a - ed + 0x1.00008p+0};
+   u64 i = (v.u - ((u64)0x3ff<<52))>>(52-16);
+   int i1 = (i>>12)&0x1f, i2 = (i>>8)&0xf, i3 = (i>>4)&0xf, i4 = i&0xf;
+-  const double l20 = 0x1.62e42fefa38p-2, l21 = 0x1.ef35793c768p-46, l22 = -0x1.9ff0342542fc3p-91;
++  static const double l20 = 0x1.62e42fefa38p-2, l21 = 0x1.ef35793c768p-46, l22 = -0x1.9ff0342542fc3p-91;
+   double el2 = l22*ed, el1 = l21*ed, el0 = l20*ed;
+   double L[3];
+   L[0] = LL[0][i1][0] + LL[1][i2][0] + (LL[2][i3][0] + LL[3][i4][0]);
+--- a/src/binary64/atanh/atanh.c
++++ b/src/binary64/atanh/atanh.c
+@@ -300,7 +300,7 @@
+   int i1 = j>>5, i2 = j&0x1f;
+   double r = (0.5*r1[i1])*r2[i2], dx = __builtin_fma(r, t.f, -0.5), dx2 = dx*dx, rx = r*t.f, dxl = __builtin_fma(r,t.f,-rx);
+   double f = dx2*((c[0] + dx*c[1]) + dx2*(c[2] + dx*c[3] + dx2*c[4]));
+-  const double l2h = 0x1.62e42fefa3ap-2, l2l = -0x1.0ca86c3898dp-50;
++  static const double l2h = 0x1.62e42fefa3ap-2, l2l = -0x1.0ca86c3898dp-50;
+   double lh = (l1[i1][1] + l2[i2][1]) + l2h*ed, ll;
+   lh = fasttwosum(lh,rx-0.5,&ll);
+   ll += l2l*ed + (l1[i1][0] + l2[i2][0]) + dxl + 0.5*tl/th;
+@@ -438,7 +438,7 @@
+   b64u64_u v = {.f = a - ed + 0x1.00008p+0};
+   u64 i = (v.u - ((u64)0x3ff<<52))>>(52-16);
+   int i1 = i>>12, i2 = (i>>8)&0xf, i3 = (i>>4)&0xf, i4 = i&0xf;
+-  const double l20 = 0x1.62e42fefa3ap-2, l21 = -0x1.0ca86c3898dp-50, l22 = 0x1.f97b57a079ap-104;
++  static const double l20 = 0x1.62e42fefa3ap-2, l21 = -0x1.0ca86c3898dp-50, l22 = 0x1.f97b57a079ap-104;
+   double el2 = l22*ed, el1 = l21*ed, el0 = l20*ed;
+   double L[3];
+   L[0] = LL[0][i1][0] + LL[1][i2][0] + (LL[2][i3][0] + LL[3][i4][0]) + el0;
+--- a/src/binary64/cosh/cosh.c
++++ b/src/binary64/cosh/cosh.c
+@@ -73,7 +73,7 @@
+   static const double ch[][2] = {
+     {0x1p+0, 0x1.6c16bd194535dp-94}, {0x1p-1, -0x1.8259d904fd34fp-93},
+     {0x1.5555555555555p-3, 0x1.53e93e9f26e62p-57}};
+-  const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;
++  static const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;
+   double dx = x - l2h*t, dxl = l2l*t, dxll = l2ll*t + __builtin_fma(l2l,t,-dxl);
+   double dxh = dx + dxl; dxl = ((dx - dxh) + dxl) + dxll;
+   double fl = dxh*(0x1.5555555555555p-5 + dxh *(0x1.11111113e93e9p-7 + dxh *0x1.6c16c169400a7p-10));
+@@ -236,7 +236,7 @@
+     {0x1.4a47a505b3a46p-54, 0x1.02b338c811703p+0}, {0x1.e47120223468p-54, 0x1.02be6e199c811p+0},
+   };
+ 
+-  const double s = 0x1.71547652b82fep+12;
++  static const double s = 0x1.71547652b82fep+12;
+   double ax = __builtin_fabs(x), v0 = __builtin_fma(ax, s, 0x1.8000002p+26);
+   b64u64_u jt = {.f = v0};
+ #if defined(__x86_64__)
+@@ -295,7 +295,7 @@
+   double t0h = t0[i0][1], t0l = t0[i0][0];
+   double t1h = t1[i1][1], t1l = t1[i1][0];
+   double th = t0h*t1h, tl = t0h*t1l + t1h*t0l + __builtin_fma(t0h,t1h,-th);
+-  const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;
++  static const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;
+   double dx = (ax - l2h*t) + l2l*t, dx2 = dx*dx, mx = -dx;
+   static const double ch[] = {0x1p+0, 0x1p-1, 0x1.5555555aaaaaep-3, 0x1.55555551c98cp-5};
+   double pp = dx*((ch[0] + dx*ch[1]) + dx2*(ch[2] + dx*ch[3]));
+--- a/src/binary64/exp/exp.c
++++ b/src/binary64/exp/exp.c
+@@ -322,7 +322,7 @@
+      {0x1.6c16c16da6973p-10, -0x1.4ba45ab25d2a3p-64}, // degree 6
+      {0x1.a01a019eb7f31p-13, -0x1.9091d845ecd36p-67}}; // degree 7
+   b64u64_u ix = {.f = x};
+-  const double s = 0x1.71547652b82fep+12;
++  static const double s = 0x1.71547652b82fep+12;
+   double t = roundeven_finite(x*s);
+   i64 jt = t, i0 = (jt>>6)&0x3f, i1 = jt&0x3f, ie = jt>>12;
+   double t0h = t0[i0][1], t0l = t0[i0][0];
+@@ -331,7 +331,7 @@
+ 
+   /* Use Cody-Waite argument reduction: since |x| < 745, we have |t| < 2^23,
+      thus since l2h is exactly representable on 29 bits, l2h*t is exact. */
+-  const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47,
++  static const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47,
+     l2ll = 0x1.9ff0342542fc3p-102;
+   double dx = x - l2h*t, dxl = l2l*t, dxll = l2ll*t + __builtin_fma(l2l,t,-dxl);
+   double dxh = fasttwosum (dx, dxl, &dxl);
+@@ -386,13 +386,13 @@
+       return z * z;
+     }
+   }
+-  const double s = 0x1.71547652b82fep+12;
++  static const double s = 0x1.71547652b82fep+12;
+   double t = roundeven_finite(x*s);
+   i64 jt = t, i0 = (jt>>6)&0x3f, i1 = jt&0x3f, ie = jt>>12;
+   double t0h = t0[i0][1], t0l = t0[i0][0];
+   double t1h = t1[i1][1], t1l = t1[i1][0];
+   double tl, th = muldd(t0h,t0l, t1h,t1l, &tl);
+-  const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;
++  static const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;
+   /* Use Cody-Waite argument reduction: since |x| < 745, we have |t| < 2^23,
+      thus since l2h is exactly representable on 29 bits, l2h*t is exact. */
+   double dx = (x - l2h*t) + l2l*t, dx2 = dx*dx;
+--- a/src/binary64/exp10/exp10.c
++++ b/src/binary64/exp10/exp10.c
+@@ -270,7 +270,7 @@
+   double t0h = t0[i0][1], t0l = t0[i0][0];
+   double t1h = t1[i1][1], t1l = t1[i1][0];
+   double tl, th = muldd(t0h,t0l, t1h,t1l, &tl);
+-  const double l0 = 0x1.34413508p-14, l1 = -0x1.f79fef311f12bp-46, l2 = -0x1.ac0b7c917826bp-101;
++  static const double l0 = 0x1.34413508p-14, l1 = -0x1.f79fef311f12bp-46, l2 = -0x1.ac0b7c917826bp-101;
+   double dx = x - l0*t, dxl = l1*t, dxll = l2*t + __builtin_fma(l1,t,-dxl);
+   double dxh = dx + dxl; dxl = ((dx - dxh) + dxl) + dxll;
+   double fl, fh = opolydd(dxh,dxl, 6,c, &fl);
+@@ -354,7 +354,7 @@
+   double t0h = t0[i0][1], t0l = t0[i0][0];
+   double t1h = t1[i1][1], t1l = t1[i1][0];
+   double tl, th = muldd(t0h,t0l, t1h,t1l, &tl);
+-  const double l0 = 0x1.34413508p-14, l1 = 0x1.f79fef311f12bp-46;
++  static const double l0 = 0x1.34413508p-14, l1 = 0x1.f79fef311f12bp-46;
+   double dx = (x - l0*t) - l1*t, dx2 = dx*dx;
+   static const double ch[] =
+     {0x1.26bb1bbb55516p+1, 0x1.53524c73cea69p+1, 0x1.0470591fd74e1p+1, 0x1.2bd760a1f32a5p+0};
+--- a/src/binary64/log2/log2.c
++++ b/src/binary64/log2/log2.c
+@@ -173,7 +173,7 @@
+   u64 j = (t.u + ((u64)B[i].c0<<33) + ((int64_t)B[i].c1*(d>>16)))>>(52-10);
+   t.u |= (int64_t)0x3ff<<52;
+   int i1 = j>>5, i2 = j&0x1f;
+-  const double l2h = 0x1.71548p+0, l2l = -0x1.ad47a2f472159p-22;
++  static const double l2h = 0x1.71548p+0, l2l = -0x1.ad47a2f472159p-22;
+   double r = r1[i1]*r2[i2];
+   double o = r*t.f, dxl = __builtin_fma(r,t.f,-o), dxh = o - l2h, dx = dxh + dxl, dx2 = dx*dx;
+   double f = dx2*((c[0] + dx*c[1]) + dx2*(c[2] + dx*c[3]));
+--- a/src/binary64/sinh/sinh.c
++++ b/src/binary64/sinh/sinh.c
+@@ -83,7 +83,7 @@
+   static const double ch[][2] = {
+     {0x1p+0, 0x1.6c16bd194535dp-94}, {0x1p-1, -0x1.8259d904fd34fp-93},
+     {0x1.5555555555555p-3, 0x1.53e93e9f26e62p-57}};
+-  const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;
++  static const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;
+   double dx = x - l2h*t, dxl = l2l*t, dxll = l2ll*t + __builtin_fma(l2l,t,-dxl);
+   double dxh = dx + dxl; dxl = ((dx - dxh) + dxl) + dxll;
+   double fl = dxh*(0x1.5555555555555p-5 + dxh *(0x1.11111113e93e9p-7 + dxh *0x1.6c16c169400a7p-10));
+@@ -271,7 +271,7 @@
+     {0x1.4a47a505b3a46p-54, 0x1.02b338c811703p+0}, {0x1.e47120223468p-54, 0x1.02be6e199c811p+0},
+   };
+ 
+-  const double s = 0x1.71547652b82fep+12;
++  static const double s = 0x1.71547652b82fep+12;
+   // 0x1.8000002p+26 = 0x1.8p26 + 0.5: round integer part of ax*s to nearest
+   double ax = __builtin_fabs(x), v0 = __builtin_fma(ax, s, 0x1.8000002p+26);
+   b64u64_u jt = {.f = v0};
+@@ -330,7 +330,7 @@
+   double t0h = t0[i0][1], t0l = t0[i0][0];
+   double t1h = t1[i1][1], t1l = t1[i1][0];
+   double th = t0h*t1h, tl = t0h*t1l + t1h*t0l + __builtin_fma(t0h,t1h,-th);
+-  const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;
++  static const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;
+   double dx = (ax - l2h*t) + l2l*t, dx2 = dx*dx, mx = -dx;
+   static const double ch[] = {0x1p+0, 0x1p-1, 0x1.5555555aaaaaep-3, 0x1.55555551c98cp-5};
+   double pp = dx*((ch[0] + dx*ch[1]) + dx2*(ch[2] + dx*ch[3]));
+--- a/src/binary64/sinpi/sinpi.c
++++ b/src/binary64/sinpi/sinpi.c
+@@ -93,7 +93,7 @@
+   double fl = x2*(cl[0]+x2*(cl[1]+x2*(cl[2])));
+   double fh = polydd(x2, dx2, 4, ch, &fl);
+   fh = muldd_acc(fh, fl, x3, dx3, &fl);
+-  const double pi0 = 0x1.92p+1, pi1 = 0x1.fb54442d1846ap-11, pi2 = -0x1.d9cceba3f91f2p-65;
++  static const double pi0 = 0x1.92p+1, pi1 = 0x1.fb54442d1846ap-11, pi2 = -0x1.d9cceba3f91f2p-65;
+   double y0 = pi0*x;
+   b64u64_u b = {.f = y0};
+   b.u &= ~0ul>>12;
+--- a/src/binary64/tanh/tanh.c
++++ b/src/binary64/tanh/tanh.c
+@@ -95,7 +95,7 @@
+   static const double ch[][2] = {
+     {0x1p+0, 0x1.6c16bd194535dp-94}, {0x1p-1, -0x1.8259d904fd34fp-93},
+     {0x1.5555555555555p-3, 0x1.53e93e9f26e62p-57}};
+-  const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;
++  static const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;
+   double dx = x - l2h*t, dxl = l2l*t, dxll = l2ll*t + __builtin_fma(l2l,t,-dxl);
+   double dxh = dx + dxl; dxl = ((dx - dxh) + dxl) + dxll;
+   double fl = dxh*(0x1.5555555555555p-5 + dxh *(0x1.11111113e93e9p-7 + dxh *0x1.6c16c169400a7p-10));
+@@ -264,7 +264,7 @@
+     double df = __builtin_copysign(0x1p-55, x);
+     return f - df;
+   }
+-  const double s = -0x1.71547652b82fep+13;
++  static const double s = -0x1.71547652b82fep+13;
+   double v0 = __builtin_fma(ax, s, 0x1.8000004p+25);
+   b64u64_u jt = {.f = v0};
+ #if defined(__x86_64__)
+@@ -325,7 +325,7 @@
+     tl = t0h*t1l + t1h*t0l + __builtin_fma(t0h, t1h,-th);
+     th *= sp.f;
+     tl *= sp.f;
+-    const double l2h = -0x1.62e42ffp-14, l2l = -0x1.718432a1b0e26p-48;
++    static const double l2h = -0x1.62e42ffp-14, l2l = -0x1.718432a1b0e26p-48;
+     double dx = (l2h*t - ax) - l2l*t, dx2 = dx*dx;
+     double p = dx*((ch[0] + dx*ch[1]) + dx2*(ch[2] + dx*ch[3]));
+     double rh = th, rl = tl + rh*p;
+--- a/src/binary64/tanpi/tanpi.c
++++ b/src/binary64/tanpi/tanpi.c
+@@ -194,7 +194,7 @@
+      {0x1.351daea79411dp-51, 0x1.44e6c595afdccp+3},{-0x1.b6e6b4de0cd24p-56, 0x1.45affed201b55p+4}};
+ 
+   static const double c[] = {0x1.4abbce625be51p-207, 0x1.466bc6776a9b1p-345, 0x1.45fff6eb26045p-483, 0x1.4627663861052p-621};
+-  const double ph = 0x1.921fb54442d18p-69, pl = 0x1.1a62633145c07p-123;
++  static const double ph = 0x1.921fb54442d18p-69, pl = 0x1.1a62633145c07p-123;
+   double th, tl, res;
+ 
+   b64u64_u ix = {.f = x};
+@@ -338,7 +338,7 @@
+     res = th;
+   } else { // |x| < 0x1p-12
+     if(__builtin_expect(ax==0, 0)) return x;
+-    const double pi0 = 0x1.921fb54442d18p+1, pi1 = 0x1.1a62633145c07p-53;
++    static const double pi0 = 0x1.921fb54442d18p+1, pi1 = 0x1.1a62633145c07p-53;
+     if(__builtin_expect(ax<((uint64_t)0x3ca<<52), 0)) { // |x| < 0x1p-53
+       if(__builtin_expect(ax<((uint64_t)0x6b<<52), 0)) { // |x| < 0x1p-916
+ 	int32_t e = ax>>52;

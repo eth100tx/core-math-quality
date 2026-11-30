@@ -1,0 +1,14 @@
+# Independent review and dispositions
+
+Actual Claude Opus 5.5 reviewed the plan and the completed evidence in separate CLI sessions. It performed static advisory review, not the numerical executions. Local checks independently verified the load-bearing claims. The final delta review found no remaining substantive blocker in the report, certificates or verifier. Its remaining email wording issue was corrected to explicitly refer to future upstream revisions. Additional count assertions and exact patch-pin/applicability notes were added and checked before publication.
+
+- Confirmed the prefix indexing and exact alternating-series enclosure; independently replayed all 400 added rows, nine small-domain one-run hits and five elementary examples. The elementary p=11 example is explicitly unbounded-exponent, not a binary16 rounding certificate. Both p=11 search witnesses are normal binary16 inputs.
+- The small-domain counts and 116/5,568/6 base-input decomposition were checked. No full-format completeness, full-corpus membership or new-defect count is inferred.
+- Confirmed the extreme-value and direct-target MPFR oracle construction. Independent target-format rounding agrees with all 22,904 observations per configuration. Exact exponent-product identities establish the overflow expectation without transcendental approximation.
+- Replaced a tautological diagnostic labelled as an injected control. Actual wrong-value and wrong-mode mutation checks exercise the offline comparison path. The corrected published harness was rerun on the latest pin in four configurations and produced byte-identical CSVs.
+- Describe the conversion as out of range: the sanitizer's first RN call sees infinity; RD/RZ produce maximum finite, also outside int64_t. The preceding acceptance test controls whether the exact_pow path is reached. Offsets are precisely +/-1, +/-2 and +/-4, excluding +/-3.
+- The 20 transformed failures exercise the same mechanism as the supplied overflow rows; 16 of 36 transforms pass. The standalone witness was rerun at the later upstream revision; all 83 supplied underflow RN failures now pass and are credited to that upstream fix.
+- The static-const candidate is a scoped scalar inventory, not an exhaustive AST scan. A separately tested two-element pow sign-array candidate addresses the aggregate case. Four writable L[3] work arrays are excluded. Compiled-object/code differences and finite-regression limits are explicit; no speedup is claimed.
+- No report placeholder may be sent. The operator replaces it with a verified immutable public link only after publication, then rechecks correspondence and delivery. No technical claim depends on the sending route.
+
+This review does not certify the whole source, full formats, arbitrary compilers, flags/errno standards compliance or absence of additional failures.

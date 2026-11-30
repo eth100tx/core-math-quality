@@ -1,0 +1,152 @@
+[
+  {
+    "file": "src/binary64/acosh/acosh.c",
+    "line": 290,
+    "declaration": "const double l2h = 0x1.62e42fefa38p-1, l2l = 0x1.ef35793c7673p-45;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/acosh/acosh.c",
+    "line": 475,
+    "declaration": "const double l20 = 0x1.62e42fefa38p-2, l21 = 0x1.ef35793c768p-46, l22 = -0x1.9ff0342542fc3p-91;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/asinh/asinh.c",
+    "line": 272,
+    "declaration": "const double l2h = 0x1.62e42fefa38p-1, l2l = 0x1.ef35793c7673p-45;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/asinh/asinh.c",
+    "line": 445,
+    "declaration": "const double l20 = 0x1.62e42fefa38p-2, l21 = 0x1.ef35793c768p-46, l22 = -0x1.9ff0342542fc3p-91;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/atanh/atanh.c",
+    "line": 303,
+    "declaration": "const double l2h = 0x1.62e42fefa3ap-2, l2l = -0x1.0ca86c3898dp-50;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/atanh/atanh.c",
+    "line": 441,
+    "declaration": "const double l20 = 0x1.62e42fefa3ap-2, l21 = -0x1.0ca86c3898dp-50, l22 = 0x1.f97b57a079ap-104;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/cosh/cosh.c",
+    "line": 76,
+    "declaration": "const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/cosh/cosh.c",
+    "line": 239,
+    "declaration": "const double s = 0x1.71547652b82fep+12;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/cosh/cosh.c",
+    "line": 298,
+    "declaration": "const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/exp/exp.c",
+    "line": 325,
+    "declaration": "const double s = 0x1.71547652b82fep+12;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/exp/exp.c",
+    "line": 334,
+    "declaration": "const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47,\n    l2ll = 0x1.9ff0342542fc3p-102;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/exp/exp.c",
+    "line": 389,
+    "declaration": "const double s = 0x1.71547652b82fep+12;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/exp/exp.c",
+    "line": 395,
+    "declaration": "const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/exp10/exp10.c",
+    "line": 273,
+    "declaration": "const double l0 = 0x1.34413508p-14, l1 = -0x1.f79fef311f12bp-46, l2 = -0x1.ac0b7c917826bp-101;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/exp10/exp10.c",
+    "line": 357,
+    "declaration": "const double l0 = 0x1.34413508p-14, l1 = 0x1.f79fef311f12bp-46;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/log2/log2.c",
+    "line": 176,
+    "declaration": "const double l2h = 0x1.71548p+0, l2l = -0x1.ad47a2f472159p-22;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/sinh/sinh.c",
+    "line": 86,
+    "declaration": "const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/sinh/sinh.c",
+    "line": 274,
+    "declaration": "const double s = 0x1.71547652b82fep+12;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/sinh/sinh.c",
+    "line": 333,
+    "declaration": "const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/sinpi/sinpi.c",
+    "line": 96,
+    "declaration": "const double pi0 = 0x1.92p+1, pi1 = 0x1.fb54442d1846ap-11, pi2 = -0x1.d9cceba3f91f2p-65;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/tanh/tanh.c",
+    "line": 98,
+    "declaration": "const double l2h = 0x1.62e42ffp-13, l2l = 0x1.718432a1b0e26p-47, l2ll = 0x1.9ff0342542fc3p-102;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/tanh/tanh.c",
+    "line": 267,
+    "declaration": "const double s = -0x1.71547652b82fep+13;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/tanh/tanh.c",
+    "line": 328,
+    "declaration": "const double l2h = -0x1.62e42ffp-14, l2l = -0x1.718432a1b0e26p-48;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/tanpi/tanpi.c",
+    "line": 197,
+    "declaration": "const double ph = 0x1.921fb54442d18p-69, pl = 0x1.1a62633145c07p-123;",
+    "address_taken_anywhere": []
+  },
+  {
+    "file": "src/binary64/tanpi/tanpi.c",
+    "line": 341,
+    "declaration": "const double pi0 = 0x1.921fb54442d18p+1, pi1 = 0x1.1a62633145c07p-53;",
+    "address_taken_anywhere": []
+  }
+]

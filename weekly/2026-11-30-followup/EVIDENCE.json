@@ -1,0 +1,148 @@
+{
+  "implementation_pin": "6ab02d67d783d9357799ba07d15f5e5df27ff300",
+  "workbench_start": "0ea41130c16859137e41fe2990dde887f968357e",
+  "source_sha256": {
+    "src/binary64/acos/acos.c": "ecd6173837214367f0140c038c615a4f37d27795c0cc74e16bdaa59f7df8cff1",
+    "src/binary64/acosh/acosh.c": "ca517d3b64191614bad37213dad652f09c16c2b1e5355090715f36105209befe",
+    "src/binary64/acospi/acospi.c": "0f2a7731e6c8617a44d2f0e6ea290a12f73a15fb44b315b7a6022422e9958963",
+    "src/binary64/asin/asin.c": "d9cc7c44922ac3caef5a25d0eb3d9e1e2aa94a0fea761737416d68d6f3a2a8e9",
+    "src/binary64/asinh/asinh.c": "b71735eb672262b03dbd6c5572afb6e74d8eac82b7ab8de34f4017fe18a7627f",
+    "src/binary64/asinpi/asinpi.c": "b048e44149bb89775903171ff45c199f00f0ab6fda1795473f5a1bb64a1d89be",
+    "src/binary64/atan/atan.c": "2d62a4d780f233fd0460b8e6076880fcb9d2f55280ead5799180983b6b77c863",
+    "src/binary64/atan2/atan2.sage": "b4129b77c8e3b226be8521d15ab0205272b5e99ae175eb961f862e879a8abafc",
+    "src/binary64/atanh/atanh.c": "5f0fb27971fcb545e4ce5ae05e2578f328c57d2d46ad8a1c41387f128ecaa537",
+    "src/binary64/atanpi/atanpi.c": "6926fbbcbfcef3c36a8410fe3d16d127898f580f22efbfe19471dbb78d635c28",
+    "src/binary64/cos/cos.c": "972c2d35266ffa872d7e5da26fcd2a5aa22b885a01dca8febbfaf289288e75e1",
+    "src/binary64/cosh/cosh.c": "aa9e80b3fe3fa4aa0b3b2abf11a9fe184f0170c5faa042ad80dcd4698417842b",
+    "src/binary64/cospi/cospi.c": "417b3e3803e5c0538f015b4c29920d1093b1f86ccaae51ff3ef5b45c0e4bd3ab",
+    "src/binary64/exp/exp.c": "9ab9f26c8d889e5eb77bf9c9d2b40e9de96de29b83a84999fe3a9fd152cf6ffb",
+    "src/binary64/exp10/exp10.c": "0ed86bd1e2e99c102b0245e9aafb5f3e5f1769a801d1669b001d28c63a95e2a6",
+    "src/binary64/exp2/exp2.c": "5a029396790bac2b32757e794fe12a4c310dfccdf48449168b9d67a99976bc14",
+    "src/binary64/log/log.c": "73f778e1ca7656fa473fc48e934ac5d359d4fd7d3c2d8ebcaa2edd5ff09b3eb5",
+    "src/binary64/log10/log10.c": "32eae639bee4d0f77721c7abc9322a58eb05d6303be49386961b6399fe4de066",
+    "src/binary64/log2/log2.c": "5cb205c03f9f5e8dbf7415618867c6a379d92d3942cfa89bff01e01464484434",
+    "src/binary64/pow/dint.h": "c62a9788d872c314c743a821602d6819e5c13113b70f6d4a5d0076695dc413ef",
+    "src/binary64/pow/pow.c": "3ea25becf6549d5ab4637553a586c49fe30caaca3727583cbabf6f8215cf5894",
+    "src/binary64/pow/pow.h": "8e28930b514f1f439011cb201c738c6b8940f321f03f4679362e7f6b7893fd6a",
+    "src/binary64/pow/qint.h": "32de9c10388056e2294339e3302c3695cdf4abc87ca790ad48917d9794bfb6e4",
+    "src/binary64/rsqrt/rsqrt.c": "fb51e97dc5113fa184abeb8c213c4667f930cb6154a4f3feb0e3ec7611aaab22",
+    "src/binary64/sin/sin.c": "336a684326c7ac4543fe2493938dc0c58c63f9f2a7d803610be97e1db781251c",
+    "src/binary64/sinh/sinh.c": "bafb6b0e42c69607ee36d00b5d72724c4662881e1152cdc0adc02c4bdbf3edb6",
+    "src/binary64/sinpi/sinpi.c": "4c30b2e834bcff8fd54d8a8cd229b4b8b707c769d0b1979bee8838fd367b1218",
+    "src/binary64/tan/tan.c": "c70880173e79777b781672b880d50e7664dd4363f312aae7ecff79510158e763",
+    "src/binary64/tanh/tanh.c": "e89441340424ea7d137269ce4626b9c1426c37fade09c0853c0ffcca606fb111",
+    "src/binary64/tanpi/tanpi.c": "9f556d3280621d3ebc711bfc61f207f4ccc953173c495b987eb5e06535396f48",
+    "src/generic/support/common.sage": "4b5f09ff8bcfbe9537f2b4d39410b9e588651e571fbad8f2bc5af661f592f324"
+  },
+  "configurations": [
+    "gcc-x86-64",
+    "gcc-x86-64-v3",
+    "clang-18-x86-64",
+    "clang-18-x86-64-v3"
+  ],
+  "flags": [
+    "-O2",
+    "-frounding-math",
+    "-fno-fast-math",
+    "-DCORE_MATH_SUPPORT_ERRNO"
+  ],
+  "environment": {
+    "gcc": "13.3.0",
+    "clang": "18.1.3",
+    "mpfr": "4.2.1",
+    "gmp": "6.3.0",
+    "platform": "Linux x86-64"
+  },
+  "atan2": {
+    "added_rows": 400,
+    "exact_rational_cross_check": true,
+    "restricted_census": {
+      "8": 163840,
+      "9": 720896,
+      "10": 3145728,
+      "11": 13631488
+    },
+    "census_total": 17661952,
+    "ones_hits": {
+      "8": 1,
+      "9": 3,
+      "10": 3,
+      "11": 2
+    },
+    "complete_only_for": "x=(2^(p-1)+mx)*2^-p, y=(2^(p-1)+my)*2^(-p-e); 0<=mx,my<2^(p-1), 0<=e<=p+1, p in {8,9,10,11}."
+  },
+  "pow": {
+    "supplied_pairs": 116,
+    "neighbors_and_controls_plus_supplied": 5690,
+    "base_observations_per_configuration": 22760,
+    "base_value_mismatches_per_configuration": 215,
+    "additional_transform_pairs": 36,
+    "transformed_failing_pairs": 20,
+    "transformed_mismatches_per_configuration": 80,
+    "observations_identical_across_configurations": true,
+    "target_format_oracle_disagreements": 0,
+    "full_corpus_membership": "unknown: bounded complete corpus download timed out; no partial data treated as complete",
+    "flags_errno": "recorded separately; no general flags/errno qualification"
+  },
+  "static_const": {
+    "declarations": 25,
+    "files": 11,
+    "objects_identical": 43,
+    "object_comparisons": 44,
+    "exception": "GCC baseline cosh: four instruction displacements swap two stack spill slots; no numerical corpus rerun or speedup claim."
+  },
+  "limits": [
+    "No full-format atan2 census or completeness of find_wc regeneration",
+    "No global source/proof review watermark advance",
+    "Known supplied pow failures are not new discoveries",
+    "Additional transforms not claimed novel or absent from full upstream corpus",
+    "No upstream patch, issue or PR; static const is a proposed patch only"
+  ],
+  "latest_pow_pin": "457b06407aa0299d0a563c43a87355f03021e913",
+  "latest_pow_source_sha256": {
+    "src/binary64/pow/dint.h": "c62a9788d872c314c743a821602d6819e5c13113b70f6d4a5d0076695dc413ef",
+    "src/binary64/pow/pow.c": "3ea25becf6549d5ab4637553a586c49fe30caaca3727583cbabf6f8215cf5894",
+    "src/binary64/pow/pow.h": "d2842eaa368c8a11658ea3160aaa0b2368167b7f649778eb1ad3c337ed0a2e5d",
+    "src/binary64/pow/qint.h": "32de9c10388056e2294339e3302c3695cdf4abc87ca790ad48917d9794bfb6e4"
+  },
+  "latest_pow_results": {
+    "base_value_mismatches_per_configuration": 132,
+    "transformed_mismatches_per_configuration": 80,
+    "supplied_near_underflow_rn_failures_fixed": 83,
+    "supplied_overflow_pairs_still_failing": 33,
+    "transformed_overflow_pairs_still_failing": 20,
+    "full_corpus_membership": "unknown",
+    "changed_files": "pow.h numerical change; pow.wc reorders existing contributed rows; pow.c/dint.h/qint.h unchanged."
+  },
+  "pow_sign_array": {
+    "pin": "457b06407aa0299d0a563c43a87355f03021e913",
+    "scope": "One local read-only two-element sign array outside the 25-function scalar scan; 816 before/after value/flags/errno comparisons per configuration.",
+    "configurations": [
+      {
+        "configuration": "gcc-x86-64",
+        "observations": 816,
+        "value_flags_errno_differences": 0,
+        "text_identical": false
+      },
+      {
+        "configuration": "gcc-x86-64-v3",
+        "observations": 816,
+        "value_flags_errno_differences": 0,
+        "text_identical": false
+      },
+      {
+        "configuration": "clang-18-x86-64",
+        "observations": 816,
+        "value_flags_errno_differences": 0,
+        "text_identical": true
+      },
+      {
+        "configuration": "clang-18-x86-64-v3",
+        "observations": 816,
+        "value_flags_errno_differences": 0,
+        "text_identical": true
+      }
+    ]
+  },
+  "release_harness_check": "Removed tautological diagnostic control; actual offline comparator mutations reject wrong values and wrong mode. Corrected published harness rerun in all four latest configurations; CSV bytes identical to retained observations."
+}

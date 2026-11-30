@@ -34,6 +34,14 @@ The deterministic test commands in RUNBOOK.md remain available for manually
 selected, authorized runs; no hidden scheduler or automatic mailer is installed
 by this repository.
 
+The private operator overlay must identify one sender for each authorized
+report or request-completion reply. When the owner assigns delivery to the
+existing job, do not also queue a second sender's draft. Completion requires
+verified provider delivery, not merely report publication or an internal
+handoff. Key replies by the incoming request and reviewed evidence revision;
+restarting a run does not authorize another message. Preserve stop-mail holds,
+AI identity checks and reconciliation after an ambiguous send.
+
 For an approved numerical run, retain an outer wall-clock timeout covering
 acquisition and every child, in addition to the runner's per-child limits.
 For example, an operator can wrap the selected RUNBOOK command with Linux

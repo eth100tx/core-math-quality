@@ -6,6 +6,7 @@ edition, not a claim that a scheduled weekly review already ran.
 
 | Date | Kind | Report |
 |---|---|---|
+| 2026-11-30 | Requested follow-up: atan2 ones, static const and pow boundary regressions | [Report](2026-11-30-followup/REPORT.md) |
 | 2026-11-29 | Sunday review · tangent internal regressions and exact pow references | [Report](2026-11-29/REPORT.md) |
 | 2026-11-22 | Sunday review · tangent regression, compact hypot replay and Clang asin equivalence | [Report](2026-11-22/REPORT.md) |
 | 2026-11-15 | Sunday review · contracted asin range certificate and equal-budget hypot replay | [Report](2026-11-15/REPORT.md) |

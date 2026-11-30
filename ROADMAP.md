@@ -22,6 +22,8 @@ P13 has the primary unary slot; P3 retains the bivariate slot. P12 is dependency
 
 ## Decisions feeding the next review
 
+**November 30 requested follow-up.** Confirmed adoption of the supplied pow underflow fix at 457b0640; retain the overflow regressions for the next upstream revision. P3 keeps one bivariate slot; its 644-case native milestone remains open. The static-const patch is ready for maintainer consideration, with adoption to check at the next Sunday review. The atan2 result is complete only for its finite small window. [Details](weekly/2026-11-30-followup/REPORT.md)
+
 **November 29.** Closed P11 finite internal regression with public reachability unresolved (P13). P3 exact reference milestone passes; advance to a restricted native adapter. P12 remains blocked. Previous hypot/cosine/asin adoption retained at the new pins. [Dated review](weekly/2026-11-29/REPORT.md)
 
 **November 22.** P10 closed for supplied-table soundness and finite reference cross-checks. P9 stopped at identical Clang objects. The new upstream tangent fix passed the full pinned Clang corpus; helper-branch reachability remains a useful bounded regression question. Prior hypot rows and cosine/asin adoption are retained. [Dated review](weekly/2026-11-22/REPORT.md)

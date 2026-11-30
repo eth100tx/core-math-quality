@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29",
-  "implementation_pin": "b464d7d0280f4c5091b8d2fff80b6cb03ab1d37f",
+  "updated": "2026-11-30",
+  "implementation_pin": "457b06407aa0299d0a563c43a87355f03021e913",
   "proof_pin": "caab04f50e5f248f3777b0e8ef79a02b0302ccd1",
   "weekly_budget": {
     "cpu_hours": 4,
@@ -39,8 +39,8 @@
       "title": "Exact pow(x,3/2): restricted native comparison",
       "status": "in_progress",
       "owner": "workbench agent",
-      "reason": "644 exact fixed-exponent certificates exist; no CORE-MATH pow execution has yet been performed.",
-      "next_action": "Qualify a source-bound Linux adapter for the 644 certified positive-normal cases. Run four modes with exact inputs and deliberate wrong-result/rounding-mode controls. Report values, flags and errno separately; observe flags/errno without claiming a full standards oracle.",
+      "reason": "644 exact fixed-exponent certificates exist; a separate requested boundary replay now reproduces remaining overflow failures after the latest underflow fix. The 644-case native qualification remains open.",
+      "next_action": "First reconcile the supplied and 20 transformed pow overflow cases against subsequent upstream fixes; avoid duplicating maintainer work. Then qualify the restricted native adapter against the existing 644 fixed-exponent certificates with wrong-value and wrong-mode controls. Keep flags/errno observations separate.",
       "deliverable": "Restricted native value-comparison receipt, qualification controls and separate flags/errno observations, or a precise blocker.",
       "acceptance": "Source-bound restricted native value comparisons in four modes with exact input decoding and negative controls. Report flags and errno independently, without claiming a complete standards oracle or general pow qualification. No corpus novelty or new bug claim from a correct hard case.",
       "budget": {
@@ -49,8 +49,8 @@
       },
       "stop": "Stop at the card budget or on a failed control. Keep archive replay and full-corpus angular comparison as separate milestones.",
       "dependency": "Use the completed exact reference and certificates; one bivariate slot. No general pow domain or corpus-novelty claim.",
-      "last_substantive_change": "2026-11-29",
-      "change": "644 exact certificates and direct 53-bit MPFR checks pass, including both midpoint parities; native execution is the next milestone.",
+      "last_substantive_change": "2026-11-30",
+      "change": "Requested boundary replay at 457b0640 confirms supplied underflow-fix adoption and remaining exact_pow overflow failures; no general pow qualification.",
       "next_checkpoint": "2026-12-06",
       "evidence": [
         "weekly/2026-11-01/REPORT.md",
@@ -61,7 +61,8 @@
         "weekly/2026-11-14-planning/PLANNING.md",
         "weekly/2026-11-22/REPORT.md",
         "weekly/2026-11-29/REPORT.md",
-        "candidates/pow-three-halves/README.md"
+        "candidates/pow-three-halves/README.md",
+        "weekly/2026-11-30-followup/REPORT.md"
       ]
     },
     {
