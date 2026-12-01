@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-12-01",
+  "base": "457b06407aa0299d0a563c43a87355f03021e913",
+  "pin": "4531625f19bbc37c122cb3a6d3084c00db98a70a",
+  "compare_complete": true,
+  "scalar_patch": {
+    "files": 11,
+    "declarations": 25,
+    "matching_changed_lines_by_file": {
+      "src/binary64/acosh/acosh.c": true,
+      "src/binary64/asinh/asinh.c": true,
+      "src/binary64/atanh/atanh.c": true,
+      "src/binary64/cosh/cosh.c": true,
+      "src/binary64/exp/exp.c": true,
+      "src/binary64/exp10/exp10.c": true,
+      "src/binary64/log2/log2.c": true,
+      "src/binary64/sinh/sinh.c": true,
+      "src/binary64/sinpi/sinpi.c": true,
+      "src/binary64/tanh/tanh.c": true,
+      "src/binary64/tanpi/tanpi.c": true
+    },
+    "commit": "ffe7931e1b016bbf74cb15d982e22e84b8c7acea"
+  },
+  "sign_array": {
+    "matching_added_line": true,
+    "commit": "f1bce457adefb0d67cc373f92129c7718507dd02"
+  },
+  "pow_inputs": {
+    "all20_in_added_diff": true,
+    "commit": "c8f7570f1593db658cd18adcbec0e3632ea71d45"
+  },
+  "numerical_fix": "7551946542c3b4505647fe64f5855417b50acf71 adds conversion guards; no fresh numerical replay in this daily check. Additional pow changes at4531625 also require replay.",
+  "limits": [
+    "Source adoption only; no new numerical correctness claim.",
+    "No full-review watermark advanced."
+  ],
+  "review": {
+    "model": "claude-opus-5-5",
+    "scope": "Static review of plan, wording and supplied source-diff evidence; no execution by reviewer.",
+    "disposition": "No blockers; explicit replay pin and date adopted."
+  },
+  "source_compare_url": "https://gitlab.inria.fr/api/v4/projects/core-math%2Fcore-math/repository/compare?from=457b06407aa0299d0a563c43a87355f03021e913&to=4531625f19bbc37c122cb3a6d3084c00db98a70a&straight=true"
+}

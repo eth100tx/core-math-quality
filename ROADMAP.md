@@ -22,6 +22,8 @@ P13 has the primary unary slot; P3 retains the bivariate slot. P12 is dependency
 
 ## Decisions feeding the next review
 
+**December 1 adoption.** Retire the two static-const patch pickups: both are upstream, along with all 20 pow input rows. Recheck the remaining overflow regressions against the new conversion guard and later pow changes before the 644-case native milestone; source adoption alone does not close numerical replay. [Receipt and limits](weekly/2026-12-01-adoption/README.md)
+
 **November 30 requested follow-up.** Confirmed adoption of the supplied pow underflow fix at 457b0640; retain the overflow regressions for the next upstream revision. P3 keeps one bivariate slot; its 644-case native milestone remains open. The static-const patch is ready for maintainer consideration, with adoption to check at the next Sunday review. The atan2 result is complete only for its finite small window. [Details](weekly/2026-11-30-followup/REPORT.md)
 
 **November 29.** Closed P11 finite internal regression with public reachability unresolved (P13). P3 exact reference milestone passes; advance to a restricted native adapter. P12 remains blocked. Previous hypot/cosine/asin adoption retained at the new pins. [Dated review](weekly/2026-11-29/REPORT.md)
