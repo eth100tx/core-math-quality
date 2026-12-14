@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30",
-  "implementation_pin": "457b06407aa0299d0a563c43a87355f03021e913",
-  "proof_pin": "caab04f50e5f248f3777b0e8ef79a02b0302ccd1",
+  "updated": "2026-12-13",
+  "implementation_pin": "e47f6991d5504025b5f533109c4bf0d82a02e905",
+  "proof_pin": "741cbd48ca4377d47fc7d5a8efbdd10950d91225",
   "weekly_budget": {
     "cpu_hours": 4,
     "wall_minutes": 120
@@ -12,81 +12,73 @@
     {
       "id": "P13",
       "rank": 1,
-      "title": "Tangent internal-to-public reachability",
+      "title": "Tangent fast reduction bound",
+      "status": "tested",
+      "owner": "workbench agent",
+      "reason": "Exact modular counts exclude c1=0. The pre-conversion error can exceed one low unit.",
+      "next_action": "Check for upstream adoption or a superseding argument before changing the comment again.",
+      "deliverable": "Apply-ready comment correction and exact witness.",
+      "acceptance": "Recheck the modular counts if the table, caller or domain changes.",
+      "budget": {
+        "cpu_hours": 1,
+        "wall_minutes": 30
+      },
+      "stop": "Stop at the card budget, a failed control, missing prerequisites or superseding work.",
+      "dependency": "Source adoption check only.",
+      "last_substantive_change": "2026-12-13",
+      "change": "Closed caller reachability for the two fixtures and supplied a tighter justification.",
+      "next_checkpoint": "2026-12-20",
+      "evidence": [
+        "weekly/2026-12-13/REPORT.md",
+        "weekly/2026-12-13/tan-comments.patch"
+      ]
+    },
+    {
+      "id": "P14",
+      "rank": 2,
+      "title": "Pow underflow flag preservation",
       "status": "planned",
       "owner": "workbench agent",
-      "reason": "The finite set_dd regression is tested; its minimal internal tuples are not established as reachable public tan inputs.",
-      "next_action": "Inspect the exact reduction caller mapping, first the c1=0 and shift-boundary branch classes and then the minimal tuples. Independently establish any reduction-distance bound used. Only after defining a finite candidate set, attempt a bounded public-input search; lack of hits is not unreachability.",
-      "deliverable": "Source-bound reachability argument or public input with exact traced tuple; explicit unresolved limit if neither closes.",
-      "acceptance": "Replay any public witness against an uninstrumented pinned build in four modes. Separate instrumented path evidence from value correctness. Lack of hits is not proof.",
+      "reason": "The new pow revision clears some underflow flags. Value checks alone cannot establish preservation.",
+      "next_action": "Use a small subset of the published boundary inputs with flags clear and preset, in four modes.",
+      "deliverable": "Separate preserved flags, newly raised exceptions and errno observations.",
+      "acceptance": "Verify preset flags survive with a negative control. Classify new underflow only under an explicit tininess policy.",
       "budget": {
         "cpu_hours": 1,
         "wall_minutes": 30
       },
-      "stop": "Stop at the card budget, missing prerequisite, failed control or superseding upstream work.",
-      "dependency": "One unary slot; pinned source and no overlapping maintainer regression. Do not duplicate the ongoing tangent proof.",
-      "last_substantive_change": "2026-11-29",
-      "change": "P11 delivered internal fixtures and defect controls; P13 addresses the remaining public-input connection.",
-      "next_checkpoint": "2026-12-06",
+      "stop": "Stop at the card budget, a failed control, missing prerequisites or superseding work.",
+      "dependency": "One bivariate slot.",
+      "last_substantive_change": "2026-12-13",
+      "change": "P3 passed the restricted native comparison. Flag semantics remain open.",
+      "next_checkpoint": "2026-12-20",
       "evidence": [
-        "weekly/2026-11-29/REPORT.md",
-        "candidates/tan-set-dd-regression/README.md"
+        "weekly/2026-12-13/REPORT.md",
+        "weekly/2026-12-13/pow.json"
       ]
     },
     {
-      "id": "P3",
-      "rank": 2,
-      "title": "Exact pow(x,3/2): restricted native comparison",
-      "status": "in_progress",
-      "owner": "workbench agent",
-      "reason": "644 exact fixed-exponent certificates exist; a separate requested boundary replay now reproduces remaining overflow failures after the latest underflow fix. The 644-case native qualification remains open.",
-      "next_action": "First reconcile the supplied and 20 transformed pow overflow cases against subsequent upstream fixes; avoid duplicating maintainer work. Then qualify the restricted native adapter against the existing 644 fixed-exponent certificates with wrong-value and wrong-mode controls. Keep flags/errno observations separate.",
-      "deliverable": "Restricted native value-comparison receipt, qualification controls and separate flags/errno observations, or a precise blocker.",
-      "acceptance": "Source-bound restricted native value comparisons in four modes with exact input decoding and negative controls. Report flags and errno independently, without claiming a complete standards oracle or general pow qualification. No corpus novelty or new bug claim from a correct hard case.",
-      "budget": {
-        "cpu_hours": 1,
-        "wall_minutes": 30
-      },
-      "stop": "Stop at the card budget or on a failed control. Keep archive replay and full-corpus angular comparison as separate milestones.",
-      "dependency": "Use the completed exact reference and certificates; one bivariate slot. No general pow domain or corpus-novelty claim.",
-      "last_substantive_change": "2026-11-30",
-      "change": "Requested boundary replay at 457b0640 confirms supplied underflow-fix adoption and remaining exact_pow overflow failures; no general pow qualification.",
-      "next_checkpoint": "2026-12-06",
-      "evidence": [
-        "weekly/2026-11-01/REPORT.md",
-        "candidates/hypot-midpoint-plus-one/README.md",
-        "docs/HYPOT-QUALIFICATION.md",
-        "weekly/2026-11-08/REPORT.md",
-        "weekly/2026-11-09/REPORT.md",
-        "weekly/2026-11-14-planning/PLANNING.md",
-        "weekly/2026-11-22/REPORT.md",
-        "weekly/2026-11-29/REPORT.md",
-        "candidates/pow-three-halves/README.md",
-        "weekly/2026-11-30-followup/REPORT.md"
-      ]
-    },
-    {
-      "id": "P12",
+      "id": "P15",
       "rank": 3,
-      "title": "Recover hypot completeness dependencies",
-      "status": "blocked",
+      "title": "Shared checker exception switches",
+      "status": "planned",
       "owner": "workbench agent",
-      "reason": "The compact table passes independent row replay but omits its census generator and native raw evidence.",
-      "next_action": "Locate the original adjacent-family census generator, raw residual/exclusion evidence and native replay harness/receipt. If unavailable, specify a separately bounded reconstruction design before execution.",
-      "deliverable": "Dependency map and recoverable inputs for a future completeness regeneration.",
-      "acceptance": "Authenticate recovered bytes and distinguish table soundness, enumerated population and completeness theorem. No unchanged open-ended search.",
+      "reason": "Recent checker changes can suppress exception comparisons by build option.",
+      "next_action": "Trace default and explicitly disabled checks in the binary64 unary checker. Inject a known flag difference for each selected option.",
+      "deliverable": "Small option matrix and reproducible controls.",
+      "acceptance": "Show that default builds detect each injected error and selected overrides disable only the intended comparisons.",
       "budget": {
         "cpu_hours": 1,
         "wall_minutes": 30
       },
-      "stop": "Stop at the card budget, missing prerequisite, failed control or superseding upstream work.",
-      "dependency": "Missing original artifacts; P3 has the next bivariate slot. No numerical dispatch under this blocked card.",
-      "last_substantive_change": "2026-11-22",
-      "change": "The compact table passes independent row replay but omits its census generator and native raw evidence.",
-      "next_checkpoint": "2026-12-06",
+      "stop": "Stop at the card budget, a failed control, missing prerequisites or superseding work.",
+      "dependency": "One primary test infrastructure slot.",
+      "last_substantive_change": "2026-12-13",
+      "change": "New guards in shared upstream test code warrant a focused check.",
+      "next_checkpoint": "2026-12-20",
       "evidence": [
-        "weekly/2026-11-22/REPORT.md",
-        "weekly/2026-11-22/SOURCE-REVIEW.json"
+        "weekly/2026-12-13/REPORT.md",
+        "weekly/2026-12-13/INVENTORY.json"
       ]
     }
   ]

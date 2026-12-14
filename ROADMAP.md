@@ -2,25 +2,27 @@
 
 Each Sunday we ask which small changes would help a maintainer next week, and which longer-term gap those changes would close. The [ranked queue](config/improvements.json) owns priority and budgets. The [candidate index](candidates/README.md) links available patches and adoption evidence. This page tracks the outcomes beyond any one patch.
 
-## Proposals for December 6
+## Proposals for December 20
 
 | Next pickup | Status, artifact and next action |
 |---|---|
-| 1 · Tangent helper regressions | **Tested artifact:** [harness and two minimal internal fixtures](candidates/tan-set-dd-regression/README.md). P11 closes its finite regression deliverable. P13 next inspects caller reachability before any bounded public-input search; no public witness is claimed. |
-| 2 · Exact pow(x, 3/2) | **Tested reference:** [644 certificates and independent checker](candidates/pow-three-halves/README.md). P3 advances to a restricted native comparison with four modes and separate flags/errno observations; the reference alone is not native qualification. |
-| 3 · Hypot completeness | **Blocked:** P12 still needs the original census generator and raw exclusions/native receipts. No repeated search or request this week. Supplied-row verification remains available; completeness remains open. |
+| 1 · Tangent | [Comment patch](weekly/2026-12-13/tan-comments.patch) ready for review. Check for upstream adoption before revisiting. |
+| 2 · Pow | [Native replay](weekly/2026-12-13/pow.json) passed the value checks. Test preservation of preset underflow flags at the normal boundary. |
+| 3 · Shared tests | [Changed paths](weekly/2026-12-13/INVENTORY.json) include new exception-check guards. Verify the selected switches with injected errors. |
 
-P13 has the primary unary slot; P3 retains the bivariate slot. P12 is dependency-blocked. [November 29 results](weekly/2026-11-29/REPORT.md)
+P15 takes the primary test slot and P14 the bivariate slot. P12 stays blocked on the original hypot census generator and raw exclusions. [December 13 evidence](weekly/2026-12-13/REPORT.md)
 
 ## Longer-term outcomes
 
 | Outcome | Verified starting point | Next milestone and decision |
 |---|---|---|
 | Preserve valuable regressions as special tests get cheaper | Both sets of hypot midpoint inputs, 32 ordered rows in total, entered the upstream corpus. [Membership check](weekly/2026-11-09/REPORT.md) | P7 found identical sampled serial streams at equal budgets. The tgamma tiny-branch input and its two neighbors already occur in the corpus. Retire both proposed additions. |
-| Know which proof assumptions hold in the shipped code | The strict asin caller bounds are closed at their pinned source. Upstream incorporated revised comments. Three near-one log evaluation graphs have scoped evidence. [Asin adoption](candidates/README.md) · [Log certificate](weekly/2026-11-08/LOG.md) | P8 binds the contracted GCC 13.3 v3 graph. P9 found identical Clang fast/off objects; no further range-transfer claim. P11 delivered tested internal fixtures; P13 now asks whether the exact caller can produce them. For cosine, distinguish adoption of the sign correction from independent reproduction of the exceptional-input census. Reopen the latter when a replayable enumeration with its input bounds and exclusions becomes available. |
-| Make hard bivariate cases independently reproducible | A restricted Linux hypot adapter has passed qualification. All ten files listed in the October transfer manifest now match their original SHA-256 digests. [Qualification and controls](docs/HYPOT-QUALIFICATION.md) · [Archive replay milestones](IMPROVEMENTS.md#bivariate-expansion-and-team-use) | P10 independently checked all 160 supplied rows and published a self-contained reference replay. P12 records the missing original census/native dependencies. Regenerating the completeness census is a separate milestone. Then refresh angular and pow corpus membership at a selected pin. Compare angular stage hits with the full same-build corpus before claiming an addition. P3 now has 644 certified fixed-exponent reference inputs, including exact ties. Its next milestone is restricted native comparison, distinct from the earlier exponent sweep. |
+| Know which proof assumptions hold in the shipped code | The strict asin caller bounds are closed at their pinned source. Upstream incorporated revised comments. Three near-one log evaluation graphs have scoped evidence. [Asin adoption](candidates/README.md) · [Log certificate](weekly/2026-11-08/LOG.md) | P8 binds the contracted GCC 13.3 v3 graph. P9 found identical Clang fast/off objects; no further range-transfer claim. P11 delivered tested internal fixtures; P13 excludes both fixtures at the December 13 pin. Recheck if the table or caller changes. For cosine, distinguish adoption of the sign correction from independent reproduction of the exceptional-input census. Reopen the latter when a replayable enumeration with its input bounds and exclusions becomes available. |
+| Make hard bivariate cases independently reproducible | A restricted Linux hypot adapter has passed qualification. All ten files listed in the October transfer manifest now match their original SHA-256 digests. [Qualification and controls](docs/HYPOT-QUALIFICATION.md) · [Archive replay milestones](IMPROVEMENTS.md#bivariate-expansion-and-team-use) | P10 independently checked all 160 supplied rows and published a self-contained reference replay. P12 records the missing original census/native dependencies. Regenerating the completeness census is a separate milestone. Then refresh angular and pow corpus membership at a selected pin. Compare angular stage hits with the full same-build corpus before claiming an addition. P3 now has 644 certified fixed-exponent reference inputs, including exact ties. Restricted native value checks passed on December 13. Flag preservation is next. |
 
 ## Decisions feeding the next review
+
+**December 13.** Retire the previous overflow finding on the tested inputs. Keep tangent helper fixtures as internal tests. [Bounds and limits](weekly/2026-12-13/REPORT.md)
 
 **December 1 adoption.** Retire the two static-const patch pickups: both are upstream, along with all 20 pow input rows. Recheck the remaining overflow regressions against the new conversion guard and later pow changes before the 644-case native milestone; source adoption alone does not close numerical replay. [Receipt and limits](weekly/2026-12-01-adoption/README.md)
 

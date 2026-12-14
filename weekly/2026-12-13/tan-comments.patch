@@ -1,0 +1,64 @@
+--- a/src/binary64/tan/tan.c
++++ b/src/binary64/tan/tan.c
+@@ -1800,15 +1800,8 @@
+           /* Up to here, we multiplied exactly m by T[0] and T[1] and
+              took into account the upper part of m*T[2]:
+              c[2]*2^128+c[1]*2^64+c[0] = m*(T[1]+2^64*T[0])+floor(m*T[2]/2^64)
+-             |c[2]*2^128+c[1]*2^64+c[0]-m/(2pi)*2^128|
+-                < frac(m*T[2]/2^64) + (T[3]+1)/2^128
+-                < (2^64-1)/2^64 + (2^64-1)/2^128 < 1
+-             thus:
+-             | (c[2]*2^128+c[1]*2^64+c[0])*2^(e-1203) - x/(2pi) | < 2^(e-1203)
+-             | c[2]*2^(e-1075)+c[1]*2^(e-1139)+c[0]*2^(e-1203) - x/(2pi) |
+-               < 2^(e-1203)
+-             The low 1075-e bits of c[2] contribute to frac(x/(2pi)),
+-             and the ignored part is bounded by 1 with respect to c[0]. */
++             The discarded part in units of c[0] is less than
++             frac(m*T[2]/2^64) + m*(T[3]+1)/2^128 < 1 + 2^-11. */
+           e = 1075 - e; // 1 <= e <= 50
+           // e is the number of low bits of c[2] contributing to frac(x/(2pi))
+         }
+@@ -1837,33 +1830,30 @@
+           u = (u128) m * (u128) T[i];
+           c[2] += u;
+           e = 1139 + (i<<6) - e; // 1 <= e <= 64
+-          /* Like in the previous case, the ignored part due to the
+-             ignored low part of m*T[i+3], and to the further terms
+-             m*T[i+4], ..., is at most 1 relative to c[0]. */
+         }
+-      // e is the number of bits of c[2] to ignore
++      // Keep the low e bits of c[2] and discard the low e bits of c[0].
+       if (e == 64)
+         {
+-          /* we ignore all bits of c[0]: the ignored part with respect to
+-             the new value of c[0] is (2^64-1)/2^64 + 1/2^64 < 1 */
+           c[0] = c[1];
+           c[1] = c[2];
+         }
+       else
+         {
+-          /* we ignore the low bits of c[0]: the ignored part with respect to
+-             the new value of c[0] is (2^64-1)/2^64 + 1/2^64 < 1 */
+           c[0] = (c[1] << (64 - e)) | c[0] >> e;
+           c[1] = (c[2] << (64 - e)) | c[1] >> e;
+         }
+-      /* In all cases the ignored contribution from low(x*T[2]) and
+-         x*(T[i+3] + T[i+4] + ...) is less than 1 with respect to c[0],
+-         thus since we consider (c[1]*2^64+c[0])/2^128, it is < 2^-128. */
++      /* Before the shift the dropped low product contributes < 1 unit
++         and the remaining table tail contributes < m/2^64 < 2^-11.
++         After the shift the total discarded amount in new low units is
++         < (2^e - 1 + 1 + 2^-11)/2^e <= 1 + 2^-12.
++         To use ordinary distance we also need no wrap at 1: the retained
++         fraction is at most 1 - 2^-64 (checked by exact modular counts
++         for the current table and input range). */
+       set_dd (h, l, c[1], c[0]);
+       /* set_dd() ensures |h| < 1 and |l| < ulp(h) <= 2^-53,
+          with truncation error < 2^-106, thus the absolute error is
+-         bounded by 2^-106 + 2^-128 < 2^-105.999:
+-         |h + l - fracx/(2pi)| < 2^-105.999. */
++         bounded by 2^-106 + (1+2^-12)*2^-128 < 2^-105.999:
++         |h + l - frac(x/(2pi))| < 2^-105.999. */
+     }
+ 
+   /* In case x < 2pi we have:

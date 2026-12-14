@@ -1,0 +1,9 @@
+{
+  "implementation/src/binary64/pow/dint.h": "c62a9788d872c314c743a821602d6819e5c13113b70f6d4a5d0076695dc413ef",
+  "implementation/src/binary64/pow/pow.c": "d0f6e8888bbc65b5a1eeb2906932407c4404bc0702e3102e8cc140f76e1eeb10",
+  "implementation/src/binary64/pow/pow.h": "d3f35685312f695089827353600ae632c5496b237ea65bd6bc0633e34c5348b2",
+  "implementation/src/binary64/pow/qint.h": "32de9c10388056e2294339e3302c3695cdf4abc87ca790ad48917d9794bfb6e4",
+  "implementation/src/binary64/tan/tan.c": "cde1808297906f0fcb5845c2a12bcfef3f7356bc1267da32589e9586190d39cf",
+  "proof/sin/sin.tex": "1f699dfaa2a74cd9d7cf05ab5bcaf9d0d5c47e375d3be9f614d486920934fb35",
+  "proof/tan/tan.tex": "0dcd92af2713d5ab61f8028391b8cf2bfdd6e8516f9c1b7a0ed117c8f222abf8"
+}

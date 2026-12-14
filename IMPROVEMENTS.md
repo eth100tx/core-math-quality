@@ -38,11 +38,11 @@ P2 closed for the strict operation graph on November 9. [Range proof, two-line c
 
 | Next pickup | Status, artifact and next action |
 |---|---|
-| 1 · Tangent helper regressions | **Tested artifact:** [harness and two minimal internal fixtures](candidates/tan-set-dd-regression/README.md). P11 closes its finite regression deliverable. P13 next inspects caller reachability before any bounded public-input search; no public witness is claimed. |
-| 2 · Exact pow(x, 3/2) | **Tested reference:** [644 certificates and independent checker](candidates/pow-three-halves/README.md). P3 advances to a restricted native comparison with four modes and separate flags/errno observations; the reference alone is not native qualification. |
-| 3 · Hypot completeness | **Blocked:** P12 still needs the original census generator and raw exclusions/native receipts. No repeated search or request this week. Supplied-row verification remains available; completeness remains open. |
+| 1 · Tangent | [Comment patch](weekly/2026-12-13/tan-comments.patch) ready for review. Check for upstream adoption before revisiting. |
+| 2 · Pow | [Native replay](weekly/2026-12-13/pow.json) passed the value checks. Test preservation of preset underflow flags at the normal boundary. |
+| 3 · Shared tests | [Changed paths](weekly/2026-12-13/INVENTORY.json) include new exception-check guards. Verify the selected switches with injected errors. |
 
-P13 has the primary unary slot; P3 retains the bivariate slot. P12 is dependency-blocked. [November 29 results](weekly/2026-11-29/REPORT.md)
+P15 takes the primary test slot and P14 the bivariate slot. P12 stays blocked on the original hypot census generator and raw exclusions. [December 13 evidence](weekly/2026-12-13/REPORT.md)
 
 The [machine-readable queue](config/improvements.json) owns status, next action,
 budget and checkpoint. These are three real proposals, **not a quota of three

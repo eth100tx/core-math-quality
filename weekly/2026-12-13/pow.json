@@ -1,0 +1,190 @@
+{
+  "clang-18-x86-64": {
+    "-b": {
+      "differences": {
+        "RD": 644,
+        "RN": 644,
+        "RU": 644,
+        "RZ": 644
+      },
+      "observations": 2576,
+      "sha256": "c996bab766986a7c041f2df803ea1ab54e91f53021d4aafe74d78cd0c1fc48e6"
+    },
+    "-r": {
+      "differences": {
+        "RD": 509,
+        "RU": 28,
+        "RZ": 509
+      },
+      "observations": 2576,
+      "sha256": "b699f6b1ea8a4fe53fd71b13602cf89c2682f87ca0eaa9806c9bddd0730f30fa"
+    },
+    "native": {
+      "differences": {},
+      "errno": {
+        "cert/0": 2576,
+        "control/0": 12,
+        "control/34": 12,
+        "derived/34": 144,
+        "neighbor/34": 22272,
+        "supplied/34": 464
+      },
+      "flag_masks": {
+        "cert/0x0": 428,
+        "cert/0x20": 2148,
+        "control/0x0": 8,
+        "control/0x20": 4,
+        "control/0x28": 4,
+        "control/0x30": 8,
+        "derived/0x28": 144,
+        "neighbor/0x28": 6336,
+        "neighbor/0x30": 15936,
+        "supplied/0x28": 132,
+        "supplied/0x30": 332
+      },
+      "observations": 25480,
+      "sha256": "9e10f3259726fe01c3732aac280ab560b3f6c7db4c678ad70ad539b590e04c20"
+    }
+  },
+  "clang-18-x86-64-v3": {
+    "-b": {
+      "differences": {
+        "RD": 644,
+        "RN": 644,
+        "RU": 644,
+        "RZ": 644
+      },
+      "observations": 2576,
+      "sha256": "c996bab766986a7c041f2df803ea1ab54e91f53021d4aafe74d78cd0c1fc48e6"
+    },
+    "-r": {
+      "differences": {
+        "RD": 509,
+        "RU": 28,
+        "RZ": 509
+      },
+      "observations": 2576,
+      "sha256": "b699f6b1ea8a4fe53fd71b13602cf89c2682f87ca0eaa9806c9bddd0730f30fa"
+    },
+    "native": {
+      "differences": {},
+      "errno": {
+        "cert/0": 2576,
+        "control/0": 12,
+        "control/34": 12,
+        "derived/34": 144,
+        "neighbor/34": 22272,
+        "supplied/34": 464
+      },
+      "flag_masks": {
+        "cert/0x0": 428,
+        "cert/0x20": 2148,
+        "control/0x0": 8,
+        "control/0x20": 4,
+        "control/0x28": 4,
+        "control/0x30": 8,
+        "derived/0x28": 144,
+        "neighbor/0x28": 6336,
+        "neighbor/0x30": 15936,
+        "supplied/0x28": 132,
+        "supplied/0x30": 332
+      },
+      "observations": 25480,
+      "sha256": "9e10f3259726fe01c3732aac280ab560b3f6c7db4c678ad70ad539b590e04c20"
+    }
+  },
+  "gcc-x86-64": {
+    "-b": {
+      "differences": {
+        "RD": 644,
+        "RN": 644,
+        "RU": 644,
+        "RZ": 644
+      },
+      "observations": 2576,
+      "sha256": "c996bab766986a7c041f2df803ea1ab54e91f53021d4aafe74d78cd0c1fc48e6"
+    },
+    "-r": {
+      "differences": {
+        "RD": 509,
+        "RU": 28,
+        "RZ": 509
+      },
+      "observations": 2576,
+      "sha256": "b699f6b1ea8a4fe53fd71b13602cf89c2682f87ca0eaa9806c9bddd0730f30fa"
+    },
+    "native": {
+      "differences": {},
+      "errno": {
+        "cert/0": 2576,
+        "control/0": 12,
+        "control/34": 12,
+        "derived/34": 144,
+        "neighbor/34": 22272,
+        "supplied/34": 464
+      },
+      "flag_masks": {
+        "cert/0x0": 428,
+        "cert/0x20": 2148,
+        "control/0x0": 8,
+        "control/0x20": 4,
+        "control/0x28": 4,
+        "control/0x30": 8,
+        "derived/0x28": 144,
+        "neighbor/0x28": 6336,
+        "neighbor/0x30": 15936,
+        "supplied/0x28": 132,
+        "supplied/0x30": 332
+      },
+      "observations": 25480,
+      "sha256": "9e10f3259726fe01c3732aac280ab560b3f6c7db4c678ad70ad539b590e04c20"
+    }
+  },
+  "gcc-x86-64-v3": {
+    "-b": {
+      "differences": {
+        "RD": 644,
+        "RN": 644,
+        "RU": 644,
+        "RZ": 644
+      },
+      "observations": 2576,
+      "sha256": "c996bab766986a7c041f2df803ea1ab54e91f53021d4aafe74d78cd0c1fc48e6"
+    },
+    "-r": {
+      "differences": {
+        "RD": 509,
+        "RU": 28,
+        "RZ": 509
+      },
+      "observations": 2576,
+      "sha256": "b699f6b1ea8a4fe53fd71b13602cf89c2682f87ca0eaa9806c9bddd0730f30fa"
+    },
+    "native": {
+      "differences": {},
+      "errno": {
+        "cert/0": 2576,
+        "control/0": 12,
+        "control/34": 12,
+        "derived/34": 144,
+        "neighbor/34": 22272,
+        "supplied/34": 464
+      },
+      "flag_masks": {
+        "cert/0x0": 428,
+        "cert/0x20": 2148,
+        "control/0x0": 8,
+        "control/0x20": 4,
+        "control/0x28": 4,
+        "control/0x30": 8,
+        "derived/0x28": 144,
+        "neighbor/0x28": 6336,
+        "neighbor/0x30": 15936,
+        "supplied/0x28": 132,
+        "supplied/0x30": 332
+      },
+      "observations": 25480,
+      "sha256": "9e10f3259726fe01c3732aac280ab560b3f6c7db4c678ad70ad539b590e04c20"
+    }
+  }
+}

@@ -1,6 +1,8 @@
 # Current status
 
-**December 1 adoption.** Both static-const patches and all 20 contributed pow inputs are upstream. Fresh numerical replay of the revised pow remains pending for December 6. [Source verification and limits](weekly/2026-12-01-adoption/README.md).
+**December 13.** All 53 prior pow overflow cases now pass in the tested builds. The large tangent reducer cannot reach either zero-high-word fixture at this pin. A [comment correction and verified example](weekly/2026-12-13/REPORT.md) preserve the final reduction budget.
+
+**December 1 adoption.** Both static-const patches and all 20 contributed pow inputs are upstream. The December 13 report completes the focused replay. [Source verification and limits](weekly/2026-12-01-adoption/README.md).
 
 **November 30 requested follow-up.** The new pow underflow fix passes the supplied cases; overflow failures remain with 20 additional exact transforms. Two binary16 atan2 one-run witnesses and a 25-declaration static-const patch are available. [Evidence and limits](weekly/2026-11-30-followup/REPORT.md).
 
