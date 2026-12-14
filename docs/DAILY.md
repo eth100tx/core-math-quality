@@ -79,3 +79,9 @@ and cadence rules; no actionable change means no routine mail or notification.
 ## Closing each question and action
 
 For each incoming message, record every question and requested action, including requests phrased as statements. Reconcile later messages in the thread first. Answer each question and complete every feasible authorized action within the request CPU and wall limits recorded before dispatch under “Accounting and bounds” above. Send a reviewed reply that says what was completed, links the evidence, and identifies the specific dependency for anything still open. Verify the Sent copy before marking delivery complete. A shared closeout names the items from each related thread and goes only to the authorized recipient. If threads have different authorized audiences, preserve each audience and its scope. Use Sent history to avoid repeating an answer. Reserve unsolicited improvement proposals for the weekly review unless they directly affect the request.
+
+## Monitor the public list
+
+Read all new [CORE-MATH threads](https://sympa.inria.fr/sympa/arc/core-math/), including follow-ups to older topics. Page across month boundaries with a 48-hour overlap. Keep private message IDs or stable permalinks and a separate last complete interval. Record inaccessible pages as gaps and retry them. A partial inbox or a commit reference cannot establish complete coverage.
+
+Reconcile corrections, duplicate reports, corpus additions and actual fixes separately. Record the source revision, remaining uncertainty and one useful next action. Escalate urgent evidence privately. Queue other checks for Sunday within existing limits. This does not authorize subscription, posting, new recipients or automatic investigations for every author.

@@ -34,3 +34,5 @@ science runner throughout; preserve the scan's separate budget and record an
 actual missed scan if necessary rather than overlapping jobs or inventing results.
 
 Use the question-by-question and action-by-action closeout in docs/DAILY.md. Treat a requested action as requiring completion feedback even when the message contains no question mark.
+
+Follow the public-list section of docs/DAILY.md on every activation. Keep gaps separate from direct correspondence. Check every topic and its replies, including corrections to previously triaged reports.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
-  "implementation_pin": "e47f6991d5504025b5f533109c4bf0d82a02e905",
+  "updated": "2026-12-14",
+  "implementation_pin": "6d3ab8f935f2c4724b93ea812583b12889b1dbb6",
   "proof_pin": "741cbd48ca4377d47fc7d5a8efbdd10950d91225",
   "weekly_budget": {
     "cpu_hours": 4,
@@ -10,74 +10,74 @@
   "execution_policy": "One primary review task and at most one bivariate task, serially under existing locks. Remaining budget is reserve, not permission for automatic expansion.",
   "priorities": [
     {
-      "id": "P13",
+      "id": "P16",
       "rank": 1,
-      "title": "Tangent fast reduction bound",
+      "title": "Compoundf directed rounding exits",
       "status": "tested",
       "owner": "workbench agent",
-      "reason": "Exact modular counts exclude c1=0. The pre-conversion error can exceed one low unit.",
-      "next_action": "Check for upstream adoption or a superseding argument before changing the comment again.",
-      "deliverable": "Apply-ready comment correction and exact witness.",
-      "acceptance": "Recheck the modular counts if the table, caller or domain changes.",
+      "reason": "Four new corpus rows still exit. A restricted family has 70 more failing pairs outside the pinned file.",
+      "next_action": "Check for a broader upstream fix before replaying the 114 pairs on changed code.",
+      "deliverable": "One guarded candidate, exact rows and isolated replay.",
+      "acceptance": "No process exits and agreement with the independent value and exception checks for the family.",
       "budget": {
         "cpu_hours": 1,
-        "wall_minutes": 30
+        "wall_minutes": 25
       },
       "stop": "Stop at the card budget, a failed control, missing prerequisites or superseding work.",
-      "dependency": "Source adoption check only.",
-      "last_substantive_change": "2026-12-13",
-      "change": "Closed caller reachability for the two fixtures and supplied a tighter justification.",
+      "dependency": "One bivariate slot. Only refresh if source changes.",
+      "last_substantive_change": "2026-12-14",
+      "change": "Isolated the directed exits and tested a restricted repair.",
       "next_checkpoint": "2026-12-20",
       "evidence": [
-        "weekly/2026-12-13/REPORT.md",
-        "weekly/2026-12-13/tan-comments.patch"
+        "candidates/compoundf-directed/README.md",
+        "candidates/compoundf-directed/compound.patch"
       ]
     },
     {
-      "id": "P14",
+      "id": "P17",
       "rank": 2,
-      "title": "Pow underflow flag preservation",
-      "status": "planned",
+      "title": "Binary16 NaN handling",
+      "status": "tested",
       "owner": "workbench agent",
-      "reason": "The new pow revision clears some underflow flags. Value checks alone cannot establish preservation.",
-      "next_action": "Use a small subset of the published boundary inputs with flags clear and preset, in four modes.",
-      "deliverable": "Separate preserved flags, newly raised exceptions and errno observations.",
-      "acceptance": "Verify preset flags survive with a negative control. Classify new underflow only under an explicit tininess policy.",
+      "reason": "A quiet NaN can raise invalid and a signaling NaN can miss it. Errno writes are separate.",
+      "next_action": "Check adoption and preserve both signs and errno settings as regression controls for P15.",
+      "deliverable": "Three-function candidate and before/after counters.",
+      "acceptance": "All NaN class and invalid checks pass with unchanged finite behavior on the tested matrix.",
       "budget": {
         "cpu_hours": 1,
-        "wall_minutes": 30
+        "wall_minutes": 10
       },
       "stop": "Stop at the card budget, a failed control, missing prerequisites or superseding work.",
-      "dependency": "One bivariate slot.",
-      "last_substantive_change": "2026-12-13",
-      "change": "P3 passed the restricted native comparison. Flag semantics remain open.",
+      "dependency": "Source reconciliation only. Share the primary checker task with P15.",
+      "last_substantive_change": "2026-12-14",
+      "change": "Tested all binary16 encodings on three functions and eight builds.",
       "next_checkpoint": "2026-12-20",
       "evidence": [
-        "weekly/2026-12-13/REPORT.md",
-        "weekly/2026-12-13/pow.json"
+        "candidates/binary16-nonfinite/README.md",
+        "candidates/binary16-nonfinite/nonfinite.patch"
       ]
     },
     {
       "id": "P15",
       "rank": 3,
-      "title": "Shared checker exception switches",
+      "title": "Binary16 invalid exception regression",
       "status": "planned",
       "owner": "workbench agent",
-      "reason": "Recent checker changes can suppress exception comparisons by build option.",
-      "next_action": "Trace default and explicitly disabled checks in the binary64 unary checker. Inject a known flag difference for each selected option.",
-      "deliverable": "Small option matrix and reproducible controls.",
-      "acceptance": "Show that default builds detect each injected error and selected overrides disable only the intended comparisons.",
+      "reason": "The pinned unary checker tests quieting without an explicit FE_INVALID comparison.",
+      "next_action": "Test a narrow invalid assertion on the three scoped functions. Retain the binary64 switch matrix for a subsequent slot.",
+      "deliverable": "One opt-in checker change with two negative controls.",
+      "acceptance": "Detect missing invalid on signaling inputs and spurious invalid on quiet inputs, across signs and errno builds.",
       "budget": {
         "cpu_hours": 1,
-        "wall_minutes": 30
+        "wall_minutes": 25
       },
       "stop": "Stop at the card budget, a failed control, missing prerequisites or superseding work.",
       "dependency": "One primary test infrastructure slot.",
-      "last_substantive_change": "2026-12-13",
-      "change": "New guards in shared upstream test code warrant a focused check.",
+      "last_substantive_change": "2026-12-14",
+      "change": "Prioritize demonstrated NaN gaps ahead of general option checks.",
       "next_checkpoint": "2026-12-20",
       "evidence": [
-        "weekly/2026-12-13/REPORT.md",
+        "candidates/binary16-nonfinite/README.md",
         "weekly/2026-12-13/INVENTORY.json"
       ]
     }

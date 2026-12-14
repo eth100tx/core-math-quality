@@ -2,7 +2,9 @@
 
 | Candidate | Type | State |
 |---|---|---|
-| [Tangent reduction bound](../weekly/2026-12-13/tan-comments.patch) | Comment patch | [Exact counterexample and revised bound](../weekly/2026-12-13/REPORT.md). Proposed. |
+| [Compoundf directed modes](compoundf-directed/README.md) | Tested patch and 70 additional pairs | Restricted family, pending adoption check. |
+| [Binary16 nonfinite inputs](binary16-nonfinite/README.md) | Tested patch | Three functions, pending adoption check. |
+| [Tangent reduction bound](../weekly/2026-12-13/tan-comments.patch) | Comment patch | [Exact counterexample and revised bound](../weekly/2026-12-13/REPORT.md). Witness adopted, comment proposal retired. |
 | [Tangent internal regression](tan-set-dd-regression/README.md) | Tested helper harness | Two minimal internal fixtures and 9,637 pairs; both minimal fixtures excluded at the December 13 caller. |
 | [Exact pow(x,3/2) references](pow-three-halves/README.md) | Reference certificates | 644 finite inputs; restricted native comparison passed on December 13. |
 | [Compact hypot table verifier](hypot-compact-table/README.md) | Reusable reference/checking artifact | 160 supplied rows independently checked; completeness and native exhaustive replay remain open. Not an upstream patch. |

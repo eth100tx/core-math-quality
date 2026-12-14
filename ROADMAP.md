@@ -6,11 +6,11 @@ Each Sunday we ask which small changes would help a maintainer next week, and wh
 
 | Next pickup | Status, artifact and next action |
 |---|---|
-| 1 · Tangent | [Comment patch](weekly/2026-12-13/tan-comments.patch) ready for review. Check for upstream adoption before revisiting. |
-| 2 · Pow | [Native replay](weekly/2026-12-13/pow.json) passed the value checks. Test preservation of preset underflow flags at the normal boundary. |
-| 3 · Shared tests | [Changed paths](weekly/2026-12-13/INVENTORY.json) include new exception-check guards. Verify the selected switches with injected errors. |
+| 1 · Compoundf | [Directed exits, patch and 70 additional pairs](candidates/compoundf-directed/README.md). Check whether upstream handles the whole restricted family. |
+| 2 · Binary16 | [NaN flags and errno](candidates/binary16-nonfinite/README.md). Compare any replacement with the eight tested builds. |
+| 3 · Shared tests | [Probe](candidates/binary16-nonfinite/check.c). Add a focused invalid check and demonstrate missing and spurious invalid separately. |
 
-P15 takes the primary test slot and P14 the bivariate slot. P12 stays blocked on the original hypot census generator and raw exclusions. [December 13 evidence](weekly/2026-12-13/REPORT.md)
+P16 takes the bivariate slot if the source changes. P17 feeds the P15 primary checker task. Defer the binary64 switch matrix and broader P14 normal-boundary pow work. P12 still lacks the original hypot census generator and raw exclusions. The [tangent witness and FIXME](https://gitlab.inria.fr/core-math/core-math/-/commit/9aa5d75e) are upstream. Retire the old comment proposal pending a replacement reducer.
 
 ## Longer-term outcomes
 

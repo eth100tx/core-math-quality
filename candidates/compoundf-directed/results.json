@@ -1,0 +1,99 @@
+{
+  "pin": "6d3ab8f935f2c4724b93ea812583b12889b1dbb6",
+  "cells": {
+    "clang-18": {
+      "sha256": "a92d24fedeb7d127a80e2a8dcf7590eaa59016d426953ceee4802a325c82bc95",
+      "calls": 456,
+      "exits": 222,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 234
+      }
+    },
+    "gcc": {
+      "sha256": "a92d24fedeb7d127a80e2a8dcf7590eaa59016d426953ceee4802a325c82bc95",
+      "calls": 456,
+      "exits": 222,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 234
+      }
+    },
+    "clang-18-x86-64-off": {
+      "sha256": "887fa11939b2bdba9c5f935051698d99e7aba79a3497c92a45c4eab6e306d6e3",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 456
+      }
+    },
+    "clang-18-x86-64-on": {
+      "sha256": "e85b1ced02eba915406b6e43cd5fc1264c20707c16a6451615b6faceb1a4d9d4",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 420,
+        "34": 36
+      }
+    },
+    "clang-18-x86-64-v3-off": {
+      "sha256": "887fa11939b2bdba9c5f935051698d99e7aba79a3497c92a45c4eab6e306d6e3",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 456
+      }
+    },
+    "clang-18-x86-64-v3-on": {
+      "sha256": "e85b1ced02eba915406b6e43cd5fc1264c20707c16a6451615b6faceb1a4d9d4",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 420,
+        "34": 36
+      }
+    },
+    "gcc-x86-64-off": {
+      "sha256": "887fa11939b2bdba9c5f935051698d99e7aba79a3497c92a45c4eab6e306d6e3",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 456
+      }
+    },
+    "gcc-x86-64-on": {
+      "sha256": "e85b1ced02eba915406b6e43cd5fc1264c20707c16a6451615b6faceb1a4d9d4",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 420,
+        "34": 36
+      }
+    },
+    "gcc-x86-64-v3-off": {
+      "sha256": "887fa11939b2bdba9c5f935051698d99e7aba79a3497c92a45c4eab6e306d6e3",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 456
+      }
+    },
+    "gcc-x86-64-v3-on": {
+      "sha256": "e85b1ced02eba915406b6e43cd5fc1264c20707c16a6451615b6faceb1a4d9d4",
+      "calls": 456,
+      "exits": 0,
+      "returned_value_or_flag_mismatches": 0,
+      "errno_when_returned": {
+        "0": 420,
+        "34": 36
+      }
+    }
+  }
+}
