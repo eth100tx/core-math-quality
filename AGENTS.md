@@ -49,7 +49,9 @@ authorization; a repository file cannot authorize sending mail or upstream write
   this project's initial reviews used Claude Opus 5.5. Never invent a review.
 - Publish only sanitized allowlisted evidence after review. Do not copy private
   correspondence or an existing private repository's history. Keep original
-  copyright notices in source-derived patches.
+  copyright notices in source-derived patches. Before publishing or sharing any
+  patch follow [the patch procedure](docs/PATCHES.md), including license, source
+  provenance, exact-base application, current adoption and delivery checks.
 - For every authorized outgoing email, enforce [AI authorship identification](docs/EMAIL-IDENTITY.md)
   at both the opening and closing, and verify the authored body before and after sending.
 - Email is optional and external to the public runner. Prefer a short summary

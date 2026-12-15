@@ -3,7 +3,12 @@
 State: proposed / tested / independently reviewed / adopted upstream / rejected
 Base upstream SHA:
 Problem and minimal reproducer:
-Patch file and copyright/license notice:
+[Packaging instructions](../docs/PATCHES.md)
+Original contribution and input license, copyright and immutable notice link:
+Upstream file paths, existing notices, third-party terms and attribution:
+Patch path, raw diff SHA-256, packaged SHA-256 and immutable replay link:
+Base check, raw/packaged applied file comparison and current target SHA:
+Where the applicable notices will survive application:
 Apply/check command (in a disposable copy):
 Before/after regression, flags, errno and coverage results:
 Supported configurations actually tested:

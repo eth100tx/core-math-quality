@@ -43,3 +43,8 @@ Leave a clear checkpoint, time accounting and no running child processes.
 Apply the weekly improvement-candidate section of RUNBOOK.md. Put up to three independently usable proposals in priority order and verify the disposition of earlier ones. Continue to publish candidates only in the authorized workbench.
 
 Reconcile the list review in docs/DAILY.md with the current implementation and prior proposals. Name any gap in source coverage. Prioritize reproducible open failures and missing controls within the same budget.
+
+For every patch follow docs/PATCHES.md and templates/PATCH.md. Verify the
+standalone license, source notices, base, application, tests, adoption and
+remote bytes. Give the license and immutable evidence link in any authorized
+mail. Hold unclear or stale patches from pickup.

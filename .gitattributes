@@ -2,3 +2,5 @@
 weekly/** -text
 candidates/** -text
 bivariate/** -text
+*.patch -text
+*.diff -text

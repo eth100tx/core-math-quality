@@ -26,3 +26,7 @@ Use a public-safe Git identity. Never add correspondence, credentials, absolute
 machine paths, unrelated private reports or ignored downloads. Run selftests and
 `python3 validate.py`, then inspect the exact staged diff. Keep authored files
 under the workbench's MIT license and preserve any upstream notices.
+
+Use the [patch procedure](docs/PATCHES.md) and [template](templates/PATCH.md)
+for every new candidate. The patch tool requires Python 3.9 or newer.
+Preserve historical evidence byte for byte.

@@ -40,3 +40,7 @@ Do not change the shared account's global display name or signature, which also
 affects its human user's messages. The opening is body text, not an email-header
 override. Preserve authorized recipients, subject tags and sending permissions.
 This policy does not authorize additional messages or repeated acknowledgements.
+
+When sharing changes, state the license for original contributions and
+inputs in the message, link the pinned notice and retain existing upstream
+notices. Follow [the patch procedure](PATCHES.md) before attaching a patch.

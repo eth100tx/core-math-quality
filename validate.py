@@ -152,6 +152,8 @@ def main():
             path = (sums.parent/rel).resolve()
             if not path.is_relative_to(sums.parent.resolve()) or hashlib.sha256(path.read_bytes()).hexdigest() != expected:
                 raise ValueError('Manifest mismatch: ' + rel)
+    from tools.patch_notice import validate_patches
+    validate_patches(ROOT)
     from validate_queue import validate_queue
     validate_queue(json.loads((ROOT/'config/improvements.json').read_text(encoding='utf-8')), ROOT)
     from validate_hypot import validate as validate_hypot

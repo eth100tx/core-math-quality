@@ -174,3 +174,8 @@ Each Sunday update [ROADMAP.md](ROADMAP.md) against the pinned upstream changes,
 Aim to offer three improvements the maintainers can pick up independently. Rank by the maintainer problem solved, strength of evidence and effort to adopt. Count a completed daily item as a weekly update when its disposition changes. Prefer a small tested patch, exact regression input or replayable proof change. Give each proposal a link to the artifact when ready, the problem it solves, its adoption status and the check that establishes its scope. For an idea still under investigation, name the next deliverable. Report fewer when fewer have evidence. Check the previous proposals against upstream before selecting the next ones. Use observed adoption, closed premises and maintainer corrections to decide which work to continue or retire, and record what that decision changes next week.
 
 Reconcile [all list threads](docs/DAILY.md#monitor-the-public-list) with this review. Separate fixes in source, added test rows, residual failures and verified checks. A new test row alone cannot close a report. State partial archive coverage and carry open items forward. Show only material changes in the existing summary.
+
+Before sharing a patch, follow [the patch procedure](docs/PATCHES.md).
+Check both license provenance and current fit. Each Sunday record which
+changes landed, whether the tests passed on the new pin and which proposals
+need refreshing or retirement. Avoid resending obsolete diffs.
