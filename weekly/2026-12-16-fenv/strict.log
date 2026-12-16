@@ -1,0 +1,30 @@
+gcc before
+0 0x1.4p+2 inexact=0 other=0 errno=0
+1 0x1.4p+2 inexact=0 other=0 errno=0
+2 0x1.4p+2 inexact=0 other=0 errno=0
+3 0x1.4p+2 inexact=0 other=0 errno=0
+gcc hypot-base
+0 0x1.4p+2 inexact=1 other=0 errno=0
+1 0x1.4p+2 inexact=1 other=0 errno=0
+2 0x1.4p+2 inexact=1 other=0 errno=0
+3 0x1.4p+2 inexact=1 other=0 errno=0
+gcc hypot-trial
+0 0x1.4p+2 inexact=0 other=0 errno=0
+1 0x1.4p+2 inexact=0 other=0 errno=0
+2 0x1.4p+2 inexact=0 other=0 errno=0
+3 0x1.4p+2 inexact=0 other=0 errno=0
+clang-18 before
+0 0x1.4p+2 inexact=0 other=0 errno=0
+1 0x1.4p+2 inexact=0 other=0 errno=0
+2 0x1.4p+2 inexact=0 other=0 errno=0
+3 0x1.4p+2 inexact=0 other=0 errno=0
+clang-18 hypot-base
+0 0x1.4p+2 inexact=1 other=0 errno=0
+1 0x1.4p+2 inexact=1 other=0 errno=0
+2 0x1.4p+2 inexact=1 other=0 errno=0
+3 0x1.4p+2 inexact=1 other=0 errno=0
+clang-18 hypot-trial
+0 0x1.4p+2 inexact=0 other=0 errno=0
+1 0x1.4p+2 inexact=0 other=0 errno=0
+2 0x1.4p+2 inexact=0 other=0 errno=0
+3 0x1.4p+2 inexact=0 other=0 errno=0
