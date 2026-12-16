@@ -1,0 +1,66 @@
+CORE-MATH quality workbench candidate
+base: 97a2730c0796f8f3a5869f23d922eaf7c748ad41
+scope: Preserve the entry flags for exact triples when CORE_MATH_CHECK_INEXACT is defined.
+upstream: CORE-MATH src/binary64/hypot/hypot.c MIT, copyright (c) 2022-2026 Alexei Sibidanov. Preserve original header.
+tested: 3,4 and scaled triples, MPFR worst-case driver with GCC v3, 265648 checks per mode after repair. See linked REPORT.md for GCC/Clang replay.
+limits: Optional build only. Earlier save can cost time. No proof.
+evidence: https://github.com/eth100tx/core-math-quality/tree/7a129c7c3c1f951184cf7c6dd5888aee0ba4224e/weekly/2026-12-16-fenv
+status: Proposed and tested. Upstream base still has the original code.
+diff-sha256: 3052cf4d6f45108bf15794e0453a539e5cad1a5f8c370c9c83f3a796fcca83f5
+
+Check the base in a clean disposable tree. Review before applying.
+git apply --check candidate.patch && git apply candidate.patch
+
+Original workbench contributions only (SPDX-License-Identifier: MIT).
+Upstream material keeps its existing notices and terms. Preserve those notices.
+Git skips this preamble. Retain the notice below with copies or substantial
+portions of the original workbench contribution.
+
+MIT License
+
+Copyright (c) 2026 eth100tx
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=== Unified diff ===
+--- a/src/binary64/hypot/hypot.c
++++ b/src/binary64/hypot/hypot.c
+@@ -269,6 +269,10 @@
+   yd.u += off;
+   x = xd.f;
+   y = yd.f;
++#ifdef CORE_MATH_CHECK_INEXACT
++  /* The reciprocal below can be inexact even for an exact triple. */
++  volatile fexcept_t saved = get_flags();
++#endif
+   double x2 = x*x, dx2 = __builtin_fma(x,x,-x2);
+   double y2 = y*y, dy2 = __builtin_fma(y,y,-y2);
+   double r2 = x2 + y2, ir2 = 0.5/r2, dr2 = ((x2 - r2) + y2) + (dx2 + dy2);
+@@ -284,7 +288,11 @@
+   u64 midm = (aidr - 0x3c80000000000000 + 16)>>5;
+   if(__builtin_expect( mid==0 || midm==0 || aidr<0x39b0000000000000ull || aidr>0x3c9fffffffffff80ull, 0))
+   {
++#ifdef CORE_MATH_CHECK_INEXACT
++    fexcept_t flag = saved;
++#else
+     volatile fexcept_t flag = get_flags();
++#endif
+     thd.f = as_hypot_hard(x,y,flag);
+   }
+   thd.u -= off;

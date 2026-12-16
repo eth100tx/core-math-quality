@@ -1,0 +1,67 @@
+CORE-MATH quality workbench candidate
+base: 97a2730c0796f8f3a5869f23d922eaf7c748ad41
+scope: Skip redundant overflow read and combine clears in atan2_accurate.
+upstream: CORE-MATH src/binary64/atan2/atan2.c MIT, copyright (c) 2024-2025 Paul Zimmermann and Alexei Sibidanov. Preserve original header.
+tested: 524288 comparisons per build matched bits, flags and errno. Timing benefit near y/x = 2^-128. See linked REPORT.md for GCC/Clang replay.
+limits: Assumes successful fenv operations, traps masked. Benchmark your mix. No general speed or correctness guarantee.
+evidence: https://github.com/eth100tx/core-math-quality/tree/7a129c7c3c1f951184cf7c6dd5888aee0ba4224e/weekly/2026-12-16-fenv
+status: Proposed and tested. Upstream base still has the original code.
+diff-sha256: 7afcf8e04baebcd11d704f7df50e054259e7f3dba578eade0603f361ad2e8dc6
+
+Check the base in a clean disposable tree. Review before applying.
+git apply --check candidate.patch && git apply candidate.patch
+
+Original workbench contributions only (SPDX-License-Identifier: MIT).
+Upstream material keeps its existing notices and terms. Preserve those notices.
+Git skips this preamble. Retain the notice below with copies or substantial
+portions of the original workbench contribution.
+
+MIT License
+
+Copyright (c) 2026 eth100tx
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=== Unified diff ===
+--- a/src/binary64/atan2/atan2.c
++++ b/src/binary64/atan2/atan2.c
+@@ -209,7 +209,6 @@
+   fenv_t env;
+   feholdexcept(&env);
+   int underflow;
+-  int overflow = fetestexcept (FE_OVERFLOW);
+   double res;
+   /* First check when t=y/x is small and exact and x > 0, since for
+      |t| <= 0x1.d12ed0af1a27fp-27, atan(t) rounds to t (to nearest). */
+@@ -388,12 +387,10 @@
+   }
+   res = tint_tod (z, err, y, x);
+  end:
+-  if (!overflow)
+-    feclearexcept (FE_OVERFLOW);
+-  if (!underflow)
+-    feclearexcept (FE_UNDERFLOW);
++  /* feholdexcept cleared the flags. feupdateenv restores caller flags. */
++  feclearexcept (FE_OVERFLOW | (underflow ? 0 : FE_UNDERFLOW));
+ #ifdef CORE_MATH_SUPPORT_ERRNO
+-  else
++  if (underflow)
+     errno = ERANGE; // underflow
+ #endif
+   feupdateenv(&env);
