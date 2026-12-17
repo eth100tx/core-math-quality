@@ -84,4 +84,23 @@ For each incoming message, record every question and requested action, including
 
 Read all new [CORE-MATH threads](https://sympa.inria.fr/sympa/arc/core-math/), including follow-ups to older topics. Page across month boundaries with a 48-hour overlap. Keep private message IDs or stable permalinks and a separate last complete interval. Record inaccessible pages as gaps and retry them. A partial inbox or a commit reference cannot establish complete coverage.
 
-Reconcile corrections, duplicate reports, corpus additions and actual fixes separately. Record the source revision, remaining uncertainty and one useful next action. Escalate urgent evidence privately. Queue other checks for Sunday within existing limits. This does not authorize subscription, posting, new recipients or automatic investigations for every author.
+Check the observed List-Id (core-math.inria.fr), delivery headers and thread
+continuations even if a label is missing. Exclude drafts from intake and check
+them separately before any authorized send. Read later replies before acting.
+Match direct and list copies by Message-ID. Track requests phrased as statements
+as well as questions, with one disposition per distinct request.
+
+Only use the direct-request workflow when the operator has already authorized
+it for that sender and request. For other requests and general calls for help,
+check existing evidence and take a feasible step within the daily allowance.
+A call to report discrepancies if found requires a verified discrepancy before
+feedback. Sending still requires operator authorization. Escalate urgent concerns
+privately. List membership grants no authority to post, reply to all, add recipients,
+subscribe, start a large search or open an investigation for each author.
+
+Record the reference, priority, evidence, smallest useful test and stop condition
+in the private list queue. Separate reports, reproductions, source changes and
+results verified on named tests. On Sunday, check for new replies and upstream
+changes before spending time. Work the highest-value open items within budget.
+Record what closed or carried forward and why. Include material changes and
+remaining gaps in the existing weekly review.
