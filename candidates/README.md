@@ -5,7 +5,7 @@ See [patch licensing and application](../docs/PATCHES.md) and the
 
 | Candidate | Type | State |
 |---|---|---|
-| [Exact hypot and atan2 flag handling](2026-12-16-fenv/README.md) | Two licensed patches | Tested at 97a2730c. Optional inexact repair and a workload-specific performance candidate. |
+| [Exact hypot and atan2 flag handling](2026-12-16-fenv/README.md) | Historical patches | [atan2 adopted exactly and hypot fixed separately](../weekly/2026-12-17-adoption/REPORT.md). Neither needs applying. |
 | [Compoundf directed modes](compoundf-directed/README.md) | Historical patch and 70 additional pairs | All 70 rows added upstream. Different implementation, functional replay pending. |
 | [Binary16 nonfinite inputs](binary16-nonfinite/README.md) | Historical patch | Upstream changed expf16. Recheck the remaining cases separately. |
 | [Tangent reduction bound](../weekly/2026-12-13/tan-comments.patch) | Comment patch | [Exact counterexample and revised bound](../weekly/2026-12-13/REPORT.md). Witness adopted, comment proposal retired. |

@@ -1,5 +1,7 @@
 # Current status
 
+**December 17 adoption check.** Upstream applied the atan2 patch exactly. The separate hypot fix passed the optional inexact replay at 2c5c3189. [Source comparison and results](weekly/2026-12-17-adoption/REPORT.md). Both December 16 proposals are retired.
+
 **December 16 focused review.** At 97a2730c, exact hypot(3,4) sets FE_INEXACT in the optional inexact build. The [two tested proposals](candidates/2026-12-16-fenv/README.md) cover this regression and a workload-specific atan2 improvement. [Results and limits](weekly/2026-12-16-fenv/REPORT.md). Check adoption on December 20.
 
 **December 14 focused check.** Four new compoundf corpus entries still exit in directed modes at 6d3ab8f9. [74 affected pairs and scoped repair](candidates/compoundf-directed/README.md) · [Binary16 flag and errno candidate](candidates/binary16-nonfinite/README.md). The [December 20 queue](ROADMAP.md) replaces the tangent comment follow-up. The last complete weekly scan remains December 13.

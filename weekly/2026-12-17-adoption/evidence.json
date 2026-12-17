@@ -1,0 +1,21 @@
+{
+  "pin": "2c5c3189da16e4942e4ccbb6dd35abc46a6abc8a",
+  "hypot_change": "1f0aa4c472cacf2460e4d4f40f5a5e6cb7fa0ba8",
+  "atan2_change": "4c19ce65812d6981a9039851cab78692caec5eed",
+  "base": "97a2730c0796f8f3a5869f23d922eaf7c748ad41",
+  "source_sha256": {
+    "src/binary64/support/check_worst.c": "1ef810f6d393d426aaabe57e87d8274aa25c06d838e96ccec9aaf08973904f78",
+    "src/binary64/support/fenv_mpfr.h": "cf0bd0f58b0f929a1d79089e272db769b405c4d1c83671b2186060439378636c",
+    "src/binary64/hypot/function_under_test.h": "08627efaaf62e3ebeaf8778d1b0ea48612c95cf84264ec4ff17f672c82917b37",
+    "src/binary64/hypot/hypot_mpfr.c": "8e3cbeef9f975de8e8f9bac7518f94c3cbee506493f202528b8f38e02d0dd8f0",
+    "src/binary64/hypot/hypot.c": "810a878b447e55ae1cfcdb078b88654a38f3ee9e271b5504fa16400e3ff0de7f",
+    "src/binary64/hypot/hypot.wc": "0ccf8be8b70eac41c87749928a1e2d8bf74b714812a4cb2dcdcd3e4f11b5dfec",
+    "src/binary64/atan2/atan2.c": "b391030a79aade8e5e73e0e2e6c7caa9c88cbf857df495e622873fb531ceda2a"
+  },
+  "atan2_patch_sha256": "3fd5e5f64789ef8dea6627f176fba6ce1c8b0213f3d59d7ef26777964901c0f3",
+  "atan2_raw_diff_sha256": "7afcf8e04baebcd11d704f7df50e054259e7f3dba578eade0603f361ad2e8dc6",
+  "atan2_base_sha256": "ca8a0c9ed609adefa0c397fed2cf2c54662cee176f039132080388267b1af1f9",
+  "atan2_applied_sha256": "b391030a79aade8e5e73e0e2e6c7caa9c88cbf857df495e622873fb531ceda2a",
+  "hypot_at_change_sha256": "810a878b447e55ae1cfcdb078b88654a38f3ee9e271b5504fa16400e3ff0de7f",
+  "witness_sha256": "a89cf3a76d2752f1552388c596300fdfaefbb272a2b3a306b8633321fd1956dc"
+}

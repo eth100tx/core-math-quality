@@ -6,6 +6,7 @@ edition, not a claim that a scheduled weekly review already ran.
 
 | Date | Kind | Report |
 |---|---|---|
+| 2026-12-17 | Focused adoption check and upstream hypot replay | [Report](2026-12-17-adoption/REPORT.md) |
 | 2026-12-16 | Focused review of flag costs and exact hypot | [Report](2026-12-16-fenv/REPORT.md) |
 | 2026-12-13 | Sunday review · tangent reduction bound and pow replay | [Report](2026-12-13/REPORT.md) |
 | 2026-11-30 | Requested follow-up: atan2 ones, static const and pow boundary regressions | [Report](2026-11-30-followup/REPORT.md) |
